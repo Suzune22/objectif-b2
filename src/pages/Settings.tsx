@@ -158,8 +158,8 @@ export default function Settings() {
           <div>
             <label className="label" htmlFor="voice">Voix anglaise</label>
             <select id="voice" className="input" value={s.ttsVoice} onChange={(e) => setSetting('ttsVoice', e.target.value)}>
-              <option value="">Automatique (anglais britannique si disponible)</option>
-              {voices.map((v) => <option key={v.voiceURI} value={v.voiceURI}>{v.name} ({v.lang})</option>)}
+              <option value="">Automatique : la plus naturelle{voices[0] ? ` (${voices[0].name})` : ''}</option>
+              {voices.map((v, i) => <option key={v.voiceURI} value={v.voiceURI}>{i < 3 ? '★ ' : ''}{v.name} ({v.lang})</option>)}
             </select>
           </div>
         )}
@@ -169,6 +169,7 @@ export default function Settings() {
         </div>
         {canSpeak() ? <button className="btn-secondary" onClick={() => speak('Hello! I am a mining engineer, and I am improving my English.', { rate, voiceURI: s.ttsVoice })}>🔊 Tester la voix</button>
           : <p className="text-sm text-red-600">Aucune voix disponible sur cet appareil : lisez les textes à la place.</p>}
+        {ttsSupported && <p className="muted">Les voix marquées ★ sont les plus naturelles de cet appareil. Si la voix reste robotique : sur Android, installez « Services de reconnaissance et de synthèse vocale de Google » (Play Store) et choisissez une voix anglaise ; sur iPhone, Réglages → Accessibilité → Contenu énoncé → Voix → Anglais, téléchargez une voix « améliorée » ; sur ordinateur, Microsoft Edge propose des voix très naturelles (« Online (Natural) »).</p>}
         {inArtifact && caps.tts && <p className="muted">Si l'appareil n'a pas de voix anglaise, la voix de Claude prend le relais automatiquement.</p>}
         <p className="muted">
           Micro (réponses orales) : {inArtifact

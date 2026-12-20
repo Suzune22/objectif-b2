@@ -20,9 +20,33 @@ function claudeVoiceFor(lang: string) {
 /** Vrai si un bouton « écouter » peut fonctionner ici. */
 export const canSpeak = () => ttsSupported || !!capsNow().tts
 
+const vlang = (v: SpeechSynthesisVoice) => v.lang.replace('_', '-').toLowerCase()
+
+/** Voix « gadget » d'Apple et voix de synthèse très robotiques : jamais proposées. */
+const NOVELTY = /albert|bad news|bahh|bells|boing|bubbles|cellos|deranged|good news|hysterical|jester|junior|kathy|organ|ralph|superstar|trinoids|whisper|wobble|zarvox|fred|espeak|pipe organ/i
+
+/** Note de qualité : voix neuronales et voix Google / Apple « améliorées » d'abord. */
+export function voiceScore(v: SpeechSynthesisVoice): number {
+  const n = v.name
+  let s = 0
+  if (/natural|neural|online|premium|enhanced|améliorée/i.test(n)) s += 60
+  if (/google/i.test(n)) s += 45
+  if (/samantha|daniel|karen|moira|serena|arthur|martha|tessa|aria|jenny|guy|libby|sonia|ryan/i.test(n)) s += 30
+  const l = vlang(v)
+  if (l === 'en-gb') s += 12
+  else if (l === 'en-us') s += 10
+  else if (/^en-(au|ie|ca|nz)/.test(l)) s += 5
+  if (v.default) s += 3
+  if (/compact|eloquence|microsoft (david|zira|mark|hazel|george|susan)(?! .*online)/i.test(n)) s -= 25
+  return s
+}
+
+/** Voix anglaises de l'appareil, de la plus naturelle à la moins naturelle. */
 export function englishVoices(): SpeechSynthesisVoice[] {
   if (!ttsSupported) return []
-  return speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith('en'))
+  return speechSynthesis.getVoices()
+    .filter((v) => vlang(v).startsWith('en') && !NOVELTY.test(v.name))
+    .sort((a, b) => voiceScore(b) - voiceScore(a))
 }
 
 /** Les voix se chargent de façon asynchrone sur Chrome/Android. */
@@ -48,10 +72,12 @@ export function speak(text: string, opts: SpeakOptions = {}) {
   speechSynthesis.cancel()
   // Chrome Android reste parfois bloqué en pause après une interruption.
   try { speechSynthesis.resume() } catch { /* sans effet ailleurs */ }
-  // Chrome coupe parfois les longs textes : on découpe par phrases.
-  const chunks = text.match(/[^.!?]+[.!?]+["')\]]*|[^.!?]+$/g) ?? [text]
-  const voices = speechSynthesis.getVoices()
-  const voice = voices.find((v) => v.voiceURI === opts.voiceURI) ?? voices.find((v) => v.lang === (opts.lang ?? 'en-GB')) ?? voices.find((v) => v.lang.startsWith('en'))
+  // Chrome sur ordinateur coupe les lectures de plus de ~15 s : on découpe seulement les longs textes.
+  const chunks = text.length > 220 ? (text.match(/[^.!?]+[.!?]+["')\]]*|[^.!?]+$/g) ?? [text]) : [text]
+  const all = speechSynthesis.getVoices()
+  const wanted = (opts.lang ?? 'en-GB').slice(0, 2).toLowerCase()
+  const voice = all.find((v) => v.voiceURI === opts.voiceURI)
+    ?? (wanted === 'en' ? englishVoices()[0] : all.find((v) => vlang(v).startsWith(wanted)))
   let offset = 0
   chunks.forEach((chunk, i) => {
     const u = new SpeechSynthesisUtterance(chunk.trim())

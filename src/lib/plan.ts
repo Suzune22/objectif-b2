@@ -9,15 +9,15 @@ export function adaptation(level: string | null | undefined): Adaptation {
   switch (level) {
     case 'A0':
     case 'A1':
-      return { grammarShift: 0, newPerDay: 12, ttsRate: 0.8, contentBoost: 0, noteFr: 'Rythme renforcé sur les bases : 12 mots nouveaux par jour, lecture audio ralentie.' }
+      return { grammarShift: 0, newPerDay: 12, ttsRate: 0.85, contentBoost: 0, noteFr: 'Rythme renforcé sur les bases : 12 mots nouveaux par jour, lecture audio un peu ralentie.' }
     case 'B1':
     case 'B1+':
-      return { grammarShift: 4, newPerDay: 25, ttsRate: 0.95, contentBoost: 1, noteFr: 'Les bases A2 sont acquises : la grammaire avance de 4 semaines et les textes sont plus difficiles.' }
+      return { grammarShift: 4, newPerDay: 25, ttsRate: 1, contentBoost: 1, noteFr: 'Les bases A2 sont acquises : la grammaire avance de 4 semaines et les textes sont plus difficiles.' }
     case 'B2':
     case 'C1':
       return { grammarShift: 8, newPerDay: 30, ttsRate: 1, contentBoost: 2, noteFr: 'Niveau déjà avancé : priorité au format IELTS, au vocabulaire spécialisé au projet technique et aux exposés.' }
     default:
-      return { grammarShift: 0, newPerDay: 20, ttsRate: 0.9, contentBoost: 0, noteFr: 'Plan standard A2 → B2 : 20 mots nouveaux par jour.' }
+      return { grammarShift: 0, newPerDay: 20, ttsRate: 0.95, contentBoost: 0, noteFr: 'Plan standard A2 → B2 : 20 mots nouveaux par jour.' }
   }
 }
 
