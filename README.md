@@ -115,19 +115,18 @@ L'application utilise des adresses avec `#` (ex. `/#/seance`) : aucune règle de
 
 ---
 
-### Synchronisation entre appareils et correction par IA (site Vercel)
+### Sauvegarde en ligne automatique et correction par IA (site Vercel)
 
-Le site en ligne a un petit serveur (`api/`) qui garde la progression et appelle l'IA. Le code d'accès est saisi **une fois par appareil** (Paramètres → Mon compte en ligne).
+- **Sauvegarde** : à la première ouverture, chaque appareil reçoit automatiquement son espace en ligne (aucun compte, aucun code). La progression y est envoyée en continu. Pour la retrouver sur un autre appareil : Paramètres → Sauvegarde en ligne → **Ajouter un autre appareil** (QR code ou lien à ouvrir une fois).
+- **Correction par IA** : réservée aux personnes qui ont un code d'accès (Paramètres → Correction par l'IA).
 
 À régler une seule fois sur vercel.com, dans le projet :
 
-1. **Stockage** : onglet *Storage* → *Create* → **Upstash for Redis** (offre gratuite) → *Connect* au projet. Les variables `KV_REST_API_URL` et `KV_REST_API_TOKEN` sont ajoutées automatiquement.
-2. **Settings → Environment Variables** :
-   - `ACCESS_CODES` : votre code d'accès personnel (par exemple une phrase de 3 mots). Plusieurs codes séparés par des virgules = plusieurs profils de progression séparés.
-   - `ANTHROPIC_API_KEY` : une clé de l'API Claude (console.anthropic.com, paiement à l'usage), pour la correction par IA.
-3. **Deployments** → ⋯ → **Redeploy** pour que les variables soient prises en compte.
+1. **Storage** → **Upstash for Redis** (gratuit) → *Connect* au projet : active la sauvegarde en ligne.
+2. **Settings → Environment Variables** (pour l'IA) : `ACCESS_CODES` (codes séparés par des virgules) et `ANTHROPIC_API_KEY` (clé de l'API Claude).
+3. **Deployments** → ⋯ → **Redeploy**.
 
-Sans ces réglages, le site fonctionne comme avant : progression sur l'appareil seulement, et IA avec une clé saisie dans les Paramètres.
+Sans stockage, le site fonctionne comme avant : progression enregistrée sur l'appareil seulement.
 
 ## 4. Fonctionnalités
 

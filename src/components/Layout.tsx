@@ -2,6 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { Link, type Route } from '../lib/router'
 import { storageMode } from '../db/db'
 import { useSyncStatus } from '../lib/cloud'
+import { LinkDialog } from './LinkDialog'
 
 const MAIN: { to: Route; label: string; icon: string }[] = [
   { to: 'accueil', label: 'Accueil', icon: '🏠' },
@@ -37,6 +38,7 @@ export function Layout({ route, children }: { route: Route; children: ReactNode 
         </p>
       )}
       <main className="gutter py-4">{children}</main>
+      <LinkDialog />
       {more && (
         <div className="fixed inset-0 z-30 bg-black/40" onClick={() => setMore(false)}>
           <nav className="gutter absolute inset-x-0 mx-auto max-w-2xl rounded-t-2xl bg-white pb-4 pt-2 dark:bg-slate-900" style={{ bottom: 'calc(4rem + env(safe-area-inset-bottom, 0px))' }} onClick={(e) => e.stopPropagation()} aria-label="Plus de modules">

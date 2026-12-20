@@ -6,7 +6,7 @@
  * - KV_REST_API_URL / KV_REST_API_TOKEN (ou UPSTASH_REDIS_REST_URL / UPSTASH_REDIS_REST_TOKEN) :
  *   base Upstash Redis ajoutée depuis Vercel → Storage, pour la synchronisation.
  */
-import { createHash, timingSafeEqual } from 'node:crypto'
+import { createHash, timingSafeEqual, randomBytes } from 'node:crypto'
 
 export const json = (body, status = 200) => Response.json(body, { status, headers: { 'Cache-Control': 'no-store' } })
 export const fail = (code, status, message = '') => json({ error: { code, message } }, status)
@@ -45,4 +45,21 @@ export async function redis(...command) {
 
 export async function readBody(request) {
   try { return await request.json() } catch { return null }
+}
+
+// --- Comptes automatiques (sauvegarde en ligne sans code) ---
+export const TOKEN = /^[A-Za-z0-9_-]{20,64}$/
+const tokenHash = (t) => createHash('sha256').update('objectif-b2-token:' + t).digest('hex').slice(0, 32)
+export const accountKey = (t) => `b2acct:${tokenHash(t)}`
+export const dataKey = (t) => `b2:t:${tokenHash(t)}`
+
+/** Jeton aléatoire ; pour un code d'accès, toujours le même jeton (tous ses appareils partagent la progression). */
+export const newToken = (code) => code ? createHash('sha256').update('objectif-b2-code-token:' + code.trim()).digest('base64url').slice(0, 32) : randomBytes(24).toString('base64url')
+
+/** Clé Redis des données du compte, ou null si le jeton est inconnu. */
+export async function syncKey(body) {
+  if (typeof body?.token === 'string' && TOKEN.test(body.token)) {
+    return (await redis('EXISTS', accountKey(body.token))) ? dataKey(body.token) : null
+  }
+  return null
 }

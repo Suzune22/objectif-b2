@@ -105,6 +105,7 @@ function explain(e: unknown): string {
   if (code === 'invalid_argument') return 'Un élément est trop volumineux pour être sauvegardé.'
   if (code === 'revoked' || code === 'not_granted') return 'Accès à la sauvegarde retiré pour cette page.'
   if (code === 'bad_code') return "Code d'accès refusé : saisissez-le de nouveau dans Paramètres."
+  if (code === 'bad_token') return 'Sauvegarde en ligne introuvable : reliez de nouveau cet appareil dans Paramètres.'
   if (code === 'not_configured') return "La synchronisation n'est pas encore activée sur le serveur."
   if (code === 'offline') return 'Hors connexion : vos progrès seront envoyés au retour du réseau.'
   return 'Sauvegarde momentanément impossible (connexion ?). Nouvel essai à la prochaine modification.'
@@ -272,9 +273,9 @@ export async function startCloudSync() {
  */
 export async function startWebSync() {
   const w = webNow()
-  if (!w.sync || !w.valid || !w.code) { stopMeta?.(); store = null; setStatus({ state: 'off' }); return }
-  // Nouveau profil sur cet appareil : on oublie l'état de synchronisation précédent.
-  const profile = hashString('profile:' + w.code)
+  if (!w.sync || !w.token) { stopMeta?.(); store = null; setStatus({ state: 'off' }); return }
+  // Nouveau compte sur cet appareil : on oublie l'état de synchronisation précédent.
+  const profile = hashString('profile:' + w.token)
   if (local.get(K.profile) !== profile) {
     for (const k of [K.hash, K.remoteAt, K.changedAt]) local.set(k, '')
     local.set(K.profile, profile)

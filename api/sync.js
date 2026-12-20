@@ -1,4 +1,4 @@
-import { json, fail, readBody, validCode, profileOf, redis } from './_lib.js'
+import { json, fail, readBody, redis, syncKey } from './_lib.js'
 
 const ID = /^[A-Za-z0-9_.:-]{1,80}$/
 const MAX_DOC = 400_000
@@ -6,16 +6,16 @@ const MAX_DOC = 400_000
 /**
  * Stockage de la progression : un hachage Redis par profil, un champ par document
  * (« meta » + morceaux « chunk-<table>-<n> », comme la sauvegarde dans le compte Claude).
- * POST {code, op: 'get'|'set'|'delete'|'list', id?, data?}
+ * POST {token, op: 'get'|'set'|'delete'|'list', id?, data?}
  */
 export async function POST(request) {
   const body = await readBody(request)
   if (!body) return fail('bad_request', 400)
-  if (!validCode(body.code)) return fail('bad_code', 403)
-  const key = `b2:${profileOf(body.code)}`
   const { op, id } = body
   if (op !== 'list' && !(typeof id === 'string' && ID.test(id))) return fail('bad_request', 400)
   try {
+    const key = await syncKey(body)
+    if (!key) return fail('bad_token', 403)
     if (op === 'get') {
       const v = await redis('HGET', key, id)
       return json(v == null ? { exists: false } : { exists: true, data: JSON.parse(v) })

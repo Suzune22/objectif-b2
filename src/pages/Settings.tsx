@@ -5,8 +5,9 @@ import { AI_MODELS, testKey, explainError } from '../lib/ai'
 import { englishVoices, onVoicesReady, speak, ttsSupported, sttSupported, canSpeak } from '../lib/speech'
 import { exportData, importData, downloadJson, saveFile } from '../lib/backup'
 import { notificationsSupported, requestPermission, buildIcs, checkReminder } from '../lib/reminders'
-import { useSyncStatus, syncNow, startWebSync } from '../lib/cloud'
-import { useWeb, setAccessCode, forgetAccessCode } from '../lib/web'
+import { useSyncStatus, syncNow } from '../lib/cloud'
+import { useWeb, setAccessCode, forgetAccessCode, deviceLink, tokenFromText, openLink } from '../lib/web'
+import { QrCode } from '../components/QrCode'
 import { SpeechInput } from '../components/SpeechInput'
 import { InstallCard } from '../components/InstallCard'
 import { onWeb } from '../lib/web'
@@ -51,7 +52,9 @@ export default function Settings() {
   const [codeDraft, setCodeDraft] = useState('')
   const [codeMsg, setCodeMsg] = useState('')
   const [micTest, setMicTest] = useState('')
-  const online = !inArtifact && (w.sync || w.ai)
+  const [showLink, setShowLink] = useState(false)
+  const [linkMsg, setLinkMsg] = useState('')
+  const [pasted, setPasted] = useState('')
   useEffect(() => onVoicesReady(() => setVoices(englishVoices())), [])
   if (!s) return null
   const a = adaptation(s.level)
@@ -63,47 +66,48 @@ export default function Settings() {
 
       {onWeb && <InstallCard />}
 
-      {online && (
+      {w.sync && (
         <section className="card space-y-3" id="compte">
-          <h2 className="h2">Mon compte en ligne</h2>
-          {w.valid ? (
-            <>
-              <p className="text-sm font-semibold">✓ Code d'accès enregistré sur cet appareil</p>
-              {w.sync && (
-                <div className="space-y-2 rounded-xl bg-slate-50 p-3 text-sm dark:bg-slate-800">
-                  <p className="font-semibold">{WEB_LABEL[sync.state]}{sync.at && sync.state === 'synced' ? ` · ${new Date(sync.at).toLocaleString('fr-FR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}` : ''}</p>
-                  {sync.message && <p>{sync.message}</p>}
-                  {(sync.state === 'synced' || sync.state === 'error') && <button className="btn-secondary" onClick={() => syncNow()}>🔄 Synchroniser maintenant</button>}
-                </div>
-              )}
-              <p className="muted">Saisissez le même code sur votre téléphone et votre ordinateur : vous y retrouvez la même progression{w.ai ? ', et la correction par IA fonctionne partout' : ''}.</p>
-              <ConfirmButton label="Retirer le code de cet appareil" confirmLabel="Retirer" className="btn-ghost text-red-600"
-                hint="Cet appareil ne sera plus synchronisé. Vos progrès en ligne sont conservés."
-                onConfirm={async () => { forgetAccessCode(); await startWebSync(); setCodeMsg('Code retiré de cet appareil.') }} />
-            </>
+          <h2 className="h2">Sauvegarde en ligne</h2>
+          <div className="space-y-2 rounded-xl bg-slate-50 p-3 text-sm dark:bg-slate-800">
+            <p className="font-semibold">{w.token ? WEB_LABEL[sync.state] || '⏳ Connexion…' : '⏳ Préparation de la sauvegarde en ligne…'}{sync.at && sync.state === 'synced' ? ` · ${new Date(sync.at).toLocaleString('fr-FR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}` : ''}</p>
+            {sync.message && <p>{sync.message}</p>}
+            {(sync.state === 'synced' || sync.state === 'error') && <button className="btn-secondary" onClick={() => syncNow()}>🔄 Synchroniser maintenant</button>}
+          </div>
+          <p className="text-sm">Votre progression est sauvegardée <b>automatiquement</b> en ligne, sans compte ni mot de passe. Pour la retrouver sur votre téléphone ou un autre ordinateur, reliez-le une seule fois :</p>
+          {w.token && (!showLink ? (
+            <button className="btn-primary w-full" onClick={() => setShowLink(true)}>📱 Ajouter un autre appareil</button>
           ) : (
-            <form className="space-y-2" onSubmit={async (e) => {
+            <div className="space-y-3 rounded-xl border border-slate-200 p-3 dark:border-slate-700">
+              <p className="text-sm"><b>Avec l'appareil photo</b> de l'autre appareil, scannez ce code :</p>
+              <QrCode text={deviceLink()} label="QR code pour relier un autre appareil" />
+              <p className="text-sm"><b>Ou</b> envoyez-vous ce lien (WhatsApp, e-mail) et ouvrez-le sur l'autre appareil :</p>
+              <div className="grid grid-cols-2 gap-2">
+                <button className="btn-secondary" onClick={async () => { try { await navigator.clipboard.writeText(deviceLink()); setLinkMsg('Lien copié ✓') } catch { setLinkMsg(deviceLink()) } }}>📋 Copier le lien</button>
+                {typeof navigator.share === 'function'
+                  ? <button className="btn-secondary" onClick={() => navigator.share({ title: 'Objectif B2', text: 'Ouvrir ma progression Objectif B2 sur cet appareil', url: deviceLink() }).catch(() => {})}>📤 Envoyer</button>
+                  : <span />}
+              </div>
+              {linkMsg && <p className="break-all text-sm">{linkMsg}</p>}
+              <p className="muted">⚠️ Ce lien est personnel : il donne accès à votre progression. Ne le partagez pas avec d'autres personnes. Pour elles, partagez seulement l'adresse du site.</p>
+              <button className="btn-ghost text-sm" onClick={() => { setShowLink(false); setLinkMsg('') }}>Fermer</button>
+            </div>
+          ))}
+          <details className="text-sm">
+            <summary className="cursor-pointer">J'ai déjà un lien venant d'un autre appareil</summary>
+            <form className="mt-2 space-y-2" onSubmit={(e) => {
               e.preventDefault()
-              if (!codeDraft.trim()) return
-              setCodeMsg('Vérification…')
-              try {
-                await setAccessCode(codeDraft)
-                setCodeDraft('')
-                setCodeMsg('Code accepté ✓')
-                await startWebSync()
-              } catch (err) {
-                const c = (err as { code?: string }).code
-                setCodeMsg(c === 'bad_code' ? 'Code inconnu. Vérifiez les majuscules et les espaces.' : c === 'offline' ? 'Pas de connexion Internet.' : 'Vérification impossible pour le moment. Réessayez.')
-              }
+              const t = tokenFromText(pasted)
+              if (!t) { setLinkMsg('Lien non reconnu : collez le lien complet.'); return }
+              if (t === w.token) { setLinkMsg('Cet appareil est déjà relié à ce lien ✓'); return }
+              setPasted(''); openLink(t)
             }}>
-              <p className="text-sm">Vos progrès sont déjà enregistrés automatiquement sur cet appareil. <b>Facultatif</b> : si vous avez reçu un code d'accès, saisissez-le une fois sur chaque appareil : {[w.sync && 'vos progrès sont synchronisés entre le téléphone et l\'ordinateur', w.ai && 'la correction par IA est activée'].filter(Boolean).join(', et ')}.</p>
-              <label className="label" htmlFor="access-code">Code d'accès</label>
-              <input id="access-code" type="password" autoComplete="current-password" className="input" value={codeDraft} onChange={(e) => setCodeDraft(e.target.value)} />
-              <button type="submit" className="btn-primary w-full" disabled={!codeDraft.trim()}>Valider le code</button>
-              {w.sync && <p className="muted">Si votre compte en ligne contient déjà des progrès, ils remplacent ceux de cet appareil. Le premier appareil connecté envoie les siens.</p>}
+              <label className="label" htmlFor="paste-link">Collez le lien ici</label>
+              <input id="paste-link" className="input" value={pasted} onChange={(e) => setPasted(e.target.value)} placeholder="https://…#lier=…" autoComplete="off" />
+              <button type="submit" className="btn-secondary w-full" disabled={!pasted.trim()}>Relier cet appareil</button>
+              {linkMsg && !showLink && <p className="text-sm" role="status">{linkMsg}</p>}
             </form>
-          )}
-          {codeMsg && <p className="text-sm" role="status">{codeMsg}</p>}
+          </details>
         </section>
       )}
 
@@ -187,9 +191,30 @@ export default function Settings() {
           </>
         ) : (
           <>
-            {w.ai && (
-              <p className="text-sm font-semibold">{s.apiKey ? '✓ Votre clé API est utilisée sur cet appareil.' : w.valid ? '✓ Correction par IA activée (fournie par le site, aucune clé à saisir).' : <>Saisissez votre code d'accès dans <button type="button" onClick={() => document.getElementById('compte')?.scrollIntoView({ behavior: 'smooth' })} className="underline">Mon compte en ligne</button> pour activer la correction par IA.</>}</p>
-            )}
+            {w.ai && (s.apiKey ? <p className="text-sm font-semibold">✓ Votre clé API est utilisée sur cet appareil.</p> : w.valid ? (
+              <div className="space-y-2">
+                <p className="text-sm font-semibold">✓ Correction par IA activée sur cet appareil (code d'accès enregistré).</p>
+                <ConfirmButton label="Retirer le code de cet appareil" confirmLabel="Retirer" className="btn-ghost text-red-600"
+                  hint="La correction par IA sera désactivée sur cet appareil. Votre progression n'est pas touchée."
+                  onConfirm={async () => { forgetAccessCode(); setCodeMsg('Code retiré de cet appareil.') }} />
+              </div>
+            ) : (
+              <form className="space-y-2" onSubmit={async (e) => {
+                e.preventDefault()
+                if (!codeDraft.trim()) return
+                setCodeMsg('Vérification…')
+                try { await setAccessCode(codeDraft); setCodeDraft(''); setCodeMsg('Code accepté ✓ La correction par IA est activée.') } catch (err) {
+                  const c = (err as { code?: string }).code
+                  setCodeMsg(c === 'bad_code' ? 'Code inconnu. Vérifiez les majuscules et les espaces.' : c === 'offline' ? 'Pas de connexion Internet.' : 'Vérification impossible pour le moment. Réessayez.')
+                }
+              }}>
+                <p className="text-sm">La correction par IA est réservée aux personnes qui ont reçu un <b>code d'accès</b>. Saisissez-le une fois sur cet appareil :</p>
+                <label className="label" htmlFor="access-code">Code d'accès</label>
+                <input id="access-code" type="password" autoComplete="current-password" className="input" value={codeDraft} onChange={(e) => setCodeDraft(e.target.value)} />
+                <button type="submit" className="btn-primary w-full" disabled={!codeDraft.trim()}>Valider le code</button>
+              </form>
+            ))}
+            {w.ai && codeMsg && <p className="text-sm" role="status">{codeMsg}</p>}
             <details open={!w.ai}>
             <summary className={w.ai ? 'cursor-pointer text-sm' : 'hidden'}>Utiliser ma propre clé API (facultatif)</summary>
             <div className="space-y-3 pt-2">
@@ -225,7 +250,7 @@ export default function Settings() {
             {(sync.state === 'synced' || sync.state === 'error') && <button className="btn-secondary" onClick={() => syncNow()}>🔄 Synchroniser maintenant</button>}
           </div>
         ) : (
-          w.valid && w.sync ? <p className="muted">Vos progrès sont synchronisés en ligne avec votre code d'accès (voir « Mon compte en ligne »). Un export de temps en temps reste une bonne précaution.</p> : <p className="muted">✓ Vos progrès sont enregistrés automatiquement sur cet appareil, à chaque exercice, même hors connexion{storageMode === 'memory' ? " (et seulement tant que la page est ouverte : ce navigateur bloque l'enregistrement pour ce fichier)" : ''}. Exportez-les régulièrement, par exemple chaque dimanche, et gardez le fichier sur Google Drive ou par e-mail.</p>
+          w.sync && w.token ? <p className="muted">✓ Vos progrès sont enregistrés automatiquement sur cet appareil et sauvegardés en ligne (voir « Sauvegarde en ligne »). Un export de temps en temps reste une précaution utile.</p> : <p className="muted">✓ Vos progrès sont enregistrés automatiquement sur cet appareil, à chaque exercice, même hors connexion{storageMode === 'memory' ? " (et seulement tant que la page est ouverte : ce navigateur bloque l'enregistrement pour ce fichier)" : ''}. Exportez-les régulièrement, par exemple chaque dimanche, et gardez le fichier sur Google Drive ou par e-mail.</p>
         )}
         <p className="muted">Le fichier de sauvegarde (.json) permet aussi de passer du fichier HTML à la page en ligne, ou de changer d'appareil.</p>
         {!inArtifact && <label className="flex items-center gap-2 text-sm"><input id="with-key" type="checkbox" checked={withKey} onChange={() => setWithKey(!withKey)} /> Inclure la clé API dans le fichier (déconseillé)</label>}
@@ -268,7 +293,7 @@ export default function Settings() {
           }}
         />
       </section>
-      <p className="muted text-center text-xs">Objectif B2 v2.0 · anglais professionnel des mines, du pétrole et de l'énergie · {inArtifact ? 'page claude.ai' : w.valid && w.sync ? 'synchronisé · fonctionne hors ligne' : 'fonctionne hors ligne'}</p>
+      <p className="muted text-center text-xs">Objectif B2 v2.0 · anglais professionnel des mines, du pétrole et de l'énergie · {inArtifact ? 'page claude.ai' : w.sync && w.token ? 'sauvegarde en ligne · fonctionne hors ligne' : 'fonctionne hors ligne'}</p>
     </div>
   )
 }
