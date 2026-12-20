@@ -104,7 +104,12 @@ function probeIndexedDB(): Promise<boolean> {
 
 export async function initStorage() {
   if (await probeIndexedDB()) {
-    try { await db.open(); return } catch { /* repli ci-dessous */ }
+    try {
+      await db.open()
+      // Demande au navigateur de ne jamais effacer les progrès pour libérer de la place.
+      navigator.storage?.persist?.().catch(() => {})
+      return
+    } catch { /* repli ci-dessous */ }
   }
   const fake = await import('fake-indexeddb')
   db = new AppDB('mext-english', { indexedDB: fake.indexedDB, IDBKeyRange: fake.IDBKeyRange })

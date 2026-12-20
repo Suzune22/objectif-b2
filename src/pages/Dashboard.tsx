@@ -9,6 +9,7 @@ import { plan, TOTAL_WORDS } from '../lib/content'
 import { LEVEL_LABEL, IELTS_EQ, levelRank } from '../lib/level'
 import { Chart } from '../components/Chart'
 import { ProgressBar } from '../components/ui'
+import { InstallCard } from '../components/InstallCard'
 
 const BLOCKS = [
   { id: 'vocab', label: 'Vocabulaire' },
@@ -42,6 +43,7 @@ export default function Dashboard() {
           {info.started ? `Semaine ${info.index + 1}/31 · Phase ${info.phase} : ${phase.title}` : `Le plan commence le ${formatFr(s.startDate)} — vous pouvez déjà vous entraîner.`}
         </p>
       </section>
+      <InstallCard dismissible />
 
       {!level && (
         <Link to="/test" className="card block ring-2 ring-amber-400">

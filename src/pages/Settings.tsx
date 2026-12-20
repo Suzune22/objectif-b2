@@ -8,6 +8,8 @@ import { notificationsSupported, requestPermission, buildIcs, checkReminder } fr
 import { useSyncStatus, syncNow, startWebSync } from '../lib/cloud'
 import { useWeb, setAccessCode, forgetAccessCode } from '../lib/web'
 import { SpeechInput } from '../components/SpeechInput'
+import { InstallCard } from '../components/InstallCard'
+import { onWeb } from '../lib/web'
 import { inArtifact, useCaps } from '../lib/platform'
 import { navigate } from '../lib/router'
 import { toISODate } from '../lib/dates'
@@ -59,6 +61,8 @@ export default function Settings() {
     <div className="space-y-4">
       <PageTitle title="Paramètres" />
 
+      {onWeb && <InstallCard />}
+
       {online && (
         <section className="card space-y-3" id="compte">
           <h2 className="h2">Mon compte en ligne</h2>
@@ -92,7 +96,7 @@ export default function Settings() {
                 setCodeMsg(c === 'bad_code' ? 'Code inconnu. Vérifiez les majuscules et les espaces.' : c === 'offline' ? 'Pas de connexion Internet.' : 'Vérification impossible pour le moment. Réessayez.')
               }
             }}>
-              <p className="text-sm">Saisissez votre code d'accès personnel, une fois sur chaque appareil : {[w.sync && 'vos progrès sont synchronisés entre le téléphone et l\'ordinateur', w.ai && 'la correction par IA est activée'].filter(Boolean).join(', et ')}.</p>
+              <p className="text-sm">Vos progrès sont déjà enregistrés automatiquement sur cet appareil. <b>Facultatif</b> : si vous avez reçu un code d'accès, saisissez-le une fois sur chaque appareil : {[w.sync && 'vos progrès sont synchronisés entre le téléphone et l\'ordinateur', w.ai && 'la correction par IA est activée'].filter(Boolean).join(', et ')}.</p>
               <label className="label" htmlFor="access-code">Code d'accès</label>
               <input id="access-code" type="password" autoComplete="current-password" className="input" value={codeDraft} onChange={(e) => setCodeDraft(e.target.value)} />
               <button type="submit" className="btn-primary w-full" disabled={!codeDraft.trim()}>Valider le code</button>
@@ -221,7 +225,7 @@ export default function Settings() {
             {(sync.state === 'synced' || sync.state === 'error') && <button className="btn-secondary" onClick={() => syncNow()}>🔄 Synchroniser maintenant</button>}
           </div>
         ) : (
-          w.valid && w.sync ? <p className="muted">Vos progrès sont synchronisés en ligne avec votre code d'accès (voir « Mon compte en ligne »). Un export de temps en temps reste une bonne précaution.</p> : <p className="muted">Vos données restent sur cet appareil{storageMode === 'memory' ? " (et seulement tant que la page est ouverte : ce navigateur bloque l'enregistrement pour ce fichier)" : ''}. Exportez-les régulièrement, par exemple chaque dimanche, et gardez le fichier sur Google Drive ou par e-mail.</p>
+          w.valid && w.sync ? <p className="muted">Vos progrès sont synchronisés en ligne avec votre code d'accès (voir « Mon compte en ligne »). Un export de temps en temps reste une bonne précaution.</p> : <p className="muted">✓ Vos progrès sont enregistrés automatiquement sur cet appareil, à chaque exercice, même hors connexion{storageMode === 'memory' ? " (et seulement tant que la page est ouverte : ce navigateur bloque l'enregistrement pour ce fichier)" : ''}. Exportez-les régulièrement, par exemple chaque dimanche, et gardez le fichier sur Google Drive ou par e-mail.</p>
         )}
         <p className="muted">Le fichier de sauvegarde (.json) permet aussi de passer du fichier HTML à la page en ligne, ou de changer d'appareil.</p>
         {!inArtifact && <label className="flex items-center gap-2 text-sm"><input id="with-key" type="checkbox" checked={withKey} onChange={() => setWithKey(!withKey)} /> Inclure la clé API dans le fichier (déconseillé)</label>}
