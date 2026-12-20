@@ -1,0 +1,311 @@
+research|n|careful study to discover new facts (uncountable)|I want to do research on groundwater.|recherche
+researcher|n|a person who does research|She is a researcher at Tohoku University.|chercheur
+study|n|a piece of research|This study examines mercury pollution.|étude
+investigate|v|to examine carefully to find the truth|We will investigate the causes of erosion.|étudier, enquêter
+examine|v|to look at carefully|This paper examines water quality data.|examiner
+analyse|v|to study something in detail|We analysed 50 samples.|analyser
+assess|v|to judge the quality or importance|The study assesses flood risk.|évaluer
+evaluate|v|to judge the value of|We evaluated three treatment methods.|évaluer
+explore|v|to examine a subject|This chapter explores the causes of deforestation.|explorer, examiner
+determine|v|to find out exactly|We determined the age of the rocks.|déterminer
+identify|v|to recognise and name|We identified four pollution sources.|identifier
+measure|v|to find the size or amount|We measured nitrate concentrations.|mesurer
+quantify|v|to express as a number|We quantified groundwater recharge.|quantifier
+estimate|v|to calculate approximately|We estimated annual recharge at 120 mm.|estimer
+calculate|v|to find a number using mathematics|We calculated the mean value.|calculer
+compare|v|to examine differences and similarities|We compared dry and wet seasons.|comparer
+contrast|v|to show differences|The results contrast with previous studies.|contraster
+demonstrate|v|to show clearly|The results demonstrate a strong correlation.|démontrer
+indicate|v|to show or suggest|The data indicate a decline.|indiquer
+suggest|v|to show that something may be true|The results suggest that the aquifer is polluted.|suggérer
+reveal|v|to make known|The survey revealed several illegal sites.|révéler
+confirm|v|to show that something is true|The analysis confirmed our hypothesis.|confirmer
+support|v|to provide evidence for|These findings support the model.|étayer, appuyer
+contradict|v|to say the opposite|Our results contradict earlier studies.|contredire
+propose|v|to suggest a plan or idea|We propose a new method.|proposer
+develop|v|to create or improve|We developed a vulnerability map.|élaborer, développer
+apply|v|to use a method or theory|We applied the DRASTIC method.|appliquer
+adopt|v|to start using|This study adopts a mixed-methods approach.|adopter
+conduct|v|to carry out|We conducted interviews with farmers.|mener, réaliser
+carry out|phr|to perform a task|We carried out a field survey.|effectuer, réaliser
+collect|v|to gather|Data were collected over two years.|collecter
+obtain|v|to get|We obtained data from the ministry.|obtenir
+select|v|to choose carefully|Twenty wells were selected.|sélectionner
+focus on|phr|to give attention to|This study focuses on rural areas.|se concentrer sur
+address|v|to deal with a problem|This research addresses a major gap.|traiter, aborder
+contribute to|phr|to help cause or achieve|This study will contribute to better water management.|contribuer à
+highlight|v|to emphasise|The results highlight the need for monitoring.|mettre en évidence
+emphasise|v|to give special importance|We emphasise the role of communities.|souligner
+illustrate|v|to explain with examples or pictures|Figure 2 illustrates the study area.|illustrer
+summarise|v|to give the main points|Table 1 summarises the results.|résumer
+conclude|v|to decide after considering facts|We conclude that mining affects water quality.|conclure
+recommend|v|to advise|We recommend regular monitoring.|recommander
+hypothesis|n|a proposed explanation to be tested|Our hypothesis is that recharge is decreasing.|hypothèse
+hypothesise|v|to suggest as a hypothesis|We hypothesise that nitrate comes from latrines.|émettre l'hypothèse
+theory|n|a set of ideas that explains something|The theory explains the observations.|théorie
+concept|n|an idea|Vulnerability is a key concept.|concept
+framework|n|a basic structure of ideas|We used the DPSIR framework.|cadre
+approach|n|a way of dealing with something|We adopted an integrated approach.|approche
+method|n|a particular way of doing something|The method is simple and cheap.|méthode
+methodology|n|the set of methods used in a study|The methodology section describes the sampling.|méthodologie
+technique|n|a specific way of doing a task|GIS techniques were used.|technique
+procedure|n|a series of steps|The sampling procedure followed WHO guidelines.|procédure, protocole
+protocol|n|a set of rules for an experiment|We followed a standard protocol.|protocole
+data|n|facts and figures collected for analysis (plural)|The data show a clear trend.|données
+dataset|n|a collection of related data|The dataset includes 500 samples.|jeu de données
+variable|n|a factor that can change|Rainfall is the main variable.|variable
+parameter|n|a measurable factor|Seven parameters were analysed.|paramètre
+sample size|n|the number of observations in a study|The sample size is 120 households.|taille de l'échantillon
+survey|n|a set of questions asked to many people|The survey included 200 farmers.|enquête
+questionnaire|n|a written set of questions|The questionnaire had 30 questions.|questionnaire
+respondent|n|a person who answers a survey|Most respondents were women.|répondant
+participant|n|a person who takes part|All participants gave consent.|participant
+case study|n|a detailed study of a particular example|We present a case study from Korhogo.|étude de cas
+study area|n|the geographical area of research|The study area covers 500 km².|zone d'étude
+fieldwork|n|research carried out in the field|Fieldwork was conducted in 2025.|travail de terrain
+experiment|n|a scientific test|The experiment lasted three months.|expérience (scientifique)
+laboratory|n|a room for scientific work|Samples were analysed in the laboratory.|laboratoire
+equipment|n|tools and machines (uncountable)|The equipment was calibrated.|équipement, matériel
+software|n|computer programs|We used QGIS software.|logiciel
+model|n|a simplified representation|The model simulates groundwater flow.|modèle
+simulation|n|imitating a real process with a computer|The simulation ran for 20 years.|simulation
+statistical analysis|n|analysis using statistics|Statistical analysis was done in R.|analyse statistique
+significant|adj|important; (statistics) not due to chance|There is a significant difference.|significatif
+statistically significant|adj|unlikely to be due to chance|The result is statistically significant (p < 0.05).|statistiquement significatif
+correlation|n|a connection between two things|There is a positive correlation.|corrélation
+relationship|n|the way two things are connected|We studied the relationship between land use and water quality.|relation
+factor|n|something that influences a result|Several factors affect recharge.|facteur
+cause|n|what makes something happen|The main cause is deforestation.|cause
+effect|n|a result or change|The effect of mining on rivers is clear.|effet
+impact|n|a strong effect|We assessed the impact of climate change.|impact
+consequence|n|a result|The consequences are serious.|conséquence
+trend|n|a general direction of change|There is an increasing trend.|tendance
+pattern|n|a regular arrangement|We observed a seasonal pattern.|schéma, configuration
+distribution|n|the way something is spread|The spatial distribution of nitrate is uneven.|répartition
+range|n|the limits between which something varies|Values range from 5 to 80 mg/L.|fourchette, intervalle
+mean|n|the average|The mean value is 25 mg/L.|moyenne
+median|n|the middle value|The median is 18 mg/L.|médiane
+standard deviation|n|a measure of how spread out values are|The standard deviation is high.|écart-type
+percentage|n|an amount in each hundred|The percentage of safe wells is 60 %.|pourcentage
+proportion|n|a part compared to the whole|A large proportion of wells are polluted.|proportion
+majority|n|more than half|The majority of respondents agreed.|majorité
+minority|n|less than half|A minority of farmers use fertiliser.|minorité
+figure|n|a diagram or picture in a document; a number|Figure 3 shows the results.|figure
+table|n|data arranged in rows and columns|Table 2 presents the data.|tableau
+graph|n|a diagram showing data|The graph shows rainfall over time.|graphique
+chart|n|a diagram of information|The pie chart shows water use by sector.|diagramme
+map|n|a drawing of an area|The map shows sampling points.|carte
+appendix|n|extra information at the end of a document|The questionnaire is in the appendix.|annexe
+abstract|n|a short summary of a research paper|Read the abstract first.|résumé
+introduction|n|the first part of a paper|The introduction presents the problem.|introduction
+literature review|n|a summary of previous research|The literature review covers 50 studies.|revue de littérature
+state of the art|n|the most recent knowledge in a field|We present the state of the art.|état de l'art
+background|n|information about the context|This section gives the background.|contexte
+objective|n|a goal of research|The main objective is to map vulnerability.|objectif
+research question|n|the question a study tries to answer|Our research question is clear.|question de recherche
+problem statement|n|a clear description of the problem studied|The problem statement explains why the study is needed.|énoncé du problème, problématique
+rationale|n|the reasons for a decision|The rationale for this study is the lack of data.|justification
+significance|n|importance|The significance of this research is high.|importance, portée
+research gap|n|a topic not yet studied enough|This study fills a research gap.|lacune de la recherche
+gap|n|something missing|There is a gap in knowledge.|lacune
+limitation|n|a weakness or restriction|One limitation is the small sample size.|limite
+scope|n|the range of a subject covered|The scope of this study is regional.|portée, champ
+results|n|the findings of research|The results are presented in Section 4.|résultats
+findings|n|information discovered by research|Our findings are consistent with earlier studies.|résultats, constatations
+discussion|n|the part of a paper that interprets results|The discussion compares our results with others.|discussion
+conclusion|n|the final part of a paper|The conclusion summarises the main points.|conclusion
+reference|n|a source cited in a paper|Add the reference at the end.|référence
+citation|n|a mention of a source|Include a citation for each idea.|citation
+cite|v|to mention a source|Cite the author and year.|citer
+quote|v|to repeat someone's exact words|Do not quote too much.|citer (mot pour mot)
+paraphrase|v|to express the same idea in different words|Paraphrase the text in your own words.|paraphraser
+plagiarism|n|using someone's work without credit|Plagiarism is a serious offence.|plagiat
+peer review|n|evaluation of research by other experts|The article passed peer review.|évaluation par les pairs
+journal|n|a publication of research articles|The paper was published in a journal.|revue scientifique
+article|n|a piece of writing in a journal|I read an article on recharge.|article
+paper|n|a research article|She published a paper in 2024.|article (scientifique)
+publication|n|a published work|He has ten publications.|publication
+publish|v|to make research available to the public|We plan to publish the results.|publier
+thesis|n|a long piece of research for a degree|My Master's thesis will focus on mining.|mémoire, thèse
+dissertation|n|a long essay for a degree|The dissertation is 80 pages long.|mémoire
+supervisor|n|a professor who guides a student's research|My supervisor is a hydrogeologist.|directeur de recherche
+academic advisor|n|a professor who advises a student|Contact your academic advisor.|conseiller pédagogique
+laboratory member|n|a person who belongs to a research group|There are 12 laboratory members.|membre du laboratoire
+seminar|n|a meeting for discussing research|We have a weekly seminar.|séminaire
+conference|n|a large meeting of researchers|I presented at a conference.|conférence, colloque
+presentation|n|a talk about a topic|My presentation lasted 15 minutes.|présentation, exposé
+poster|n|a large sheet presenting research|I presented a poster at the conference.|poster
+lecture|n|a talk given to students|The lecture was about plate tectonics.|cours magistral
+credit|n|a unit of study completed|You need 30 credits to graduate.|crédit
+curriculum|n|the subjects in a course of study|The curriculum includes GIS.|programme d'études
+transcript|n|an official record of grades|Send your academic transcript.|relevé de notes
+GPA|n|Grade Point Average|The application form asks for your GPA.|moyenne générale
+degree certificate|n|an official document proving a degree|Attach your degree certificate.|attestation de diplôme
+recommendation letter|n|a letter supporting an application|I need two recommendation letters.|lettre de recommandation
+trainee engineer|n|a young engineer in a training programme|Trainee engineers rotate through each department.|ingénieur stagiaire
+prospective student|n|a student who may join|Prospective students should contact professors.|futur étudiant
+graduate school|n|a school for Master's and PhD studies|I applied to the graduate school of environmental studies.|école doctorale, cycle supérieur
+undergraduate|n|a student studying for a first degree|I am an undergraduate in geology.|étudiant en licence
+graduate|v|to complete a degree|I will graduate in 2027.|obtenir son diplôme
+enrol|v|to officially join a course|I want to enrol in a Master's programme.|s'inscrire
+scholarship|n|money given to support studies|The company offers a scholarship to young engineers.|bourse
+tuition fees|n|money paid for teaching|The company pays the tuition fees for the training.|frais de scolarité
+allowance|n|money given regularly|The monthly allowance is 144,000 yen.|allocation
+deadline|n|the latest time to do something|The deadline is 30 May.|date limite
+requirement|n|something that is needed|English level is a requirement.|exigence, condition
+criteria|n|standards used to judge (singular: criterion)|The selection criteria are clear.|critères
+eligible|adj|having the right to do or get something|You are eligible if you are under 35.|éligible
+eligibility|n|the right to apply|Check the eligibility conditions.|éligibilité
+selection|n|the process of choosing|The selection includes an interview.|sélection
+screening|n|the first selection step|Document screening takes one month.|présélection
+interview|n|a formal meeting with questions|The job interview is on Monday.|entretien
+written examination|n|a test on paper|There is a written examination in English.|épreuve écrite
+moreover|adv|in addition (formal)|Moreover, the method is cheap.|de plus
+furthermore|adv|in addition|Furthermore, the data are reliable.|en outre
+in addition|phr|also|In addition, we interviewed farmers.|en outre, de plus
+however|adv|but; despite this|However, the sample size was small.|cependant
+nevertheless|adv|despite that|Nevertheless, the results are useful.|néanmoins
+nonetheless|adv|despite this|The study is small; nonetheless, it is valuable.|néanmoins
+although|conj|despite the fact that|Although the data are limited, the trend is clear.|bien que
+whereas|conj|in contrast|The north is dry, whereas the south is humid.|tandis que
+while|conj|although; at the same time|While some studies agree, others do not.|alors que, bien que
+on the other hand|phr|introducing a contrasting point|On the other hand, the cost is high.|d'un autre côté
+in contrast|phr|showing a difference|In contrast, urban wells are safer.|en revanche
+despite|prep|without being affected by|Despite the rain, fieldwork continued.|malgré
+therefore|adv|for that reason|Therefore, monitoring is necessary.|par conséquent
+thus|adv|as a result|Thus, recharge has decreased.|ainsi
+consequently|adv|as a result|Consequently, wells dried up.|en conséquence
+as a result|phr|because of this|As a result, fish died.|en conséquence
+hence|adv|for this reason|Hence the need for this study.|d'où, c'est pourquoi
+due to|prep|because of|The decline is due to over-pumping.|en raison de
+owing to|prep|because of|Owing to the strike, the survey was delayed.|en raison de
+because of|prep|as a result of|Because of the rain, the road was closed.|à cause de
+since|conj|because|Since data are scarce, we used satellites.|puisque
+for instance|phr|for example|For instance, mercury is widely used.|par exemple
+for example|phr|as an example|For example, the mine recycles 80 % of its water.|par exemple
+such as|phr|like; for example|Heavy metals such as lead are toxic.|tel(s) que
+namely|adv|that is to say; specifically|Two methods, namely GIS and remote sensing, were used.|à savoir
+in particular|phr|especially|In particular, children are vulnerable.|en particulier
+firstly|adv|first, in a list|Firstly, we describe the study area.|premièrement
+secondly|adv|second, in a list|Secondly, we present the methods.|deuxièmement
+finally|adv|lastly|Finally, we discuss the results.|enfin
+subsequently|adv|afterwards|Samples were subsequently analysed.|ensuite, par la suite
+meanwhile|adv|at the same time|Meanwhile, demand continued to grow.|pendant ce temps
+in conclusion|phr|to finish|In conclusion, mining has serious impacts.|en conclusion
+to sum up|phr|to summarise|To sum up, three factors explain the decline.|en résumé
+overall|adv|in general|Overall, water quality is poor.|globalement
+in general|phr|usually; mostly|In general, deep wells are safer.|en général
+in other words|phr|explaining differently|In other words, the aquifer is overused.|en d'autres termes
+that is|phr|to explain more precisely|Recharge is low, that is, less than 50 mm per year.|c'est-à-dire
+similarly|adv|in the same way|Similarly, rivers are polluted.|de même
+likewise|adv|in the same way|Likewise, soil quality declined.|de même
+in comparison|phr|when compared|In comparison, the old plant uses more water.|en comparaison
+regarding|prep|about|Regarding methodology, we used surveys.|en ce qui concerne
+with respect to|phr|concerning|With respect to cost, the method is cheap.|en ce qui concerne
+in terms of|phr|regarding a particular aspect|In terms of quality, the water is safe.|en termes de
+according to|prep|as stated by|According to WHO, nitrate should not exceed 50 mg/L.|selon
+it is widely accepted that|phr|most people agree that|It is widely accepted that climate change is real.|il est largement admis que
+it is worth noting that|phr|it is important to mention|It is worth noting that data are scarce.|il convient de noter que
+it is likely that|phr|it is probable that|It is likely that recharge will decline.|il est probable que
+it appears that|phr|it seems that|It appears that the trend is reversing.|il semble que
+tend to|phr|to usually do|Shallow wells tend to be polluted.|avoir tendance à
+may|v|modal of possibility|This may explain the difference.|pouvoir (possibilité)
+might|v|modal of weaker possibility|Results might differ in other regions.|pourrait
+potentially|adv|possibly|This is potentially dangerous.|potentiellement
+approximately|adv|about; roughly|Approximately 60 % of wells are polluted.|environ
+roughly|adv|approximately|Roughly half of the samples exceeded the limit.|à peu près
+relatively|adv|compared with others|The cost is relatively low.|relativement
+considerably|adv|a lot|Water use has increased considerably.|considérablement
+significantly|adv|in an important way|Production increased significantly.|de manière significative
+slightly|adv|a little|Values decreased slightly.|légèrement
+gradually|adv|slowly over time|The water table is gradually falling.|progressivement
+rapidly|adv|quickly|The city is growing rapidly.|rapidement
+steadily|adv|at a regular rate|Demand rose steadily.|régulièrement
+respectively|adv|in the order mentioned|Values were 10 and 20 mg/L, respectively.|respectivement
+primarily|adv|mainly|The study is primarily qualitative.|principalement
+mainly|adv|mostly|The water is mainly used for drinking.|principalement
+largely|adv|to a great extent|The decline is largely due to mining.|en grande partie
+particularly|adv|especially|This is particularly true in the north.|particulièrement
+increasingly|adv|more and more|Water is increasingly scarce.|de plus en plus
+crucial|adj|extremely important|Monitoring is crucial.|crucial
+essential|adj|absolutely necessary|Clean water is essential.|essentiel
+fundamental|adj|basic and important|This is a fundamental problem.|fondamental
+key|adj|very important|Recharge is a key parameter.|clé
+major|adj|very important or large|Mining is a major cause of pollution.|majeur
+reliable|adj|able to be trusted|The data are reliable.|fiable
+accurate|adj|correct and exact|Accurate measurements are needed.|précis, exact
+valid|adj|logically correct; acceptable|The method is valid.|valide
+robust|adj|strong and reliable|The model is robust.|robuste
+consistent|adj|agreeing; not changing|The results are consistent with previous studies.|cohérent, conforme
+comprehensive|adj|complete; including everything|We present a comprehensive review.|exhaustif, complet
+novel|adj|new and original|This is a novel approach.|nouveau, inédit
+innovative|adj|using new ideas|An innovative method was developed.|innovant
+feasible|adj|possible to do|The project is feasible.|faisable
+appropriate|adj|suitable|Choose an appropriate method.|approprié
+relevant|adj|connected to the subject|Only relevant data were used.|pertinent
+empirical|adj|based on observation|We collected empirical data.|empirique
+qualitative|adj|based on descriptions, not numbers|Interviews provide qualitative data.|qualitatif
+quantitative|adj|based on numbers|Water analysis gives quantitative data.|quantitatif
+mixed methods|n|combining qualitative and quantitative methods|This study uses mixed methods.|méthodes mixtes
+interdisciplinary|adj|involving several fields of study|Water management is interdisciplinary.|interdisciplinaire
+spatial|adj|related to space or location|We analysed spatial patterns.|spatial
+temporal|adj|related to time|Temporal variations were observed.|temporel
+preliminary|adj|coming before the main part|Preliminary results are promising.|préliminaire
+expected results|n|the results you predict|The expected results include a risk map.|résultats attendus
+outcome|n|a result|The outcome of the project is a database.|résultat, aboutissement
+contribution|n|something that helps achieve a result|The main contribution is a new map.|contribution
+implication|n|a possible effect or result|The findings have policy implications.|implication
+application|n|practical use|The results have practical applications.|application
+policy maker|n|a person who makes government policies|The results will help policy makers.|décideur politique
+decision-making|n|the process of making decisions|Data support decision-making.|prise de décision
+argue|v|to give reasons to support an idea|The authors argue that recharge is overestimated.|soutenir, affirmer
+claim|v|to say something is true without full proof|Some authors claim that mining has no impact.|affirmer, prétendre
+state|v|to say formally|The report states that 40 % of wells are unsafe.|déclarer, indiquer
+note|v|to mention|It should be noted that the sample is small.|noter
+observe|v|to notice; to remark|We observed higher values in the dry season.|observer
+report|v|to describe findings|Previous studies reported similar results.|rapporter
+describe|v|to give details|Section 2 describes the study area.|décrire
+define|v|to explain the exact meaning|We define vulnerability as…|définir
+outline|v|to give the main points|This section outlines the methodology.|exposer, présenter
+present|v|to show or describe|We present the main findings.|présenter
+discuss|v|to consider and talk about|We discuss the implications.|discuter
+interpret|v|to explain the meaning|We interpret the results with caution.|interpréter
+attribute|v|to say something is caused by|The decline is attributed to drought.|attribuer
+account for|phr|to explain; to form a part|Agriculture accounts for 70 % of water use.|représenter, expliquer
+derive|v|to obtain from a source|Data were derived from satellite images.|tirer, dériver
+generate|v|to produce|The model generates flood maps.|générer
+predict|v|to say what will happen|The model predicts a decline in recharge.|prédire
+forecast|v|to predict the future|We forecast water demand for 2050.|prévoir
+validate|v|to prove that something is correct|We validated the model with field data.|valider
+verify|v|to check that something is true|We verified the coordinates.|vérifier
+monitor|v|to observe over time|We will monitor water levels monthly.|surveiller, suivre
+implement|v|to put into action|The plan will be implemented in 2028.|mettre en œuvre
+integrate|v|to combine|We integrate field data and satellite images.|intégrer
+enhance|v|to improve|This study will enhance our understanding.|améliorer, renforcer
+facilitate|v|to make easier|GIS facilitates data analysis.|faciliter
+enable|v|to make possible|This training will enable me to become a supervisor.|permettre
+ensure|v|to make certain|We must ensure data quality.|garantir, s'assurer
+establish|v|to set up; to prove|We established a monitoring network.|établir, mettre en place
+involve|v|to include as a necessary part|The project involves local communities.|impliquer
+require|v|to need|This method requires little equipment.|nécessiter
+consist of|phr|to be made of|The study consists of three phases.|consister en, se composer de
+comprise|v|to consist of|The network comprises 30 wells.|comprendre, comporter
+represent|v|to be a sign or example of|Each point represents a well.|représenter
+reflect|v|to show|The results reflect local conditions.|refléter
+affect|v|to have an influence on|Climate change affects recharge.|affecter
+influence|v|to have an effect on|Land use influences water quality.|influencer
+vary|v|to change; to be different|Values vary between 5 and 50.|varier
+differ|v|to be different|Results differ between regions.|différer
+exceed|v|to be more than|Concentrations exceeded the limit.|dépasser
+decline|v|to decrease|Rainfall declined by 10 %.|diminuer, décliner
+fluctuate|v|to go up and down|Water levels fluctuate seasonally.|fluctuer
+remain|v|to stay the same|The level remained stable.|rester
+peak|v|to reach the highest point|Rainfall peaks in June.|culminer, atteindre un pic
+expertise|n|special skill or knowledge|Our consultants have expertise in mine closure.|expertise
+knowledge gap|n|missing knowledge in a field|There is a knowledge gap on basement aquifers.|manque de connaissances
+evidence-based|adj|based on scientific evidence|We need evidence-based policies.|fondé sur des données probantes
+long-term goal|n|an aim for the distant future|My long-term goal is to work for the Ministry of Water.|objectif à long terme
+career plan|n|a plan for your future work|Describe your career plan after the Master's.|projet professionnel
+research plan|n|a document describing a proposed research project|The research plan is attached to the proposal.|projet de recherche
+field of study|n|the subject you study|My field of study is hydrogeology.|domaine d'études
+motivation|n|the reason you want to do something|Explain your motivation clearly.|motivation

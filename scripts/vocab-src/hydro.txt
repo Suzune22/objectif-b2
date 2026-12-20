@@ -1,0 +1,304 @@
+groundwater|n|water stored underground in soil and rock|Most villages depend on groundwater.|eaux souterraines
+surface water|n|water in rivers, lakes and lagoons|Surface water is easily polluted.|eaux de surface
+aquifer|n|a layer of rock that stores and transmits water|The aquifer supplies the whole town.|aquifère
+aquitard|n|a layer that slows down water movement|A clay aquitard separates the two aquifers.|aquitard (semi-perméable)
+aquiclude|n|a layer that does not let water pass|The shale acts as an aquiclude.|aquiclude (imperméable)
+confined aquifer|n|an aquifer between two impermeable layers|The confined aquifer is under pressure.|nappe captive
+unconfined aquifer|n|an aquifer with the water table as its upper limit|Unconfined aquifers are vulnerable to pollution.|nappe libre
+fractured aquifer|n|an aquifer where water flows through rock fractures|Granite areas have fractured aquifers.|aquifère fissuré
+water table|n|the upper surface of groundwater|The water table drops in the dry season.|niveau de la nappe
+saturated zone|n|the zone below the water table where pores are full of water|Wells must reach the saturated zone.|zone saturée
+unsaturated zone|n|the zone above the water table|Water moves slowly through the unsaturated zone.|zone non saturée
+recharge|n|water that enters an aquifer|Rainfall is the main source of recharge.|recharge
+discharge|n|water that leaves an aquifer or flows in a river|Groundwater discharge feeds the river.|décharge, débit
+infiltration|n|the movement of water into the soil|Infiltration is high in sandy soils.|infiltration
+percolation|n|the slow downward movement of water through soil|Percolation recharges the aquifer.|percolation
+runoff|n|water that flows over the land surface|Runoff carries pesticides to the river.|ruissellement
+evaporation|n|the change of water into vapour|Evaporation is high in the north.|évaporation
+evapotranspiration|n|water lost by evaporation and plant transpiration|Evapotranspiration reduces recharge.|évapotranspiration
+transpiration|n|water loss from plant leaves|Trees release water by transpiration.|transpiration
+precipitation|n|rain, snow or hail falling from clouds|Annual precipitation is 1,500 mm.|précipitations
+rainfall|n|the amount of rain in an area|Rainfall has decreased in recent decades.|pluviométrie
+water cycle|n|the continuous movement of water on Earth|The sun drives the water cycle.|cycle de l'eau
+water balance|n|the comparison of water inputs and outputs|We calculated the water balance of the basin.|bilan hydrique
+catchment|n|the area that drains into a river|The catchment covers 2,000 km².|bassin versant
+watershed|n|a catchment area; the line dividing two basins|Protecting the watershed protects water quality.|bassin versant, ligne de partage
+drainage basin|n|the land area drained by a river and its tributaries|The Comoé drainage basin is large.|bassin hydrographique
+tributary|n|a river that flows into a larger river|The Nzi is a tributary of the Bandama.|affluent
+stream|n|a small river|A stream runs behind the village.|ruisseau
+spring|n|a place where groundwater flows naturally to the surface|The village uses water from a spring.|source
+well|n|a hole dug to obtain water|The women collect water from the well.|puits
+hand pump|n|a pump operated by hand|The hand pump is broken.|pompe à motricité humaine
+pump|n|a machine that moves water|An electric pump fills the tank.|pompe
+pumping test|n|a test to measure how an aquifer responds to pumping|The pumping test lasted 72 hours.|essai de pompage
+yield|n|the amount of water a well can produce|The borehole yield is 5 m³/h.|débit (d'exploitation)
+drawdown|n|the lowering of the water level during pumping|The drawdown was 4 metres.|rabattement
+cone of depression|n|the funnel shape of the water table around a pumped well|A cone of depression forms around the well.|cône de rabattement
+hydraulic conductivity|n|how easily water moves through a material|Gravel has high hydraulic conductivity.|conductivité hydraulique
+transmissivity|n|the ability of an aquifer to transmit water through its thickness|The transmissivity is 50 m²/day.|transmissivité
+storativity|n|the volume of water an aquifer releases per unit decline in head|Confined aquifers have low storativity.|coefficient d'emmagasinement
+hydraulic head|n|the energy level of groundwater|Water flows from high to low hydraulic head.|charge hydraulique
+hydraulic gradient|n|the change in head over distance|The hydraulic gradient is gentle.|gradient hydraulique
+flow|n|the movement of water|Groundwater flow is very slow.|écoulement
+flow rate|n|the volume of water passing per unit time|The flow rate is measured in litres per second.|débit
+velocity|n|speed in a particular direction|Groundwater velocity is a few metres per year.|vitesse
+Darcy's law|n|the equation describing flow through porous media|Darcy's law links flow to the hydraulic gradient.|loi de Darcy
+piezometer|n|a tube used to measure groundwater level|We installed ten piezometers.|piézomètre
+piezometric map|n|a map showing groundwater levels|The piezometric map shows the flow direction.|carte piézométrique
+monitoring|n|regular observation and measurement|Groundwater monitoring is essential.|suivi, surveillance
+monitoring well|n|a well used to observe water level and quality|Monitoring wells surround the landfill.|puits d'observation
+water level|n|the height of the water surface|The water level rose after the rain.|niveau d'eau
+data logger|n|an electronic device that records measurements automatically|The data logger records water level every hour.|enregistreur de données
+time series|n|data measured at regular time intervals|The time series shows a falling trend.|série temporelle
+hydrograph|n|a graph showing river flow or water level over time|The hydrograph peaks in September.|hydrogramme
+flood|n|a large amount of water covering dry land|The flood destroyed many houses in Abidjan.|inondation
+flash flood|n|a sudden flood after heavy rain|Flash floods are common in the rainy season.|crue éclair
+drought|n|a long period with little or no rain|The drought killed the crops.|sécheresse
+water scarcity|n|a lack of enough water to meet needs|Water scarcity affects the north.|pénurie d'eau
+water stress|n|when water demand is higher than available supply|Many cities face water stress.|stress hydrique
+water demand|n|the amount of water people need|Water demand is increasing in Abidjan.|demande en eau
+water supply|n|the provision of water to people|The town's water supply comes from boreholes.|approvisionnement en eau
+drinking water|n|water safe for people to drink|Access to drinking water is a human right.|eau potable
+potable|adj|safe to drink|The water is not potable.|potable
+water quality|n|the chemical, physical and biological condition of water|We tested the water quality.|qualité de l'eau
+water treatment|n|processes that make water safe|The water treatment plant uses chlorine.|traitement de l'eau
+treatment plant|n|a facility where water or wastewater is cleaned|A new treatment plant was built.|station de traitement
+filtration|n|passing water through a filter|Sand filtration removes particles.|filtration
+chlorination|n|adding chlorine to kill bacteria|Chlorination makes water safe.|chloration
+disinfection|n|the killing of harmful microorganisms|Boiling is a simple disinfection method.|désinfection
+coagulation|n|making small particles stick together|Coagulation removes turbidity.|coagulation
+sedimentation tank|n|a tank where particles settle|Water rests in the sedimentation tank.|décanteur
+reservoir|n|a large natural or artificial lake used to store water|The reservoir supplies the city.|réservoir, retenue
+dam|n|a barrier built across a river to hold back water|The Kossou dam produces electricity.|barrage
+irrigation|n|supplying water to crops|Irrigation increases rice yields.|irrigation
+drip irrigation|n|irrigation that gives water drop by drop to plants|Drip irrigation saves water.|irrigation goutte à goutte
+water use efficiency|n|how well water is used|Farmers must improve water use efficiency.|efficacité de l'utilisation de l'eau
+wastewater|n|used water from homes and industry|Wastewater flows into the lagoon.|eaux usées
+sewage|n|waste water and human waste|Untreated sewage pollutes rivers.|eaux d'égout
+sanitation|n|systems for taking away waste and keeping places clean|Poor sanitation causes disease.|assainissement
+latrine|n|a simple toilet, often a pit|Latrines should be far from wells.|latrine
+septic tank|n|an underground tank for household sewage|Septic tanks can pollute groundwater.|fosse septique
+contamination|n|the presence of harmful substances|Bacterial contamination is common in shallow wells.|contamination
+contaminant|n|a harmful substance in water or soil|Nitrate is a common contaminant.|contaminant
+pollutant|n|a substance that pollutes|Mercury is a dangerous pollutant.|polluant
+nitrate|n|a nitrogen compound from fertilisers and waste|Nitrate levels exceed the WHO limit.|nitrate
+fluoride|n|a chemical that can be harmful at high levels in water|High fluoride damages teeth.|fluorure
+arsenic|n|a toxic element found in some groundwater|Arsenic can come from mining waste.|arsenic
+heavy metal|n|a toxic metal such as lead, mercury or cadmium|Heavy metals accumulate in fish.|métal lourd
+iron content|n|the amount of iron in water|High iron content makes water red.|teneur en fer
+salinity|n|the amount of salt in water|Salinity is high near the coast.|salinité
+saltwater intrusion|n|movement of seawater into a coastal aquifer|Over-pumping causes saltwater intrusion.|intrusion saline
+pH|n|a measure of acidity or alkalinity|The pH of the water is 6.5.|pH
+electrical conductivity|n|a measure of dissolved salts in water|Electrical conductivity increases with salinity.|conductivité électrique
+turbidity|n|cloudiness of water caused by particles|Turbidity is high after rain.|turbidité
+dissolved oxygen|n|oxygen present in water|Fish need dissolved oxygen.|oxygène dissous
+hardness of water|n|the amount of calcium and magnesium in water|Water hardness is high in limestone areas.|dureté de l'eau
+total dissolved solids|n|the total amount of dissolved substances|Total dissolved solids are below 500 mg/L.|résidu sec, TDS
+coliform bacteria|n|bacteria that indicate faecal contamination|Coliform bacteria were found in the well.|bactéries coliformes
+waterborne disease|n|a disease spread through contaminated water|Cholera is a waterborne disease.|maladie hydrique
+cholera|n|a serious disease caused by contaminated water|Clean water prevents cholera.|choléra
+typhoid|n|a fever caused by bacteria in food or water|Typhoid spreads through dirty water.|typhoïde
+guideline value|n|a recommended maximum concentration|The WHO guideline value for nitrate is 50 mg/L.|valeur guide
+standard|n|an official level of quality|The water meets national standards.|norme
+concentration|n|the amount of a substance in a volume|The concentration of lead is high.|concentration
+milligram per litre|n|a unit of concentration (mg/L)|Nitrate was 80 milligrams per litre.|milligramme par litre
+sampling|n|the process of taking samples|Sampling was done in May and October.|échantillonnage
+sampling point|n|a place where samples are taken|We selected 25 sampling points.|point de prélèvement
+field measurement|n|a measurement taken on site|pH is a field measurement.|mesure de terrain
+laboratory analysis|n|testing samples in a laboratory|Laboratory analysis took two weeks.|analyse en laboratoire
+major ions|n|the main dissolved ions in water such as calcium and chloride|We analysed the major ions.|ions majeurs
+hydrochemistry|n|the study of the chemistry of water|Hydrochemistry shows the water origin.|hydrochimie
+water type|n|a classification based on dominant ions|The water type is calcium bicarbonate.|faciès hydrochimique
+Piper diagram|n|a graph used to classify water chemistry|We plotted the results on a Piper diagram.|diagramme de Piper
+stable isotopes|n|non-radioactive isotopes used to trace water|Stable isotopes show the recharge origin.|isotopes stables
+tracer|n|a substance used to follow water movement|A dye tracer was injected into the well.|traceur
+residence time|n|the time water stays in an aquifer|The residence time is about 50 years.|temps de séjour
+vulnerability|n|how easily something can be harmed|We mapped groundwater vulnerability.|vulnérabilité
+vulnerability map|n|a map showing areas where groundwater is easily polluted|The vulnerability map guides land planning.|carte de vulnérabilité
+DRASTIC method|n|a method to assess aquifer vulnerability using seven parameters|We applied the DRASTIC method.|méthode DRASTIC
+protection zone|n|an area around a well where activities are restricted|Farming is banned in the protection zone.|périmètre de protection
+groundwater model|n|a computer simulation of groundwater flow|The groundwater model predicts drawdown.|modèle hydrogéologique
+MODFLOW|n|a widely used groundwater modelling software|We used MODFLOW to simulate the aquifer.|MODFLOW
+calibration|n|adjusting a model to match observations|Calibration improved the model.|calage
+simulation|n|imitating a process using a model|The simulation covers 20 years.|simulation
+scenario|n|a possible future situation|We tested three climate scenarios.|scénario
+over-exploitation|n|using a resource faster than it renews|Over-exploitation lowers the water table.|surexploitation
+depletion|n|reduction of a resource|Groundwater depletion is a global problem.|épuisement
+sustainable yield|n|the amount of water that can be pumped without long-term harm|We must respect the sustainable yield.|débit durable
+water resources|n|sources of water that are useful|Water resources are under pressure.|ressources en eau
+water management|n|planning and controlling the use of water|Good water management reduces conflicts.|gestion de l'eau
+IWRM|n|Integrated Water Resources Management|IWRM involves all water users.|GIRE (gestion intégrée)
+stakeholder|n|a person or group affected by a decision|We interviewed stakeholders.|partie prenante
+water governance|n|the rules and institutions that manage water|Water governance needs transparency.|gouvernance de l'eau
+water policy|n|government rules about water|The new water policy protects aquifers.|politique de l'eau
+water law|n|legislation on water use|The Water Code is the main water law.|loi sur l'eau
+allocation|n|the distribution of water among users|Water allocation must be fair.|allocation, répartition
+water user|n|a person or group that uses water|Farmers are the largest water users.|usager de l'eau
+water tariff|n|the price charged for water|The water tariff is too high for poor families.|tarif de l'eau
+access|n|the ability to obtain or use something|Many rural families lack access to safe water.|accès
+coverage|n|the percentage of people served|Water coverage is 70 % in rural areas.|taux de couverture
+infrastructure|n|basic systems such as pipes and roads|Water infrastructure is old.|infrastructure
+pipeline|n|a long pipe carrying liquid|The pipeline brings water from the river.|conduite, canalisation
+distribution network|n|the system of pipes that delivers water|The distribution network has many leaks.|réseau de distribution
+leak|n|a hole through which liquid escapes|Leaks waste 30 % of the water.|fuite
+water meter|n|a device that measures water use|Every house has a water meter.|compteur d'eau
+standpipe|n|a public tap|People queue at the standpipe.|borne-fontaine
+water tower|n|a tall tank that stores water|The water tower gives pressure to the network.|château d'eau
+storage tank|n|a container for storing water|Rainwater is collected in a storage tank.|citerne
+rainwater harvesting|n|collecting and storing rainwater|Rainwater harvesting helps in the dry season.|récupération des eaux de pluie
+desalination|n|removing salt from seawater|Desalination is expensive.|dessalement
+reuse|n|using something again|Wastewater reuse is growing.|réutilisation
+conservation|n|careful use to avoid waste|Water conservation is everyone's job.|préservation, économie
+hydrology|n|the study of water on Earth|Hydrology is linked to climate science.|hydrologie
+hydrogeology|n|the study of groundwater|I want to specialise in hydrogeology.|hydrogéologie
+hydrogeologist|n|a scientist who studies groundwater|The hydrogeologist chose the drilling site.|hydrogéologue
+geophysical survey|n|a study using physical methods to see underground|A geophysical survey located the fractures.|prospection géophysique
+electrical resistivity|n|a method measuring how rocks resist electric current|Electrical resistivity helps locate water.|résistivité électrique
+resistivity profile|n|a line of resistivity measurements|The resistivity profile shows a fracture zone.|profil de résistivité
+vertical electrical sounding|n|a resistivity method that measures layers with depth|We carried out ten vertical electrical soundings.|sondage électrique vertical
+success rate|n|the percentage of successful attempts|The borehole success rate is 60 %.|taux de réussite
+siting|n|choosing the location of a well|Good siting increases success.|implantation
+casing|n|a pipe placed in a borehole to support its walls|The casing is made of PVC.|tubage
+screen|n|a slotted pipe that lets water into a well|The screen is at 40 m depth.|crépine
+gravel pack|n|gravel placed around a well screen|The gravel pack stops sand entering.|massif filtrant
+well development|n|cleaning a new well to improve flow|Well development took one day.|développement du forage
+static water level|n|water level in a well when not pumping|The static water level is 12 m.|niveau statique
+dynamic water level|n|water level in a well during pumping|The dynamic water level is 20 m.|niveau dynamique
+river|n|a large natural flow of water|The Comoé is a long river.|fleuve, rivière
+riverbank|n|the land along the side of a river|Erosion damaged the riverbank.|berge
+riverbed|n|the bottom of a river|Gold is found in the riverbed.|lit de la rivière
+channel|n|the path where a river flows|The channel changes after floods.|chenal
+meander|n|a curve in a river|The river forms large meanders.|méandre
+wetland|n|land covered with water for part of the year|Wetlands filter pollutants.|zone humide
+swamp|n|wet land with trees|Mangrove swamps protect the coast.|marécage
+mangrove|n|trees that grow in salty coastal water|Mangroves are disappearing.|mangrove
+lake|n|a large area of water surrounded by land|Lake Buyo is an artificial lake.|lac
+pond|n|a small area of still water|Children swim in the pond.|étang, mare
+eutrophication|n|too many nutrients in water causing algae growth|Eutrophication kills fish in the lagoon.|eutrophisation
+algae|n|simple water plants|Green algae cover the water.|algues
+water hyacinth|n|a floating plant that blocks waterways|Water hyacinth covers the Ébrié Lagoon.|jacinthe d'eau
+sediment load|n|the amount of sediment carried by a river|The sediment load increases with mining.|charge sédimentaire
+siltation|n|the filling of water bodies with fine sediment|Siltation reduces reservoir capacity.|envasement
+flood risk|n|the chance and impact of flooding|Flood risk is high in low areas of Abidjan.|risque d'inondation
+early warning system|n|a system that warns people before a disaster|An early warning system saves lives.|système d'alerte précoce
+stormwater|n|rainwater that runs off streets|Stormwater drains are blocked by plastic.|eaux pluviales
+drainage|n|the removal of water from an area|Poor drainage causes flooding.|drainage
+gutter|n|a channel that carries away rainwater|Clean the gutters before the rainy season.|caniveau, gouttière
+impervious surface|n|a surface that water cannot pass through, like concrete|Impervious surfaces increase runoff.|surface imperméable
+urbanisation|n|the growth of cities|Urbanisation reduces groundwater recharge.|urbanisation
+seasonal|adj|changing with the seasons|River flow is seasonal.|saisonnier
+rainy season|n|the period of the year with most rain|The long rainy season starts in April.|saison des pluies
+dry season|n|the period of the year with little rain|Wells dry up in the dry season.|saison sèche
+annual|adj|happening once a year|The annual rainfall is 1,800 mm.|annuel
+mean|n|the average value|The mean temperature is 26 °C.|moyenne
+peak flow|n|the maximum flow of a river|Peak flow occurs in October.|débit de pointe
+base flow|n|the part of river flow fed by groundwater|Base flow keeps the river running in the dry season.|débit de base
+low flow|n|the minimum flow of a river|Low flow occurs in March.|étiage
+gauging station|n|a place where river flow is measured|The gauging station records daily flow.|station hydrométrique
+rain gauge|n|an instrument that measures rainfall|Install the rain gauge in an open area.|pluviomètre
+weather station|n|a place with instruments to measure weather|The weather station records temperature and rain.|station météorologique
+dataset|n|a collection of data|The dataset covers 30 years.|jeu de données
+trend|n|a general direction of change|There is a downward trend in rainfall.|tendance
+variability|n|how much something changes|Rainfall variability is high.|variabilité
+uncertainty|n|lack of certainty|There is uncertainty in the model results.|incertitude
+assess|v|to evaluate|We assessed the water quality.|évaluer
+monitor|v|to observe and check over time|We monitor groundwater levels monthly.|surveiller, suivre
+pump out|phr|to remove water with a pump|They pumped out the flooded mine.|pomper, évacuer
+drill|v|to make a hole with a machine|They drilled a new borehole.|forer
+purify|v|to make clean|Purify the water before drinking.|purifier
+filter|v|to pass through a filter|Filter the water through cloth.|filtrer
+boil|v|to heat until it bubbles|Boil water for one minute.|bouillir
+supply|v|to provide|The dam supplies water to three towns.|approvisionner
+deplete|v|to reduce greatly|Over-pumping depletes aquifers.|épuiser
+replenish|v|to fill again|Rain replenishes the aquifer.|reconstituer
+contaminate|v|to make impure|Latrines can contaminate wells.|contaminer
+leach|v|to wash out substances through soil|Fertilisers leach into groundwater.|lessiver
+overflow|v|to flow over the edges|The river overflowed its banks.|déborder
+flood|v|to cover with water|Heavy rain flooded the streets.|inonder
+dry up|phr|to become completely dry|The well dried up in March.|se tarir
+seep|v|to flow slowly through small openings|Water seeps through the dam.|suinter
+saturated|adj|completely full of water|The soil is saturated.|saturé
+shallow|adj|not deep|Shallow wells are easily polluted.|peu profond
+deep|adj|going far down|The deep aquifer is protected.|profond
+brackish|adj|slightly salty|The coastal wells have brackish water.|saumâtre
+fresh water|n|water that is not salty|Only 3 % of Earth's water is fresh water.|eau douce
+safe water|n|water that is not dangerous to drink|Safe water reduces child mortality.|eau saine
+SDG 6|n|the UN Sustainable Development Goal on clean water and sanitation|SDG 6 aims for water for all by 2030.|ODD 6
+ONEP|n|the national office for drinking water in Côte d'Ivoire|ONEP manages rural water supply.|ONEP (Office national de l'eau potable)
+SODECI|n|the company that distributes water in Côte d'Ivoire|SODECI supplies water to Abidjan.|SODECI
+Ébrié Lagoon|n|the large lagoon around Abidjan|The Ébrié Lagoon is heavily polluted.|lagune Ébrié
+Bandama|n|the longest river in Côte d'Ivoire|The Bandama crosses the country from north to south.|Bandama
+Comoé|n|a major river in eastern Côte d'Ivoire|The Comoé National Park is named after the river.|Comoé
+Sassandra|n|a major river in western Côte d'Ivoire|The Buyo dam is on the Sassandra.|Sassandra
+transboundary|adj|crossing national borders|The Volta is a transboundary river.|transfrontalier
+alluvial aquifer|n|an aquifer in river sediments|The alluvial aquifer is shallow and productive.|nappe alluviale
+coastal aquifer|n|an aquifer near the sea|The coastal aquifer of Abidjan is very important.|aquifère côtier
+Continental Terminal|n|the sandy aquifer that supplies Abidjan|Abidjan's water comes from the Continental Terminal aquifer.|Continental terminal
+basement aquifer|n|an aquifer in weathered and fractured crystalline rock|Most of Côte d'Ivoire relies on basement aquifers.|aquifère de socle
+weathered zone|n|the upper layer of altered rock|The weathered zone stores most of the water.|zone altérée
+fissure|n|a long narrow crack|Water flows along fissures.|fissure
+conceptual model|n|a simplified description of how a system works|We built a conceptual model of the aquifer.|modèle conceptuel
+boundary condition|n|a condition set at the edge of a model|The river is a boundary condition in the model.|condition aux limites
+spatial distribution|n|how something is spread across an area|We mapped the spatial distribution of nitrate.|répartition spatiale
+interpolation|n|estimating values between known points|Kriging is an interpolation method.|interpolation
+kriging|n|a geostatistical interpolation method|Kriging produced the water table map.|krigeage
+geostatistics|n|statistics applied to spatial data|Geostatistics helps map pollution.|géostatistique
+correlation|n|a relationship between two variables|There is a strong correlation between rain and recharge.|corrélation
+principal component analysis|n|a statistical method that reduces many variables to a few|Principal component analysis grouped the samples.|analyse en composantes principales
+water quality index|n|a single number summarising water quality|The water quality index is poor.|indice de qualité de l'eau
+remediation|n|cleaning up polluted soil or water|Remediation of the site will take years.|dépollution, remédiation
+point source|n|pollution from one identifiable place|A factory pipe is a point source.|source ponctuelle
+non-point source|n|pollution from many spread-out sources|Agriculture is a non-point source of nitrate.|source diffuse
+landfill|n|a place where waste is buried|The Akouédo landfill threatened groundwater.|décharge
+leachate|n|liquid that drains from a landfill|Leachate contains heavy metals.|lixiviat
+plume|n|an area of polluted groundwater spreading from a source|The contamination plume moves towards the river.|panache de pollution
+attenuation|n|natural reduction of pollution|Natural attenuation reduces the plume.|atténuation
+groundwater abstraction|n|taking water from an aquifer|Groundwater abstraction has doubled.|prélèvement d'eau souterraine
+abstraction|n|removal of water from a source|Abstraction licences control water use.|prélèvement
+permit|n|an official document giving permission|You need a permit to drill a borehole.|autorisation, permis
+water footprint|n|the total water used to produce something|Cocoa has a large water footprint.|empreinte eau
+virtual water|n|water used to produce goods that are traded|Food imports contain virtual water.|eau virtuelle
+hydropower|n|electricity produced by moving water|Hydropower supplies 30 % of Ivorian electricity.|hydroélectricité
+spillway|n|a channel that releases excess water from a dam|The spillway was opened during the flood.|évacuateur de crues
+water conflict|n|a dispute over water|Water conflicts occur between farmers and herders.|conflit lié à l'eau
+herder|n|a person who looks after animals|Herders bring cattle to the river.|éleveur, berger
+livestock|n|farm animals|Livestock need water in the dry season.|bétail
+water point|n|a place where people get water|The village has three water points.|point d'eau
+maintenance|n|keeping equipment in good condition|Maintenance of hand pumps is often neglected.|entretien
+breakdown|n|a failure of a machine|Pump breakdowns leave villages without water.|panne
+user committee|n|a local group that manages a water point|The user committee collects money for repairs.|comité de gestion
+cost recovery|n|getting back the costs of a service from users|Cost recovery helps maintain water systems.|recouvrement des coûts
+affordability|n|whether people can pay for something|Water affordability is a concern.|accessibilité financière
+equity|n|fairness|Water equity means access for everyone.|équité
+gender|n|the social roles of men and women|Women carry the burden of water collection; gender matters.|genre
+water-saving|adj|using less water|Water-saving taps reduce consumption.|économe en eau
+consumption|n|the amount used|Domestic water consumption is 40 litres per person per day.|consommation
+per capita|adv|for each person|Water use per capita is rising.|par habitant
+domestic use|n|water used in homes|Domestic use includes cooking and washing.|usage domestique
+industrial use|n|water used by factories|Industrial use is growing in San-Pédro.|usage industriel
+agricultural use|n|water used for farming|Agricultural use is the largest share.|usage agricole
+water quality monitoring|n|regular testing of water|Water quality monitoring must be continuous.|suivi de la qualité de l'eau
+baseline|n|initial measurements used for comparison|We need baseline data before mining starts.|état de référence
+threshold|n|a level at which something starts to happen|The nitrate threshold was exceeded.|seuil
+exceed|v|to be greater than a limit|Lead levels exceeded the standard.|dépasser
+comply with|phr|to obey a rule or standard|The water complies with WHO standards.|être conforme à
+outlet|n|the place where water flows out|The lagoon outlet is at Grand-Bassam.|exutoire
+inlet|n|the place where water flows in|The inlet brings seawater into the lagoon.|entrée, passe
+estuarine|adj|relating to an estuary|Estuarine water is brackish.|estuarien
+tidal|adj|relating to tides|Tidal movements affect the lagoon.|des marées
+tide|n|the regular rise and fall of the sea|The tide is high in the evening.|marée
+sea level|n|the average height of the sea surface|Sea level is rising.|niveau de la mer
+storm surge|n|a rise of seawater caused by a storm|Storm surge flooded the coast.|onde de tempête
+coastal erosion|n|loss of land along the coast|Coastal erosion threatens Grand-Lahou.|érosion côtière
+groundwater dependent ecosystem|n|an ecosystem that needs groundwater|Wetlands are groundwater dependent ecosystems.|écosystème dépendant des eaux souterraines
+springline|n|a line of springs along a slope|Villages grew along the springline.|ligne de sources
+artesian|adj|describing groundwater that rises naturally under pressure|The artesian well flows without a pump.|artésien
+head loss|n|loss of pressure as water flows|Head loss increases in long pipes.|perte de charge
+pressure|n|force on a surface|Water pressure is low on the hill.|pression
+solar pump|n|a pump powered by solar panels|Solar pumps are ideal for remote villages.|pompe solaire
+borehole log|n|a record of rocks and water found while drilling|The borehole log shows clay at 10 m.|log de forage
+lithological log|n|a description of rock types with depth|The lithological log helps design the well.|coupe lithologique
+specific capacity|n|well yield per unit of drawdown|Specific capacity indicates well performance.|débit spécifique
+recovery test|n|measuring water level rise after pumping stops|The recovery test confirmed transmissivity.|essai de remontée
+Theis method|n|a classical method to analyse pumping tests|We used the Theis method.|méthode de Theis
+hydrogeological map|n|a map showing aquifers and water points|The hydrogeological map shows productive zones.|carte hydrogéologique

@@ -1,0 +1,133 @@
+/** Synthèse et reconnaissance vocales du navigateur (Web Speech API) + enregistrement audio. */
+import { capsNow, inArtifact } from './platform'
+
+/** Synthèse vocale du navigateur. */
+export const ttsSupported = typeof window !== 'undefined' && 'speechSynthesis' in window
+
+/**
+ * Voix Claude (page publiée sur claude.ai) : utilisée seulement si le navigateur n'a pas de voix
+ * pour la langue demandée ou pas de synthèse vocale du tout.
+ */
+function claudeVoiceFor(lang: string) {
+  const t = capsNow().tts
+  if (!t) return null
+  if (!ttsSupported) return t
+  const voices = speechSynthesis.getVoices()
+  if (!voices.length) return t
+  return voices.some((v) => v.lang.toLowerCase().startsWith(lang.slice(0, 2).toLowerCase())) ? null : t
+}
+
+/** Vrai si un bouton « écouter » peut fonctionner ici. */
+export const canSpeak = () => ttsSupported || !!capsNow().tts
+
+export function englishVoices(): SpeechSynthesisVoice[] {
+  if (!ttsSupported) return []
+  return speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith('en'))
+}
+
+/** Les voix se chargent de façon asynchrone sur Chrome/Android. */
+export function onVoicesReady(cb: () => void) {
+  if (!ttsSupported) return () => {}
+  speechSynthesis.addEventListener('voiceschanged', cb)
+  cb()
+  return () => speechSynthesis.removeEventListener('voiceschanged', cb)
+}
+
+export interface SpeakOptions { rate?: number; voiceURI?: string; lang?: string; onEnd?: () => void; onBoundary?: (charIndex: number) => void }
+
+export function speak(text: string, opts: SpeakOptions = {}) {
+  const lang = opts.lang ?? 'en-GB'
+  const claude = claudeVoiceFor(lang)
+  if (claude) {
+    stopSpeaking()
+    const done = () => opts.onEnd?.()
+    claude.speak(text.slice(0, 2000), { rate: Math.min(1.5, Math.max(0.7, opts.rate ?? 0.9)), language: lang.slice(0, 2) }).then(done, done)
+    return
+  }
+  if (!ttsSupported) return
+  speechSynthesis.cancel()
+  // Chrome coupe parfois les longs textes : on découpe par phrases.
+  const chunks = text.match(/[^.!?]+[.!?]+["')\]]*|[^.!?]+$/g) ?? [text]
+  const voices = speechSynthesis.getVoices()
+  const voice = voices.find((v) => v.voiceURI === opts.voiceURI) ?? voices.find((v) => v.lang === (opts.lang ?? 'en-GB')) ?? voices.find((v) => v.lang.startsWith('en'))
+  let offset = 0
+  chunks.forEach((chunk, i) => {
+    const u = new SpeechSynthesisUtterance(chunk.trim())
+    u.lang = voice?.lang ?? opts.lang ?? 'en-GB'
+    if (voice) u.voice = voice
+    u.rate = opts.rate ?? 0.9
+    const base = offset
+    u.onboundary = (e) => opts.onBoundary?.(base + e.charIndex)
+    if (i === chunks.length - 1) u.onend = () => opts.onEnd?.()
+    offset += chunk.length
+    speechSynthesis.speak(u)
+  })
+}
+
+export function stopSpeaking() {
+  if (ttsSupported) speechSynthesis.cancel()
+  capsNow().tts?.stop().catch(() => {})
+}
+
+// --- Reconnaissance vocale ---
+type Recognition = {
+  lang: string; continuous: boolean; interimResults: boolean
+  start(): void; stop(): void; abort(): void
+  onresult: ((e: { resultIndex: number; results: ArrayLike<{ isFinal: boolean; 0: { transcript: string } }> }) => void) | null
+  onerror: ((e: { error: string }) => void) | null
+  onend: (() => void) | null
+}
+const RecognitionCtor: (new () => Recognition) | undefined =
+  typeof window !== 'undefined' ? ((window as unknown as Record<string, unknown>).SpeechRecognition ?? (window as unknown as Record<string, unknown>).webkitSpeechRecognition) as (new () => Recognition) | undefined : undefined
+
+/** Reconnaissance vocale du navigateur ; bloquée dans la page publiée (on y utilise la dictée de claude.ai). */
+export const sttSupported = !!RecognitionCtor && !inArtifact
+
+export interface Listener { stop(): void }
+
+/** Démarre une dictée continue ; onText reçoit (texte final cumulé, texte provisoire). */
+export function startListening(onText: (finalText: string, interim: string) => void, onStop: (error?: string) => void, lang = 'en-US'): Listener | null {
+  if (!RecognitionCtor) return null
+  const rec = new RecognitionCtor()
+  rec.lang = lang
+  rec.continuous = true
+  rec.interimResults = true
+  let finalText = ''
+  let stopped = false
+  rec.onresult = (e) => {
+    let interim = ''
+    for (let i = e.resultIndex; i < e.results.length; i++) {
+      const r = e.results[i]
+      if (r.isFinal) finalText += r[0].transcript.trim() + ' '
+      else interim += r[0].transcript
+    }
+    onText(finalText.trim(), interim)
+  }
+  rec.onerror = (e) => { if (e.error !== 'no-speech' && e.error !== 'aborted') { stopped = true; onStop(e.error) } }
+  // Android arrête la reconnaissance après un silence : on relance tant que l'utilisateur n'a pas cliqué sur Stop.
+  rec.onend = () => { if (!stopped) { try { rec.start() } catch { onStop() } } else onStop() }
+  rec.start()
+  return { stop: () => { stopped = true; rec.stop() } }
+}
+
+// --- Enregistrement audio (pour se réécouter) ---
+export const recorderSupported = typeof window !== 'undefined' && !inArtifact && !!navigator.mediaDevices?.getUserMedia && typeof MediaRecorder !== 'undefined'
+
+export async function startRecording(): Promise<{ stop: () => Promise<string> }> {
+  const stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+  const rec = new MediaRecorder(stream)
+  const chunks: Blob[] = []
+  rec.ondataavailable = (e) => chunks.push(e.data)
+  rec.start()
+  return {
+    stop: () => new Promise((resolve) => {
+      rec.onstop = () => {
+        stream.getTracks().forEach((t) => t.stop())
+        resolve(URL.createObjectURL(new Blob(chunks, { type: rec.mimeType })))
+      }
+      rec.stop()
+    }),
+  }
+}
+
+export const wordCount = (s: string) => (s.trim().match(/\S+/g) ?? []).length

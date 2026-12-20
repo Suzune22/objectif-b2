@@ -1,0 +1,301 @@
+petroleum|n|a natural liquid made of hydrocarbons; crude oil|Petroleum is used to make fuels.|pétrole
+crude oil|n|unrefined petroleum|Crude oil is sent to the refinery.|pétrole brut
+oil|n|a thick liquid fuel from under the ground|Côte d'Ivoire produces oil offshore.|pétrole, huile
+natural gas|n|a gas fuel found underground, mainly methane|Natural gas produces electricity.|gaz naturel
+hydrocarbon|n|a compound of hydrogen and carbon|Oil and gas are hydrocarbons.|hydrocarbure
+oil and gas|n|the petroleum industry|The oil and gas sector attracts investment.|pétrole et gaz
+upstream|adj|related to exploration and production|Upstream activities include drilling.|amont
+midstream|adj|related to transport and storage of oil and gas|Pipelines are midstream infrastructure.|intermédiaire (midstream)
+downstream|adj|related to refining and selling products|Refineries are downstream.|aval
+source rock|n|rock rich in organic matter that generates oil|Shale is a common source rock.|roche mère
+reservoir rock|n|porous rock that stores oil or gas|Sandstone is a good reservoir rock.|roche réservoir
+cap rock|n|an impermeable layer that stops oil escaping|Salt can act as a cap rock.|roche couverture
+seal|n|an impermeable layer that traps hydrocarbons|The shale forms a seal.|couverture, étanchéité
+trap|n|a geological structure where oil accumulates|An anticline is a structural trap.|piège
+structural trap|n|a trap formed by folding or faulting|Most oil fields are structural traps.|piège structural
+stratigraphic trap|n|a trap formed by changes in rock layers|Stratigraphic traps are harder to find.|piège stratigraphique
+migration|n|the movement of oil from source to reservoir|Oil migration takes millions of years.|migration
+maturation|n|the process by which organic matter becomes oil|Maturation needs heat and time.|maturation
+kerogen|n|organic matter in rocks that can produce oil|Kerogen turns into oil when heated.|kérogène
+organic matter|n|material from dead plants and animals|Source rocks are rich in organic matter.|matière organique
+oil window|n|the temperature range in which oil forms|The oil window is 60–120 °C.|fenêtre à huile
+petroleum system|n|all elements needed for an oil accumulation|A petroleum system needs source, reservoir, seal and trap.|système pétrolier
+sedimentary basin|n|a large area where sediments accumulated|Oil is found in sedimentary basins.|bassin sédimentaire
+oil field|n|an area with oil wells|The Baleine oil field was discovered in 2021.|gisement pétrolier
+gas field|n|an area producing natural gas|The gas field supplies power plants.|gisement gazier
+Baleine field|n|a large offshore oil and gas discovery in Côte d'Ivoire|The Baleine field started production in 2023.|champ Baleine
+discovery well|n|the first well that finds oil in a new field|The discovery well found 80 m of oil.|puits de découverte
+exploration well|n|a well drilled to search for oil|The exploration well was dry.|puits d'exploration
+appraisal well|n|a well drilled to measure the size of a discovery|Two appraisal wells confirmed the field.|puits d'appréciation
+production well|n|a well used to extract oil|There are 20 production wells.|puits de production
+injection well|n|a well used to inject water or gas|Injection wells maintain pressure.|puits d'injection
+dry hole|n|a well that finds no oil|The first well was a dry hole.|puits sec
+wildcat|n|an exploration well in an unproven area|The wildcat well was risky.|puits d'exploration (wildcat)
+seismic survey|n|using sound waves to image rocks underground|A 3D seismic survey was acquired offshore.|campagne sismique
+seismic data|n|information from seismic surveys|Geologists interpret seismic data.|données sismiques
+3D seismic|n|three-dimensional seismic imaging|3D seismic reduces drilling risk.|sismique 3D
+reflection|n|a sound wave bouncing back from a rock layer|Strong reflections show the reservoir.|réflexion
+well log|n|a record of rock properties measured in a well|The well log shows high porosity.|diagraphie
+wireline logging|n|measuring rock properties with tools lowered on a cable|Wireline logging was done after drilling.|diagraphie au câble
+gamma ray log|n|a log measuring natural radioactivity|The gamma ray log identifies shale.|diagraphie gamma ray
+resistivity log|n|a log measuring electrical resistance|High resistivity indicates oil.|diagraphie de résistivité
+net pay|n|the thickness of reservoir containing producible oil|The net pay is 30 metres.|épaisseur utile
+oil in place|n|the total amount of oil in a reservoir|Oil in place is 2 billion barrels.|huile en place
+recoverable reserves|n|oil that can be produced economically|Recoverable reserves are 600 million barrels.|réserves récupérables
+proven reserves|n|reserves with high certainty|Proven reserves increased.|réserves prouvées
+recovery factor|n|the percentage of oil that can be produced|The recovery factor is 35 %.|taux de récupération
+barrel|n|a unit of oil volume (159 litres)|The field produces 50,000 barrels per day.|baril
+barrels per day|n|a unit of oil production rate|Production reached 60,000 barrels per day.|barils par jour
+cubic feet|n|a unit of gas volume|Gas reserves are measured in cubic feet.|pieds cubes
+drilling rig|n|a structure with equipment to drill wells|The drilling rig works offshore.|appareil de forage
+offshore platform|n|a structure in the sea for drilling or production|The offshore platform houses 100 workers.|plateforme offshore
+drillship|n|a ship used to drill in deep water|The drillship drilled in 2,000 m of water.|navire de forage
+FPSO|n|Floating Production Storage and Offloading vessel|The FPSO stores oil before export.|FPSO (unité flottante de production)
+subsea|adj|on the sea floor|Subsea wells are connected to the FPSO.|sous-marin
+deepwater|adj|in very deep water|Deepwater drilling is expensive.|en eaux profondes
+drill bit|n|the cutting tool at the bottom of a drill string|The drill bit is made of diamond.|trépan, outil de forage
+drill string|n|the connected pipes used in drilling|The drill string is 4 km long.|train de tiges
+drilling mud|n|fluid used to cool the bit and control pressure|Drilling mud carries cuttings to the surface.|boue de forage
+cuttings|n|rock fragments produced by drilling|Geologists examine the cuttings.|déblais de forage
+blowout|n|an uncontrolled release of oil or gas from a well|A blowout caused the Deepwater Horizon disaster.|éruption (de puits)
+blowout preventer|n|a device that seals a well in an emergency|The blowout preventer failed.|obturateur anti-éruption
+well control|n|managing pressure to prevent blowouts|Well control training is mandatory.|contrôle de puits
+wellhead|n|the equipment at the top of a well|Oil flows from the wellhead.|tête de puits
+completion|n|preparing a well for production|Well completion takes two weeks.|complétion
+perforation|n|holes made in casing to let oil flow|Perforation connects the well to the reservoir.|perforation
+hydraulic fracturing|n|injecting fluid at high pressure to crack rock (fracking)|Hydraulic fracturing is controversial.|fracturation hydraulique
+fracking|n|hydraulic fracturing|Fracking is banned in some countries.|fracturation hydraulique
+shale oil|n|oil produced from shale rock|Shale oil changed US production.|pétrole de schiste
+shale gas|n|gas produced from shale rock|Shale gas needs fracking.|gaz de schiste
+conventional|adj|produced by traditional methods|Conventional oil flows naturally.|conventionnel
+unconventional|adj|needing special methods to produce|Shale gas is unconventional.|non conventionnel
+enhanced oil recovery|n|methods to increase the oil produced|Enhanced oil recovery uses CO2 injection.|récupération assistée
+water injection|n|injecting water to push oil to wells|Water injection maintains pressure.|injection d'eau
+gas flaring|n|burning unwanted gas at oil sites|Gas flaring wastes energy and pollutes.|torchage
+flare|n|a flame burning waste gas|The flare is visible at night.|torchère
+associated gas|n|gas produced with oil|Associated gas is used for electricity.|gaz associé
+production sharing contract|n|an agreement sharing oil between a state and a company|The production sharing contract was signed in 2017.|contrat de partage de production
+petroleum code|n|the law regulating oil activities|The petroleum code was revised.|code pétrolier
+PETROCI|n|the national oil company of Côte d'Ivoire|PETROCI is a partner in the Baleine field.|PETROCI
+national oil company|n|a state-owned petroleum company|Many countries have a national oil company.|compagnie pétrolière nationale
+oil major|n|one of the largest oil companies|Oil majors invest in renewables.|major pétrolière
+operator|n|the company that manages oil operations|ENI is the operator of the Baleine field.|opérateur
+joint venture|n|a business shared by two or more companies|The field is a joint venture.|coentreprise
+licence block|n|an area granted for oil exploration|Côte d'Ivoire has more than 50 licence blocks.|bloc pétrolier
+bidding round|n|a process for awarding oil blocks|The government launched a bidding round.|appel d'offres
+signature bonus|n|money paid when signing an oil contract|The signature bonus was 10 million dollars.|bonus de signature
+oil revenue|n|income from oil|Oil revenue must be managed well.|recettes pétrolières
+oil price|n|the market price of oil|The oil price fell in 2020.|prix du pétrole
+Brent|n|a benchmark price for crude oil|Brent was 80 dollars a barrel.|Brent
+OPEC|n|Organization of the Petroleum Exporting Countries|OPEC controls supply.|OPEP
+refinery|n|a factory that turns crude oil into products|SIR is the refinery in Abidjan.|raffinerie
+refining|n|the process of turning crude oil into useful products|Refining produces petrol and diesel.|raffinage
+SIR|n|Société Ivoirienne de Raffinage, the Abidjan refinery|SIR processes crude from Nigeria and Côte d'Ivoire.|SIR
+distillation|n|separating liquids by boiling and condensing|Distillation is the first step in refining.|distillation
+fractional distillation|n|separating crude oil into fractions by boiling point|Fractional distillation takes place in a column.|distillation fractionnée
+distillation column|n|a tall tower used to separate oil fractions|The distillation column is 50 m tall.|colonne de distillation
+atmospheric distillation|n|distillation at normal pressure|Atmospheric distillation separates light products.|distillation atmosphérique
+vacuum distillation|n|distillation at low pressure|Vacuum distillation treats heavy residues.|distillation sous vide
+fraction|n|a part of crude oil with a certain boiling range|The kerosene fraction is used for jet fuel.|fraction, coupe
+boiling point|n|the temperature at which a liquid boils|Petrol has a low boiling point.|point d'ébullition
+cracking|n|breaking large hydrocarbon molecules into smaller ones|Cracking produces more petrol.|craquage
+catalytic cracking|n|cracking with a catalyst|Catalytic cracking increases gasoline yield.|craquage catalytique
+hydrocracking|n|cracking with hydrogen|Hydrocracking produces clean diesel.|hydrocraquage
+reforming|n|changing the structure of molecules to improve quality|Reforming increases the octane number.|reformage
+catalyst|n|a substance that speeds up a reaction|Platinum is used as a catalyst.|catalyseur
+desulphurisation|n|removing sulphur from fuels|Desulphurisation reduces pollution.|désulfuration
+hydrotreating|n|removing impurities using hydrogen|Hydrotreating removes sulphur.|hydrotraitement
+sulphur content|n|the amount of sulphur in fuel|Low sulphur content is required.|teneur en soufre
+sweet crude|n|crude oil with little sulphur|Sweet crude is easier to refine.|brut doux
+sour crude|n|crude oil with a lot of sulphur|Sour crude needs more treatment.|brut soufré
+light crude|n|crude oil with low density|Light crude produces more petrol.|brut léger
+heavy crude|n|crude oil with high density|Heavy crude is cheaper.|brut lourd
+API gravity|n|a measure of how heavy or light oil is|API gravity above 31 means light crude.|densité API
+viscosity|n|how thick a liquid is|Heavy oil has high viscosity.|viscosité
+petrol|n|fuel for cars (gasoline in American English)|The price of petrol increased.|essence
+gasoline|n|American word for petrol|Gasoline is made in refineries.|essence
+diesel fuel|n|fuel used in diesel engines|Trucks use diesel fuel.|gazole
+kerosene|n|a fuel used for lamps and jets|Kerosene is used in lamps.|kérosène, pétrole lampant
+jet fuel|n|fuel for aircraft|Jet fuel is a kerosene product.|carburéacteur
+liquefied petroleum gas|n|gas such as butane used for cooking (LPG)|Many families cook with liquefied petroleum gas.|gaz de pétrole liquéfié (GPL)
+butane|n|a gas used for cooking|A butane bottle costs 2,000 CFA.|butane
+fuel oil|n|heavy oil used in power plants and ships|Ships burn fuel oil.|fioul
+bitumen|n|a black sticky substance used for roads|Bitumen comes from refining.|bitume
+asphalt|n|a mixture of bitumen and gravel for roads|The road is covered with asphalt.|asphalte
+lubricant|n|oil used to reduce friction|Engines need lubricants.|lubrifiant
+petrochemical|n|a chemical made from oil or gas|Plastics are petrochemicals.|produit pétrochimique
+petrochemistry|n|the chemistry of petroleum products|Petrochemistry produces plastics.|pétrochimie
+naphtha|n|a light oil fraction used for petrochemicals|Naphtha is used to make plastics.|naphta
+octane number|n|a measure of petrol quality|Super petrol has a high octane number.|indice d'octane
+cetane number|n|a measure of diesel quality|Good diesel has a high cetane number.|indice de cétane
+throughput|n|the amount processed in a period|Refinery throughput is 80,000 barrels per day.|capacité de traitement
+capacity|n|the maximum amount that can be processed|The refinery capacity will increase.|capacité
+yield|n|the amount of product obtained|The petrol yield is 30 %.|rendement
+storage tank|n|a large container for oil|Storage tanks hold crude oil.|réservoir de stockage
+tank farm|n|a group of storage tanks|The tank farm is near the port.|parc de stockage
+terminal|n|a facility for loading and unloading oil|The oil terminal is in Vridi.|terminal
+tanker|n|a ship or truck that carries oil|An oil tanker arrived at the port.|pétrolier, camion-citerne
+pipeline|n|a long pipe for transporting oil or gas|A gas pipeline connects the field to the power plant.|oléoduc, gazoduc
+pump station|n|a facility that pushes oil through a pipeline|Pump stations are placed every 100 km.|station de pompage
+compressor|n|a machine that increases gas pressure|Compressors move gas through pipelines.|compresseur
+LNG|n|liquefied natural gas|Mozambique exports LNG.|GNL (gaz naturel liquéfié)
+liquefaction|n|cooling gas to make it liquid|Gas liquefaction needs very low temperatures.|liquéfaction
+regasification|n|turning LNG back into gas|Regasification terminals are on the coast.|regazéification
+power plant|n|a facility that produces electricity|The gas power plant supplies Abidjan.|centrale électrique
+thermal power|n|electricity from burning fuels|Thermal power uses natural gas.|énergie thermique
+energy security|n|reliable access to energy|LNG imports support energy security.|sécurité énergétique
+energy mix|n|the combination of energy sources used|The energy mix includes gas and hydropower.|mix énergétique
+fuel subsidy|n|government money to keep fuel prices low|Fuel subsidies cost billions.|subvention aux carburants
+pump price|n|the price of fuel at the station|The pump price of diesel rose.|prix à la pompe
+filling station|n|a place where you buy fuel|The filling station is open all night.|station-service
+distribution|n|delivering products to customers|Fuel distribution is done by trucks.|distribution
+marketing|n|selling and promoting products|Petroleum marketing companies sell fuel.|commercialisation
+retail|n|selling to the public|Fuel retail is competitive.|vente au détail
+oil spill|n|a release of oil into the environment|The oil spill polluted the beach.|marée noire, déversement
+spill response|n|actions to contain and clean oil spills|Spill response teams used booms.|lutte antipollution
+boom|n|a floating barrier used to contain oil|Booms stopped the oil spreading.|barrage flottant
+dispersant|n|a chemical that breaks oil into droplets|Dispersants were sprayed on the slick.|dispersant
+oil slick|n|a layer of oil floating on water|An oil slick reached the coast.|nappe de pétrole
+contaminated soil|n|soil polluted by chemicals|Contaminated soil was removed.|sol contaminé
+bioremediation|n|using microorganisms to clean pollution|Bioremediation can treat oil-polluted soil.|bioremédiation
+produced water|n|water that comes out of wells with oil|Produced water contains salts and oil.|eau de production
+drilling waste|n|waste produced by drilling|Drilling waste must be treated.|déchets de forage
+decommissioning|n|safely closing and removing oil installations|Decommissioning of old platforms is costly.|démantèlement
+abandonment|n|permanently sealing a well|Well abandonment requires cement plugs.|abandon (de puits)
+health, safety and environment|n|HSE: rules to protect people and nature|HSE is the priority on the platform.|hygiène, sécurité et environnement (HSE)
+HSE|n|Health, Safety and Environment|The HSE manager inspects the site.|HSE
+permit to work|n|a document authorising dangerous work|You need a permit to work on the tank.|permis de travail
+hazard|n|something that can cause harm|Hydrogen sulphide is a serious hazard.|danger
+hydrogen sulphide|n|a toxic gas that smells of rotten eggs (H2S)|Hydrogen sulphide can kill.|sulfure d'hydrogène
+fire safety|n|measures to prevent and fight fires|Fire safety drills happen monthly.|sécurité incendie
+explosion|n|a violent burst|The explosion damaged the plant.|explosion
+flammable|adj|burning easily|Petrol is highly flammable.|inflammable
+leak detection|n|finding leaks in pipes or tanks|Leak detection uses sensors.|détection de fuites
+corrosion|n|damage to metal by chemical reaction|Corrosion causes pipeline leaks.|corrosion
+maintenance|n|keeping equipment working|Regular maintenance prevents accidents.|maintenance
+shutdown|n|a period when a plant stops operating|The refinery shutdown lasted a month.|arrêt technique
+process engineer|n|an engineer who designs and improves industrial processes|The process engineer optimised the column.|ingénieur procédés
+petroleum engineer|n|an engineer who develops oil and gas fields|Petroleum engineers design wells.|ingénieur pétrolier
+reservoir engineer|n|an engineer who studies how fluids flow in a reservoir|The reservoir engineer estimated reserves.|ingénieur réservoir
+petroleum geologist|n|a geologist who searches for oil|Petroleum geologists interpret seismic data.|géologue pétrolier
+geoscientist|n|a scientist who studies the Earth|Geoscientists work in exploration teams.|géoscientifique
+reservoir simulation|n|computer modelling of fluid flow in a reservoir|Reservoir simulation predicts production.|simulation de réservoir
+production profile|n|a forecast of production over time|The production profile peaks in year three.|profil de production
+plateau production|n|a period of stable maximum production|Plateau production lasts five years.|production en plateau
+decline rate|n|how fast production decreases|The decline rate is 10 % per year.|taux de déclin
+water cut|n|the percentage of water in produced fluids|The water cut is increasing.|teneur en eau (water cut)
+gas-oil ratio|n|the ratio of gas to oil produced|The gas-oil ratio is rising.|rapport gaz-huile
+pressure maintenance|n|keeping reservoir pressure high|Pressure maintenance improves recovery.|maintien de pression
+flow assurance|n|ensuring oil and gas flow in pipes|Wax causes flow assurance problems.|garantie d'écoulement
+wax|n|a solid substance that forms in cold oil|Wax blocks pipelines.|paraffine
+emulsion|n|a mixture of oil and water|The emulsion must be separated.|émulsion
+separator|n|equipment that separates oil, gas and water|The separator works at high pressure.|séparateur
+crude export|n|selling crude oil abroad|Crude export brings foreign currency.|exportation de brut
+import dependence|n|relying on imports|Many countries have high energy import dependence.|dépendance aux importations
+energy transition|n|moving from fossil fuels to clean energy|Oil companies must plan for the energy transition.|transition énergétique
+stranded assets|n|resources that lose value due to climate policy|Some oil reserves may become stranded assets.|actifs échoués
+carbon capture and storage|n|capturing CO2 and storing it underground (CCS)|Carbon capture and storage uses depleted reservoirs.|captage et stockage du carbone (CSC)
+CCS|n|Carbon Capture and Storage|Norway is testing CCS under the North Sea.|CSC
+low-carbon|adj|producing little carbon dioxide|Gas is a low-carbon alternative to coal.|bas carbone
+biofuel|n|fuel made from plants|Biofuels can be made from palm oil.|biocarburant
+methane emissions|n|releases of methane from oil and gas activities|Methane emissions must be reduced.|émissions de méthane
+venting|n|releasing gas directly into the air|Venting is worse than flaring.|dégazage
+drill|v|to make a well|They will drill three wells.|forer
+explore|v|to search for oil or gas|Companies explore offshore.|explorer
+produce|v|to extract oil or gas|The field produces 50,000 barrels a day.|produire
+refine|v|to purify crude oil into products|Crude is refined at SIR.|raffiner
+distil|v|to separate by boiling and condensing|Crude oil is distilled.|distiller
+transport|v|to move from one place to another|Pipelines transport gas.|transporter
+store|v|to keep for later use|Oil is stored in tanks.|stocker
+flare|v|to burn waste gas|They flare associated gas.|torcher
+inject|v|to force a fluid into something|They inject water into the reservoir.|injecter
+leak|v|to let liquid or gas escape|The pipeline leaked.|fuir
+spill|v|to accidentally pour out|Oil spilled into the sea.|se déverser
+contain|v|to keep within limits|They contained the spill.|contenir, circonscrire
+basin analysis|n|the study of how a sedimentary basin formed|Basin analysis helps predict oil.|analyse de bassin
+passive margin|n|a continental edge without plate boundary activity|The Ivorian coast is a passive margin.|marge passive
+transform margin|n|a continental margin formed along a transform fault|The Côte d'Ivoire–Ghana margin is a transform margin.|marge transformante
+turbidite|n|sediment deposited by an underwater density current|Turbidites form deepwater reservoirs.|turbidite
+deltaic|adj|related to a delta|Deltaic sands are good reservoirs.|deltaïque
+salt dome|n|a dome-shaped mass of salt that can trap oil|Salt domes trap oil in the Gulf of Mexico.|dôme de sel
+play|n|a group of fields with similar geology|The Cretaceous play is productive offshore.|play (concept pétrolier)
+prospect evaluation|n|assessing the chance of finding oil in a prospect|Prospect evaluation estimates risk.|évaluation de prospect
+chance of success|n|the probability that a well finds oil|The chance of success is 25 %.|probabilité de succès
+geological risk|n|uncertainty about the presence of oil|Geological risk is high in frontier basins.|risque géologique
+frontier basin|n|a basin with little exploration|Frontier basins offer big discoveries.|bassin frontière
+mature basin|n|a well-explored basin|The North Sea is a mature basin.|bassin mature
+Cretaceous|n|a geological period from 145 to 66 million years ago|The reservoir is Cretaceous sandstone.|Crétacé
+Albian|n|a stage of the Early Cretaceous|Albian sandstones are productive.|Albien
+core analysis|n|laboratory study of rock cores|Core analysis measured permeability.|analyse de carottes
+petrophysics|n|the study of rock and fluid properties|Petrophysics uses well logs.|pétrophysique
+saturation|n|the fraction of pore space filled by a fluid|Oil saturation is 70 %.|saturation
+water saturation|n|the fraction of pores filled with water|Low water saturation is good.|saturation en eau
+oil-water contact|n|the boundary between oil and water in a reservoir|The oil-water contact is at 3,200 m.|contact huile-eau
+gas cap|n|a layer of gas above oil in a reservoir|The field has a gas cap.|calotte de gaz
+condensate|n|light liquid hydrocarbons from gas|The well produces gas and condensate.|condensat
+wet gas|n|natural gas containing liquids|Wet gas must be processed.|gaz humide
+dry gas|n|natural gas with almost no liquids|Dry gas is mainly methane.|gaz sec
+gas processing plant|n|a facility that cleans natural gas|The gas processing plant removes water.|usine de traitement du gaz
+dehydration|n|removing water|Gas dehydration prevents corrosion.|déshydratation
+sweetening|n|removing sulphur compounds from gas|Gas sweetening removes H2S.|adoucissement
+field development plan|n|a plan to develop an oil or gas field|The field development plan was approved.|plan de développement du champ
+first oil|n|the first production from a new field|First oil from Baleine came in 2023.|premier baril
+phased development|n|developing a field in several stages|Baleine uses phased development.|développement par phases
+local refining|n|refining oil inside the country|Local refining reduces imports.|raffinage local
+refinery margin|n|the profit from refining a barrel|Refinery margins were low.|marge de raffinage
+product slate|n|the range of products a refinery makes|The product slate includes LPG and diesel.|gamme de produits
+blending|n|mixing products to meet specifications|Blending produces the final petrol.|mélange
+specification|n|a detailed technical requirement|The diesel meets the specification.|spécification
+quality control|n|checking products meet standards|Quality control tests every batch.|contrôle qualité
+laboratory test|n|a test done in a laboratory|The laboratory test measured sulphur.|essai de laboratoire
+sample point|n|a place where product samples are taken|The sample point is on the pipeline.|point d'échantillonnage
+heat exchanger|n|equipment that transfers heat between fluids|The heat exchanger warms the crude.|échangeur de chaleur
+furnace|n|equipment that heats crude to high temperature|The furnace heats oil to 350 °C.|four
+boiler|n|a vessel that produces steam|The boiler supplies steam to the plant.|chaudière
+valve|n|a device that controls flow|Close the valve.|vanne
+pressure gauge|n|an instrument that shows pressure|Read the pressure gauge.|manomètre
+control room|n|the room where operators monitor the plant|The control room operates 24 hours a day.|salle de contrôle
+control room operator|n|a worker who monitors a plant from the control room|The control room operator raised the alarm.|opérateur de salle de contrôle
+shift|n|a period of work|The night shift starts at 10 p.m.|poste, équipe
+offshore worker|n|a person working on an oil platform|Offshore workers stay 28 days at sea.|travailleur offshore
+helicopter transfer|n|transporting workers by helicopter|Helicopter transfer is used for offshore crews.|transfert en hélicoptère
+supply vessel|n|a ship that brings supplies to platforms|The supply vessel brought water.|navire de ravitaillement
+mooring|n|ropes or chains that keep a vessel in place|The FPSO mooring is very strong.|amarrage
+riser|n|a pipe connecting the seabed to a floating platform|The riser carries oil up to the FPSO.|riser, colonne montante
+flowline|n|a pipe carrying fluids from wells|Flowlines connect wells to the manifold.|conduite d'écoulement
+manifold|n|a set of pipes and valves that combine flows|The manifold collects oil from four wells.|collecteur
+metering|n|measuring the quantity of fluid|Metering is required for taxation.|comptage
+custody transfer|n|the point where ownership of oil changes|Custody transfer happens at the terminal.|transfert de propriété
+export terminal|n|a terminal where oil is loaded for export|The export terminal can load large tankers.|terminal d'exportation
+cargo|n|goods carried by ship|The cargo was one million barrels.|cargaison
+spot market|n|a market for immediate delivery|Crude is sold on the spot market.|marché au comptant
+oil trader|n|a person or company that buys and sells oil|Oil traders follow prices closely.|négociant en pétrole
+price volatility|n|frequent price changes|Price volatility affects budgets.|volatilité des prix
+geopolitics|n|how geography affects international politics|Oil and geopolitics are linked.|géopolitique
+energy policy|n|government plans for energy|The new energy policy favours gas.|politique énergétique
+gas-to-power|n|using natural gas to produce electricity|Gas-to-power projects are expanding.|production d'électricité à partir du gaz
+domestic market|n|the market inside a country|Some gas is reserved for the domestic market.|marché intérieur
+local content policy|n|rules requiring local workers and suppliers|The local content policy trains Ivorians.|politique de contenu local
+capacity building|n|developing skills and knowledge|Capacity building is part of the contract.|renforcement des capacités
+training centre|n|a place for professional training|The oil training centre is in Abidjan.|centre de formation
+technician|n|a skilled worker who maintains equipment|Technicians repair the compressors.|technicien
+apprenticeship|n|training on the job|He did an apprenticeship at SIR.|apprentissage
+environmental regulation|n|rules to protect the environment|Oil activities follow environmental regulations.|réglementation environnementale
+offshore pollution|n|pollution from activities at sea|Offshore pollution threatens fisheries.|pollution en mer
+oil sheen|n|a thin shiny layer of oil on water|An oil sheen was seen near the platform.|irisation (film d'huile)
+tar ball|n|a small lump of weathered oil on a beach|Tar balls appeared on the beach.|boulette de goudron
+coastal sensitivity map|n|a map of coastal areas at risk from oil spills|The coastal sensitivity map shows mangroves.|carte de sensibilité du littoral
+contingency plan|n|a plan for possible emergencies|The oil spill contingency plan was tested.|plan d'urgence
+drill|n|an exercise to practise emergency response|We held an evacuation drill.|exercice (d'urgence)
+evacuation|n|moving people out of danger|The evacuation took ten minutes.|évacuation
+muster point|n|a safe place to gather in an emergency|Go to the muster point.|point de rassemblement
+lifeboat|n|a boat used to escape from a platform|Each platform has lifeboats.|canot de sauvetage
+gas detector|n|a device that detects dangerous gases|Wear a gas detector.|détecteur de gaz
+ignition source|n|anything that can start a fire|Phones are ignition sources.|source d'inflammation
+hot work|n|work producing sparks or flames|Hot work needs a permit.|travaux par point chaud
+gas flaring reduction|n|programmes to burn less waste gas|Gas flaring reduction improves air quality.|réduction du torchage
+offtake|n|the purchase or removal of produced oil|The offtake agreement was signed.|enlèvement (de production)
+crude assay|n|a laboratory analysis of crude oil properties|The crude assay shows low sulphur.|analyse de brut
+petroleum product|n|a fuel or material made from crude oil|Petroleum products are imported by ship.|produit pétrolier
+oil sands|n|sand containing heavy oil (bitumen)|Canada has huge oil sands.|sables bitumineux
+oil shale|n|rock containing kerogen that can produce oil|Oil shale must be heated.|schiste bitumineux

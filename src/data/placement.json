@@ -1,0 +1,36 @@
+[
+  { "id": "p01", "level": "A1", "skill": "grammar", "q": "My name ___ Kouadio.", "options": ["am", "is", "are", "be"], "answer": 1 },
+  { "id": "p02", "level": "A1", "skill": "grammar", "q": "___ you a student?", "options": ["Do", "Is", "Are", "Am"], "answer": 2 },
+  { "id": "p03", "level": "A1", "skill": "vocab", "q": "The opposite of \"hot\" is ___.", "options": ["warm", "cold", "big", "wet"], "answer": 1 },
+  { "id": "p04", "level": "A1", "skill": "grammar", "q": "She ___ in Abidjan.", "options": ["live", "living", "lives", "is live"], "answer": 2 },
+  { "id": "p05", "level": "A1", "skill": "vocab", "q": "We drink ___ when we are thirsty.", "options": ["bread", "water", "rice", "paper"], "answer": 1 },
+  { "id": "p06", "level": "A1", "skill": "reading", "passage": "Aya is 21. She studies geology at university. She has two brothers. She likes football and music.", "q": "What does Aya study?", "options": ["Music", "Football", "Geology", "Medicine"], "answer": 2 },
+
+  { "id": "p07", "level": "A2", "skill": "grammar", "q": "Yesterday, we ___ to the river to take samples.", "options": ["go", "went", "gone", "goes"], "answer": 1 },
+  { "id": "p08", "level": "A2", "skill": "grammar", "q": "This rock is ___ than that one.", "options": ["hard", "hardest", "harder", "more hard"], "answer": 2 },
+  { "id": "p09", "level": "A2", "skill": "vocab", "q": "A place where you can borrow books is a ___.", "options": ["library", "bookshop", "laboratory", "classroom"], "answer": 0 },
+  { "id": "p10", "level": "A2", "skill": "grammar", "q": "How ___ water do you drink every day?", "options": ["many", "much", "lot", "few"], "answer": 1 },
+  { "id": "p11", "level": "A2", "skill": "vocab", "q": "I am ___ in environmental science.", "options": ["interesting", "interested", "interest", "interests"], "answer": 1 },
+  { "id": "p12", "level": "A2", "skill": "reading", "passage": "The village has only one well. In the dry season, the water level is very low, so women wake up at 4 a.m. to collect water before the well is empty.", "q": "Why do women wake up early?", "options": ["Because it is cold", "Because the well can become empty", "Because they go to school", "Because the well is far"], "answer": 1 },
+
+  { "id": "p13", "level": "B1", "skill": "grammar", "q": "I ___ English since 2024.", "options": ["learn", "learned", "have been learning", "am learning"], "answer": 2 },
+  { "id": "p14", "level": "B1", "skill": "grammar", "q": "If I ___ the scholarship, I will study in Kyoto.", "options": ["get", "will get", "got", "would get"], "answer": 0 },
+  { "id": "p15", "level": "B1", "skill": "grammar", "q": "The samples ___ in the laboratory last week.", "options": ["analysed", "were analysed", "have analysed", "are analysing"], "answer": 1 },
+  { "id": "p16", "level": "B1", "skill": "vocab", "q": "Gold miners often use mercury, ___ is very toxic.", "options": ["who", "where", "which", "what"], "answer": 2 },
+  { "id": "p17", "level": "B1", "skill": "vocab", "q": "___ the heavy rain, the team continued the fieldwork.", "options": ["Although", "Despite", "Because", "However"], "answer": 1 },
+  { "id": "p18", "level": "B1", "skill": "reading", "passage": "Artisanal gold mining provides income for thousands of young people in northern Côte d'Ivoire. However, the use of mercury to separate gold from sediment pollutes rivers and threatens the health of miners and their families.", "q": "What is the main problem mentioned?", "options": ["Young people have no jobs", "Gold prices are falling", "Mercury causes pollution and health risks", "Rivers are drying up"], "answer": 2 },
+
+  { "id": "p19", "level": "B2", "skill": "grammar", "q": "If the company had treated its waste, the river ___ polluted.", "options": ["wouldn't be", "won't be", "wouldn't have been", "isn't"], "answer": 2 },
+  { "id": "p20", "level": "B2", "skill": "grammar", "q": "Not only ___ the project reduce pollution, but it also creates jobs.", "options": ["does", "is", "it", "do"], "answer": 0 },
+  { "id": "p21", "level": "B2", "skill": "vocab", "q": "The results ___ that nitrate levels are increasing, but more data are needed.", "options": ["prove", "suggest", "deny", "ignore"], "answer": 1 },
+  { "id": "p22", "level": "B2", "skill": "vocab", "q": "The government must ___ stricter regulations on mining waste.", "options": ["enforce", "enhance", "enable", "endure"], "answer": 0 },
+  { "id": "p23", "level": "B2", "skill": "grammar", "q": "___ in 1972, the Kossou dam created the largest lake in the country.", "options": ["Building", "Built", "Having built", "To build"], "answer": 1 },
+  { "id": "p24", "level": "B2", "skill": "reading", "passage": "Although groundwater is often considered a safe source of drinking water, shallow wells located near latrines are frequently contaminated by nitrate and bacteria. Consequently, protecting the area around wells is as important as drilling new ones.", "q": "What is the author's main argument?", "options": ["Groundwater is always safe", "New wells are not necessary", "Well protection is as important as building new wells", "Latrines should be built near wells"], "answer": 2 },
+
+  { "id": "p25", "level": "C1", "skill": "grammar", "q": "Rarely ___ such a comprehensive dataset on West African aquifers.", "options": ["we have seen", "have we seen", "we saw", "did we have seen"], "answer": 1 },
+  { "id": "p26", "level": "C1", "skill": "vocab", "q": "The findings ___ previous assumptions about recharge in basement aquifers.", "options": ["call into question", "call off", "call for", "call up"], "answer": 0 },
+  { "id": "p27", "level": "C1", "skill": "vocab", "q": "The policy had ___ consequences: it reduced mercury use but pushed miners into illegal sites.", "options": ["unanimous", "unintended", "unanswered", "uneventful"], "answer": 1 },
+  { "id": "p28", "level": "C1", "skill": "grammar", "q": "Had the data been available earlier, the authorities ___ the crisis.", "options": ["could have prevented", "can prevent", "could prevent", "had prevented"], "answer": 0 },
+  { "id": "p29", "level": "C1", "skill": "vocab", "q": "Choose the most precise academic word: The model ___ the observed water levels well.", "options": ["does", "replicates", "makes", "gets"], "answer": 1 },
+  { "id": "p30", "level": "C1", "skill": "reading", "passage": "While remote sensing offers an unprecedented capacity to monitor land-use change at regional scales, its utility for detecting small artisanal mining sites remains constrained by cloud cover and spatial resolution, particularly during the rainy season.", "q": "According to the text, what limits remote sensing?", "options": ["Its high cost", "Clouds and image resolution", "Lack of regional data", "The dry season"], "answer": 1 }
+]

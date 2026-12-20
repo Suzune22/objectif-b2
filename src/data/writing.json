@@ -1,0 +1,663 @@
+{
+ "daily": [
+  {
+   "id": "d01",
+   "phase": 1,
+   "mode": "write",
+   "prompt": "Introduce yourself: name, age, city, studies, hobbies.",
+   "fr": "Présentez-vous : nom, âge, ville, études, loisirs.",
+   "minWords": 60
+  },
+  {
+   "id": "d02",
+   "phase": 1,
+   "mode": "speak",
+   "prompt": "Describe your typical day from morning to evening.",
+   "fr": "Décrivez votre journée type du matin au soir.",
+   "minWords": 60
+  },
+  {
+   "id": "d03",
+   "phase": 1,
+   "mode": "write",
+   "prompt": "Describe your hometown. What is it famous for?",
+   "fr": "Décrivez votre ville natale. Pour quoi est-elle célèbre ?",
+   "minWords": 70
+  },
+  {
+   "id": "d04",
+   "phase": 1,
+   "mode": "speak",
+   "prompt": "Talk about a field trip or a memorable day at university (past tense).",
+   "fr": "Racontez une sortie de terrain ou une journée marquante à l'université (prétérit).",
+   "minWords": 70
+  },
+  {
+   "id": "d05",
+   "phase": 1,
+   "mode": "write",
+   "prompt": "Compare two energy sources (for example solar and diesel): cost, reliability, pollution.",
+   "fr": "Comparez deux sources d'énergie (par exemple le solaire et le diesel) : coût, fiabilité, pollution.",
+   "minWords": 80
+  },
+  {
+   "id": "d06",
+   "phase": 1,
+   "mode": "speak",
+   "prompt": "What are your career plans for the next two years?",
+   "fr": "Quels sont vos projets professionnels pour les deux prochaines années ?",
+   "minWords": 70
+  },
+  {
+   "id": "d07",
+   "phase": 1,
+   "mode": "write",
+   "prompt": "Write safety rules for visitors to a mine (use must, mustn't, should).",
+   "fr": "Rédigez des consignes de sécurité pour les visiteurs d'une mine (must, mustn't, should).",
+   "minWords": 70
+  },
+  {
+   "id": "d08",
+   "phase": 1,
+   "mode": "speak",
+   "prompt": "Describe your experiences: places you have visited, things you have learned (present perfect).",
+   "fr": "Parlez de vos expériences : lieux visités, choses apprises (present perfect).",
+   "minWords": 70
+  },
+  {
+   "id": "d09",
+   "phase": 2,
+   "mode": "write",
+   "prompt": "Describe the water supply in your village or neighbourhood. What are the problems?",
+   "fr": "Décrivez l'approvisionnement en eau de votre village ou quartier. Quels sont les problèmes ?",
+   "minWords": 100
+  },
+  {
+   "id": "d10",
+   "phase": 2,
+   "mode": "speak",
+   "prompt": "Explain the rock cycle as if you were teaching a younger student.",
+   "fr": "Expliquez le cycle des roches comme si vous l'enseigniez à un plus jeune.",
+   "minWords": 90
+  },
+  {
+   "id": "d11",
+   "phase": 2,
+   "mode": "write",
+   "prompt": "Describe a laboratory or field method you know, using the passive voice.",
+   "fr": "Décrivez une méthode de laboratoire ou de terrain que vous connaissez, au passif.",
+   "minWords": 100
+  },
+  {
+   "id": "d12",
+   "phase": 2,
+   "mode": "speak",
+   "prompt": "If you were the Minister of Environment, what would you do first? (second conditional)",
+   "fr": "Si vous étiez ministre de l'Environnement, que feriez-vous en premier ? (conditionnel 2)",
+   "minWords": 90
+  },
+  {
+   "id": "d13",
+   "phase": 2,
+   "mode": "write",
+   "prompt": "Summarise a scientific article or a reading text from this app in your own words.",
+   "fr": "Résumez avec vos propres mots un article scientifique ou un texte de lecture de l'application.",
+   "minWords": 100
+  },
+  {
+   "id": "d14",
+   "phase": 2,
+   "mode": "speak",
+   "prompt": "What are the advantages and disadvantages of gold mining for your country?",
+   "fr": "Quels sont les avantages et inconvénients de l'orpaillage pour votre pays ?",
+   "minWords": 100
+  },
+  {
+   "id": "d15",
+   "phase": 2,
+   "mode": "write",
+   "prompt": "Explain the causes and consequences of deforestation in Côte d'Ivoire (use linking words).",
+   "fr": "Expliquez les causes et conséquences de la déforestation en Côte d'Ivoire (utilisez des connecteurs).",
+   "minWords": 120
+  },
+  {
+   "id": "d16",
+   "phase": 2,
+   "mode": "speak",
+   "prompt": "Describe a project you worked on at university or at work.",
+   "fr": "Décrivez un projet sur lequel vous avez travaillé à l'université ou au travail.",
+   "minWords": 100
+  },
+  {
+   "id": "d17",
+   "phase": 3,
+   "mode": "write",
+   "prompt": "IELTS Task 2 style (short): Some people think environmental protection is the government's responsibility. Others think individuals must act. Discuss both views.",
+   "fr": "Style IELTS Task 2 (court) : protection de l'environnement, responsabilité de l'État ou des individus ? Discutez les deux points de vue.",
+   "minWords": 150
+  },
+  {
+   "id": "d18",
+   "phase": 3,
+   "mode": "speak",
+   "prompt": "IELTS Speaking Part 2: Describe a natural place you have visited. Say where it is, when you went, what you did, and why you liked it.",
+   "fr": "IELTS Speaking partie 2 : décrivez un lieu naturel visité (où, quand, ce que vous avez fait, pourquoi vous l'avez aimé). Parlez 2 minutes.",
+   "minWords": 150
+  },
+  {
+   "id": "d19",
+   "phase": 3,
+   "mode": "write",
+   "prompt": "Write the 'Background' section of your technical proposal (draft).",
+   "fr": "Rédigez la section « Contexte » de votre proposition technique (brouillon).",
+   "minWords": 150
+  },
+  {
+   "id": "d20",
+   "phase": 3,
+   "mode": "speak",
+   "prompt": "IELTS Speaking Part 3: Should developing countries prioritise economic growth or environmental protection?",
+   "fr": "IELTS Speaking partie 3 : les pays en développement doivent-ils privilégier la croissance ou l'environnement ?",
+   "minWords": 130
+  },
+  {
+   "id": "d21",
+   "phase": 3,
+   "mode": "write",
+   "prompt": "Write the 'Problem and objectives' section of your technical proposal (draft).",
+   "fr": "Rédigez la section « Problème et objectifs » de votre proposition technique (brouillon).",
+   "minWords": 150
+  },
+  {
+   "id": "d22",
+   "phase": 3,
+   "mode": "speak",
+   "prompt": "IELTS Speaking Part 2: Describe a skill you would like to learn. Explain why and how.",
+   "fr": "IELTS Speaking partie 2 : décrivez une compétence que vous aimeriez acquérir, pourquoi et comment.",
+   "minWords": 150
+  },
+  {
+   "id": "d23",
+   "phase": 3,
+   "mode": "write",
+   "prompt": "Write the 'Method' section of your technical proposal (draft).",
+   "fr": "Rédigez la section « Méthode » de votre proposition technique (brouillon).",
+   "minWords": 150
+  },
+  {
+   "id": "d24",
+   "phase": 3,
+   "mode": "speak",
+   "prompt": "Explain your technical project in two minutes to a manager who is not an engineer.",
+   "fr": "Expliquez votre projet technique en deux minutes à un responsable qui n'est pas ingénieur.",
+   "minWords": 150
+  },
+  {
+   "id": "d25",
+   "phase": 4,
+   "mode": "speak",
+   "prompt": "Please introduce yourself (job interview, 1 minute).",
+   "fr": "Présentez-vous (entretien d'embauche, 1 minute).",
+   "minWords": 120
+  },
+  {
+   "id": "d26",
+   "phase": 4,
+   "mode": "write",
+   "prompt": "Write an email to a recruiter to apply for an engineering position.",
+   "fr": "Écrivez un e-mail à un recruteur pour postuler à un poste d'ingénieur.",
+   "minWords": 180
+  },
+  {
+   "id": "d27",
+   "phase": 4,
+   "mode": "speak",
+   "prompt": "Why do you want to work in the mining, oil or energy sector?",
+   "fr": "Pourquoi voulez-vous travailler dans les mines, le pétrole ou l'énergie ?",
+   "minWords": 130
+  },
+  {
+   "id": "d28",
+   "phase": 4,
+   "mode": "write",
+   "prompt": "Explain how your project will benefit your company and your country.",
+   "fr": "Expliquez ce que votre projet apportera à votre entreprise et à votre pays.",
+   "minWords": 150
+  },
+  {
+   "id": "d29",
+   "phase": 4,
+   "mode": "speak",
+   "prompt": "What will you do if your project does not go as planned?",
+   "fr": "Que ferez-vous si votre projet ne se déroule pas comme prévu ?",
+   "minWords": 130
+  },
+  {
+   "id": "d30",
+   "phase": 4,
+   "mode": "write",
+   "prompt": "Write a 200-word executive summary of your technical proposal.",
+   "fr": "Rédigez un résumé de 200 mots (executive summary) de votre proposition technique.",
+   "minWords": 180
+  }
+ ],
+ "task1": [
+  {
+   "id": "t1-01",
+   "title": "Water consumption by sector",
+   "prompt": "The bar chart shows water consumption by sector in Côte d'Ivoire in 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "bar",
+    "unit": "% of total",
+    "labels": [
+     "Agriculture",
+     "Domestic",
+     "Industry",
+     "Mining"
+    ],
+    "series": [
+     {
+      "name": "2000",
+      "values": [
+       62,
+       25,
+       10,
+       3
+      ]
+     },
+     {
+      "name": "2020",
+      "values": [
+       55,
+       28,
+       11,
+       6
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t1-02",
+   "title": "Monthly rainfall: Abidjan and Korhogo",
+   "prompt": "The line graph shows average monthly rainfall in Abidjan and Korhogo. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "line",
+    "unit": "mm",
+    "labels": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "series": [
+     {
+      "name": "Abidjan",
+      "values": [
+       30,
+       50,
+       100,
+       150,
+       300,
+       500,
+       200,
+       40,
+       70,
+       160,
+       130,
+       80
+      ]
+     },
+     {
+      "name": "Korhogo",
+      "values": [
+       5,
+       15,
+       40,
+       80,
+       130,
+       150,
+       190,
+       270,
+       220,
+       110,
+       25,
+       10
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t1-03",
+   "title": "Gold production 2015–2024",
+   "prompt": "The line graph shows industrial and estimated artisanal gold production in Côte d'Ivoire between 2015 and 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "line",
+    "unit": "tonnes",
+    "labels": [
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "series": [
+     {
+      "name": "Industrial",
+      "values": [
+       24,
+       25,
+       25,
+       24,
+       32,
+       38,
+       41,
+       48,
+       50,
+       58
+      ]
+     },
+     {
+      "name": "Artisanal (est.)",
+      "values": [
+       8,
+       9,
+       10,
+       11,
+       12,
+       14,
+       15,
+       15,
+       17,
+       18
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t1-04",
+   "title": "Electricity generation mix",
+   "prompt": "The bar chart compares the sources of electricity in Côte d'Ivoire and Ghana. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "bar",
+    "unit": "% of electricity",
+    "labels": [
+     "Gas",
+     "Coal",
+     "Hydro",
+     "Solar & wind",
+     "Nuclear",
+     "Other"
+    ],
+    "series": [
+     {
+      "name": "Ghana",
+      "values": [
+       64,
+       0,
+       35,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "name": "Côte d'Ivoire",
+      "values": [
+       70,
+       0,
+       28,
+       1,
+       0,
+       1
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t1-05",
+   "title": "Access to safe drinking water",
+   "prompt": "The bar chart shows the percentage of the population with access to safe drinking water in urban and rural areas in four countries. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "bar",
+    "unit": "% of population",
+    "labels": [
+     "Côte d'Ivoire",
+     "Ghana",
+     "Senegal",
+     "Morocco"
+    ],
+    "series": [
+     {
+      "name": "Urban",
+      "values": [
+       88,
+       92,
+       93,
+       98
+      ]
+     },
+     {
+      "name": "Rural",
+      "values": [
+       60,
+       70,
+       75,
+       85
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "t1-06",
+   "title": "Forest cover 1960–2020",
+   "prompt": "The line graph shows forest cover in Côte d'Ivoire and Ghana between 1960 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "line",
+    "unit": "million hectares",
+    "labels": [
+     "1960",
+     "1970",
+     "1980",
+     "1990",
+     "2000",
+     "2010",
+     "2020"
+    ],
+    "series": [
+     {
+      "name": "Côte d'Ivoire",
+      "values": [
+       16,
+       12,
+       9,
+       7,
+       5,
+       3.4,
+       2.9
+      ]
+     },
+     {
+      "name": "Ghana",
+      "values": [
+       8.2,
+       7.5,
+       6.8,
+       6.0,
+       5.5,
+       5.0,
+       4.6
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "task2": [
+  {
+   "id": "t2-01",
+   "type": "Opinion",
+   "prompt": "Some people believe that developing countries should focus on economic growth first and deal with environmental problems later. To what extent do you agree or disagree?"
+  },
+  {
+   "id": "t2-02",
+   "type": "Discussion",
+   "prompt": "Some people think that artisanal gold mining should be banned completely, while others believe it should be legalised and regulated. Discuss both views and give your own opinion."
+  },
+  {
+   "id": "t2-03",
+   "type": "Problem / Solution",
+   "prompt": "Many large cities in Africa experience serious flooding during the rainy season. What are the causes of this problem, and what measures can be taken to solve it?"
+  },
+  {
+   "id": "t2-04",
+   "type": "Advantages / Disadvantages",
+   "prompt": "More and more engineers choose to work abroad or on remote sites with long rotations. Do the advantages of this lifestyle outweigh the disadvantages?"
+  },
+  {
+   "id": "t2-05",
+   "type": "Opinion",
+   "prompt": "Access to clean water is a basic human right, so water should be free for everyone. To what extent do you agree or disagree?"
+  },
+  {
+   "id": "t2-06",
+   "type": "Discussion",
+   "prompt": "Some people say that individuals can do little to fight climate change and that only governments and large companies can make a difference. Others disagree. Discuss both views and give your opinion."
+  },
+  {
+   "id": "t2-07",
+   "type": "Problem / Solution",
+   "prompt": "Plastic waste is increasing rapidly in many countries. Why is this happening, and what can be done to reduce it?"
+  },
+  {
+   "id": "t2-08",
+   "type": "Opinion",
+   "prompt": "Countries that discover oil and gas should use these resources to develop, even if this increases carbon emissions. To what extent do you agree or disagree?"
+  },
+  {
+   "id": "t2-09",
+   "type": "Two-part question",
+   "prompt": "Scientific research is often funded by governments. Why is scientific research important for a country? Should governments or private companies pay for it?"
+  },
+  {
+   "id": "t2-10",
+   "type": "Advantages / Disadvantages",
+   "prompt": "Large dams are built to produce electricity and store water. Do the advantages of large dams outweigh the disadvantages?"
+  }
+ ],
+ "mext": [
+  {
+   "id": "m1",
+   "title": "Background and context",
+   "titleFr": "Contexte",
+   "guidanceFr": "Expliquez la situation sur votre site ou dans votre entreprise et pourquoi le sujet est important, avec 2 ou 3 chiffres. Passez du général au particulier. 120 à 200 mots.",
+   "questionsFr": [
+    "Quel est le grand sujet (énergie, sécurité, production, environnement…) ?",
+    "Quels chiffres montrent son importance sur votre site ?",
+    "Qui est concerné (équipes, production, communautés, coûts) ?"
+   ],
+   "phrases": [
+    "… has become a major concern at …",
+    "According to our data, approximately … % of …",
+    "This situation has serious consequences for …",
+    "Over the last two years, … has increased considerably."
+   ],
+   "example": "Our gold processing plant consumes about 30 MW of electricity, mainly supplied by diesel generators. Over the last two years, the price of diesel has increased by 40 %, and energy now represents almost one third of the plant's operating costs. In addition, frequent generator failures cause unplanned stoppages.",
+   "minWords": 120
+  },
+  {
+   "id": "m2",
+   "title": "Problem and objectives",
+   "titleFr": "Problème et objectifs",
+   "guidanceFr": "Décrivez précisément le problème (quoi, où, combien, à quelle fréquence), puis 2 ou 3 objectifs mesurables commençant par un verbe (reduce, increase, replace…). 120 à 200 mots.",
+   "questionsFr": [
+    "Qu'est-ce qui ne va pas exactement ?",
+    "Combien cela coûte-t-il (argent, temps, sécurité) ?",
+    "Quels objectifs chiffrés voulez-vous atteindre, et pour quand ?"
+   ],
+   "phrases": [
+    "The main problem is that …",
+    "This results in … hours of downtime per month.",
+    "The aim of this project is to …",
+    "Specifically, the project will: (1) reduce …, (2) replace …, (3) monitor …"
+   ],
+   "example": "The main problem is the plant's dependence on expensive and unreliable diesel power. The aim of this project is to reduce energy costs and improve reliability. Specifically, it will: (1) install a 10 MW solar plant with battery storage, (2) reduce diesel consumption by 35 % within two years, and (3) cut unplanned power outages by half.",
+   "minWords": 120
+  },
+  {
+   "id": "m3",
+   "title": "Method",
+   "titleFr": "Méthode",
+   "guidanceFr": "Expliquez comment vous allez procéder : étapes, données, équipements, personnes, calendrier. Utilisez le passif et le futur. 150 à 250 mots.",
+   "questionsFr": [
+    "Quelles étapes, dans quel ordre ?",
+    "Quelles données allez-vous collecter et comment ?",
+    "Qui participe et combien de temps cela prend-il ?"
+   ],
+   "phrases": [
+    "First, … will be measured / collected …",
+    "The data will then be analysed using …",
+    "The work will be carried out in three phases.",
+    "A pilot test will be conducted on …"
+   ],
+   "example": "The project will be carried out in three phases. First, the energy consumption of each major machine will be measured for one month using portable data loggers. Second, the solar plant and battery will be sized using the measured load profile and local irradiance data. Finally, a contractor will be selected through a tender, and the system will be commissioned in stages to avoid production losses.",
+   "minWords": 150
+  },
+  {
+   "id": "m4",
+   "title": "Expected results",
+   "titleFr": "Résultats attendus",
+   "guidanceFr": "Décrivez les résultats concrets attendus (chiffres, livrables) et les risques principaux avec leur solution. Restez prudent (should, is expected to). 100 à 180 mots.",
+   "questionsFr": [
+    "Quels résultats chiffrés attendez-vous ?",
+    "Quels livrables (rapport, base de données, procédure) ?",
+    "Quels risques, et comment les limiter ?"
+   ],
+   "phrases": [
+    "The project is expected to …",
+    "This should reduce … by approximately …",
+    "One possible risk is …; to limit it, we will …",
+    "The main deliverables will be …"
+   ],
+   "example": "The project is expected to reduce diesel consumption by about 12 million litres per year and to lower CO2 emissions by 30,000 tonnes. The main deliverables will be a detailed design, a monitoring dashboard and a maintenance procedure. One possible risk is a delay in equipment delivery; to limit it, the panels will be ordered early.",
+   "minWords": 100
+  },
+  {
+   "id": "m5",
+   "title": "Cost, benefits and conclusion",
+   "titleFr": "Coût, bénéfices et conclusion",
+   "guidanceFr": "Donnez le coût, le délai de retour sur investissement, les bénéfices pour l'entreprise, les employés et le pays, puis une conclusion avec une demande claire (approbation, budget). 100 à 180 mots.",
+   "questionsFr": [
+    "Combien coûte le projet et quand est-il remboursé ?",
+    "Qui en bénéficie (entreprise, équipes, communauté, pays) ?",
+    "Que demandez-vous exactement aux décideurs ?"
+   ],
+   "phrases": [
+    "The total cost is estimated at …",
+    "The payback period is about … years.",
+    "Beyond the financial benefits, the project will …",
+    "We therefore recommend that management approve …"
+   ],
+   "example": "The total cost is estimated at 14 million dollars, with a payback period of about four years. Beyond the financial benefits, the project will improve power reliability, create local maintenance jobs and support the country's energy transition. We therefore recommend that management approve the budget for the detailed design phase.",
+   "minWords": 100
+  }
+ ],
+ "emailTemplate": "Subject: Application – [Position], ref. [reference number]\n\nDear Mr./Ms. [Family name],\n\nMy name is [Full name], and I am a [your job, e.g. mining engineer] with [number] years of experience in [field, e.g. open-pit gold mining and mineral processing].\n\nI am writing to apply for the position of [Position] advertised on [website / date]. I was particularly interested in [specific point about the company or the project].\n\nIn my current role at [Company], I [main achievement with a figure, e.g. reduced the plant's diesel consumption by 15 %]. I am also experienced in [skill 1] and [skill 2], and I am used to working in multicultural teams on remote sites.\n\nI have attached my CV and a cover letter. I would be grateful for the opportunity to discuss my application with you in an interview.\n\nThank you very much for your time and consideration. I look forward to hearing from you.\n\nYours sincerely,\n[Full name]\n[Email] – [Phone]"
+}

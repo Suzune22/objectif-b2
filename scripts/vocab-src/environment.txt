@@ -1,0 +1,300 @@
+climate change|n|long-term changes in temperature and weather patterns|Climate change affects rainfall in West Africa.|changement climatique
+global warming|n|the increase in the Earth's average temperature|Global warming is caused by greenhouse gases.|réchauffement climatique
+greenhouse gas|n|a gas that traps heat in the atmosphere|Carbon dioxide is a greenhouse gas.|gaz à effet de serre
+greenhouse effect|n|warming caused by gases trapping heat|The greenhouse effect keeps the Earth warm.|effet de serre
+carbon dioxide|n|a gas (CO2) produced by burning fuels|Cars emit carbon dioxide.|dioxyde de carbone
+methane|n|a powerful greenhouse gas (CH4)|Rice fields and cattle produce methane.|méthane
+nitrous oxide|n|a greenhouse gas from fertilisers|Fertilisers release nitrous oxide.|protoxyde d'azote
+emission|n|gas or substance released into the air|We must reduce carbon emissions.|émission
+emit|v|to send out gas, heat or light|Factories emit smoke.|émettre
+carbon footprint|n|the total greenhouse gases caused by a person or activity|Flying increases your carbon footprint.|empreinte carbone
+carbon neutral|adj|with no net carbon emissions|The company aims to be carbon neutral by 2050.|neutre en carbone
+net zero|n|a balance between emissions produced and removed|Many countries have net zero targets.|zéro émission nette
+mitigation|n|actions to reduce the causes of climate change|Planting trees is a mitigation measure.|atténuation
+adaptation|n|adjusting to the effects of climate change|Farmers need adaptation strategies.|adaptation
+resilience|n|the ability to recover from difficulties|We must build climate resilience.|résilience
+vulnerable|adj|easily harmed|Coastal communities are vulnerable to sea level rise.|vulnérable
+sea level rise|n|the increase in the average level of the sea|Sea level rise threatens Grand-Bassam.|élévation du niveau de la mer
+extreme weather|n|unusual and severe weather events|Extreme weather is becoming more frequent.|phénomènes météorologiques extrêmes
+heatwave|n|a period of very hot weather|The heatwave lasted two weeks.|canicule
+storm|n|bad weather with strong winds and rain|The storm damaged the roofs.|tempête
+typhoon|n|a tropical storm in the western Pacific|Typhoons hit the Philippines every year.|typhon
+cyclone|n|a large tropical storm|Cyclones bring heavy rain.|cyclone
+temperature rise|n|an increase in temperature|A temperature rise of 1.5 °C is dangerous.|hausse des températures
+Paris Agreement|n|the 2015 international treaty on climate change|The Paris Agreement aims to limit warming to 1.5 °C.|Accord de Paris
+IPCC|n|Intergovernmental Panel on Climate Change|The IPCC report warns about rising seas.|GIEC
+COP|n|the annual UN climate change conference|COP28 took place in Dubai.|COP
+renewable energy|n|energy from sources that do not run out|Solar power is renewable energy.|énergie renouvelable
+solar energy|n|energy from the sun|Solar energy is ideal in northern Côte d'Ivoire.|énergie solaire
+wind power|n|electricity produced by wind|Wind power is growing in Europe.|énergie éolienne
+biomass|n|organic material used as fuel|Cocoa waste can be used as biomass.|biomasse
+fossil fuel|n|fuel formed from ancient organisms: coal, oil, gas|We burn too many fossil fuels.|combustible fossile
+energy transition|n|the shift from fossil fuels to clean energy|The energy transition creates new jobs.|transition énergétique
+energy efficiency|n|using less energy for the same result|LED lamps improve energy efficiency.|efficacité énergétique
+sustainable|adj|able to continue without harming the environment|We need sustainable agriculture.|durable
+sustainability|n|the ability to continue without damaging the environment|Sustainability is a key value for our company.|durabilité
+sustainable development|n|development that meets present needs without harming the future|Sustainable development balances economy and environment.|développement durable
+SDGs|n|the 17 UN Sustainable Development Goals|The SDGs must be achieved by 2030.|ODD (Objectifs de développement durable)
+ecosystem|n|living things and their environment interacting|The lagoon ecosystem is fragile.|écosystème
+biodiversity|n|the variety of living things|Taï National Park has rich biodiversity.|biodiversité
+habitat|n|the natural home of an animal or plant|Deforestation destroys habitats.|habitat
+species|n|a group of similar living things|Many species are endangered.|espèce
+endangered|adj|at risk of disappearing|The pygmy hippo is an endangered species.|menacé d'extinction
+extinction|n|the disappearance of a species|Habitat loss leads to extinction.|extinction
+wildlife|n|wild animals and plants|Wildlife is protected in national parks.|faune sauvage
+flora|n|the plants of a region|The flora of the forest is diverse.|flore
+fauna|n|the animals of a region|The fauna includes chimpanzees.|faune
+national park|n|a protected natural area|Taï National Park is a UNESCO site.|parc national
+protected area|n|land protected by law|Mining is banned in protected areas.|aire protégée
+reserve|n|an area where nature is protected|The reserve protects elephants.|réserve
+conservation|n|the protection of nature|Conservation needs local support.|conservation
+deforestation|n|cutting down forests|Côte d'Ivoire has lost most of its forests to deforestation.|déforestation
+reforestation|n|planting trees where forests were cut|Reforestation programmes are growing.|reboisement
+afforestation|n|planting trees on land that had no forest|Afforestation can absorb carbon.|boisement
+agroforestry|n|growing trees and crops together|Agroforestry protects cocoa farms.|agroforesterie
+forest cover|n|the area covered by forest|Forest cover fell below 10 %.|couvert forestier
+logging|n|cutting trees for wood|Illegal logging is a big problem.|exploitation forestière
+slash-and-burn|n|clearing land by cutting and burning vegetation|Slash-and-burn agriculture destroys soil.|agriculture sur brûlis
+bushfire|n|an uncontrolled fire in vegetation|Bushfires are common in the dry season.|feu de brousse
+land degradation|n|the decline of land quality|Land degradation reduces crop yields.|dégradation des terres
+soil degradation|n|loss of soil quality|Overgrazing causes soil degradation.|dégradation des sols
+soil fertility|n|the ability of soil to support plants|Composting improves soil fertility.|fertilité des sols
+land use|n|how land is used by people|Land use has changed rapidly.|occupation des sols
+land cover|n|what covers the land surface: forest, crops, buildings|We mapped land cover with satellite images.|couverture du sol
+land use change|n|a change in how land is used|Land use change affects the water cycle.|changement d'occupation des sols
+pollution|n|harmful substances in the environment|Air pollution is a problem in Abidjan.|pollution
+air pollution|n|harmful substances in the air|Air pollution causes breathing problems.|pollution de l'air
+water pollution|n|harmful substances in water|Water pollution kills fish.|pollution de l'eau
+soil pollution|n|harmful substances in soil|Soil pollution affects food safety.|pollution des sols
+plastic pollution|n|plastic waste in the environment|Plastic pollution blocks drains in Abidjan.|pollution plastique
+microplastics|n|very small pieces of plastic|Microplastics are found in fish.|microplastiques
+pollute|v|to make dirty or harmful|Factories pollute the lagoon.|polluer
+polluter pays principle|n|the rule that polluters must pay for the damage|The polluter pays principle is in the Environmental Code.|principe pollueur-payeur
+toxic|adj|poisonous|Mercury is highly toxic.|toxique
+hazardous|adj|dangerous|Hazardous waste needs special treatment.|dangereux
+waste|n|unwanted material|Household waste is collected twice a week.|déchets
+solid waste|n|rubbish that is not liquid|Solid waste management is a challenge for cities.|déchets solides
+e-waste|n|discarded electronic devices|E-waste contains lead and mercury.|déchets électroniques
+waste management|n|collecting, treating and disposing of waste|The mine has excellent waste management.|gestion des déchets
+recycling|n|processing used materials to make new products|Recycling reduces waste.|recyclage
+recycle|v|to process used materials for reuse|We recycle plastic bottles.|recycler
+reduce, reuse, recycle|phr|the three key actions to reduce waste|The site promotes reduce, reuse, recycle.|réduire, réutiliser, recycler
+compost|n|decayed organic material used as fertiliser|Kitchen waste can become compost.|compost
+incineration|n|burning waste|Incineration produces energy but also pollution.|incinération
+open dumping|n|leaving waste on open land|Open dumping pollutes groundwater.|dépôt sauvage
+circular economy|n|an economy based on reuse and recycling|The circular economy reduces waste.|économie circulaire
+environmental impact|n|the effect of an activity on the environment|The mine has a large environmental impact.|impact environnemental
+environmental impact assessment|n|a study of the likely effects of a project on the environment|An environmental impact assessment is required before mining.|étude d'impact environnemental
+EIA|n|Environmental Impact Assessment|The EIA was approved by ANDE.|EIE
+ANDE|n|the national environment agency of Côte d'Ivoire|ANDE reviews impact studies.|ANDE (Agence nationale de l'environnement)
+environmental management plan|n|a plan to reduce environmental damage of a project|The company must follow its environmental management plan.|plan de gestion environnementale
+audit|n|an official examination|An environmental audit was carried out.|audit
+regulation|n|an official rule|Environmental regulations are not always enforced.|réglementation
+legislation|n|laws|New legislation protects forests.|législation
+enforcement|n|making people obey a law|Enforcement of the law is weak.|application (de la loi)
+Environmental Code|n|the main environmental law of Côte d'Ivoire|The Environmental Code dates from 1996.|Code de l'environnement
+policy|n|a plan of action by a government or organisation|We need a better climate policy.|politique
+stakeholder engagement|n|involving people affected by a project|Stakeholder engagement improves projects.|implication des parties prenantes
+public participation|n|involvement of citizens in decisions|Public participation is part of the EIA.|participation du public
+environmental awareness|n|knowledge about environmental issues|Schools raise environmental awareness.|sensibilisation environnementale
+education|n|teaching and learning|Environmental education starts at school.|éducation
+NGO|n|non-governmental organisation|An NGO planted 10,000 trees.|ONG
+natural resource|n|a material from nature used by people|Water and forests are natural resources.|ressource naturelle
+non-renewable|adj|not able to be replaced naturally|Oil is a non-renewable resource.|non renouvelable
+renewable|adj|able to be replaced naturally|Forests are renewable if managed well.|renouvelable
+overexploitation|n|using a resource too much|Overexploitation of fish stocks is a problem.|surexploitation
+overgrazing|n|too many animals eating plants in one area|Overgrazing leads to desertification.|surpâturage
+overfishing|n|catching too many fish|Overfishing threatens the lagoon.|surpêche
+food security|n|reliable access to enough food|Climate change threatens food security.|sécurité alimentaire
+crop yield|n|the amount of crops produced|Drought reduced crop yields.|rendement agricole
+cash crop|n|a crop grown for sale|Cocoa is the main cash crop.|culture de rente
+cocoa|n|the bean used to make chocolate|Côte d'Ivoire is the largest cocoa producer.|cacao
+plantation|n|a large farm growing one crop|Cocoa plantations replaced forests.|plantation
+pesticide|n|a chemical used to kill insects or weeds|Pesticides pollute rivers.|pesticide
+fertiliser|n|a substance added to soil to help plants grow|Too much fertiliser causes eutrophication.|engrais
+organic farming|n|farming without synthetic chemicals|Organic farming protects soil.|agriculture biologique
+climate-smart agriculture|n|farming that adapts to and reduces climate change|Climate-smart agriculture helps farmers.|agriculture intelligente face au climat
+rainfed agriculture|n|farming that relies only on rain|Rainfed agriculture is risky.|agriculture pluviale
+growing season|n|the period when crops grow|The growing season is getting shorter.|saison de culture
+Sahel|n|the semi-arid region south of the Sahara|The Sahel suffers from drought.|Sahel
+savanna|n|a grassland with few trees|Northern Côte d'Ivoire is savanna.|savane
+rainforest|n|a dense forest with high rainfall|The Taï rainforest is very old.|forêt tropicale humide
+tropical|adj|related to the hot regions near the equator|Côte d'Ivoire has a tropical climate.|tropical
+humid|adj|containing a lot of moisture|Abidjan is hot and humid.|humide
+arid|adj|very dry|Arid regions receive little rain.|aride
+semi-arid|adj|fairly dry|Semi-arid zones are prone to drought.|semi-aride
+climate|n|the average weather over a long time|The climate is changing.|climat
+weather pattern|n|the usual type of weather in an area|Weather patterns are less predictable.|régime météorologique
+monsoon|n|a seasonal wind bringing heavy rain|The West African monsoon brings rain.|mousson
+harmattan|n|a dry dusty wind from the Sahara|The harmattan blows in December and January.|harmattan
+atmosphere|n|the layer of gases around the Earth|CO2 accumulates in the atmosphere.|atmosphère
+ozone layer|n|a layer of gas protecting the Earth from UV rays|The ozone layer is recovering.|couche d'ozone
+carbon sink|n|something that absorbs more carbon than it releases|Forests are important carbon sinks.|puits de carbone
+carbon capture|n|technology that traps CO2|Carbon capture is still expensive.|captage du carbone
+carbon credit|n|a permit representing one tonne of CO2 reduced|Companies buy carbon credits.|crédit carbone
+carbon market|n|a system for trading carbon credits|The carbon market can fund forest protection.|marché du carbone
+REDD+|n|a UN programme to reduce emissions from deforestation|Côte d'Ivoire participates in REDD+.|REDD+
+ecosystem services|n|benefits that nature provides to people|Wetlands provide ecosystem services.|services écosystémiques
+natural hazard|n|a natural event that can cause harm|Floods are the main natural hazard in Abidjan.|aléa naturel
+disaster|n|a sudden event causing great damage|The flood was a disaster.|catastrophe
+disaster risk reduction|n|actions to reduce damage from disasters|Disaster risk reduction saves lives.|réduction des risques de catastrophe
+risk assessment|n|identifying and evaluating risks|We did a flood risk assessment.|évaluation des risques
+exposure|n|being in contact with something harmful|Exposure to mercury harms health.|exposition
+public health|n|the health of the population|Pollution is a public health issue.|santé publique
+respiratory disease|n|an illness of the lungs|Smoke causes respiratory diseases.|maladie respiratoire
+environmental justice|n|fair treatment of all people regarding environmental issues|Poor communities suffer most from pollution; this is an environmental justice issue.|justice environnementale
+indicator|n|a sign that shows a condition|Fish are indicators of water quality.|indicateur
+bioindicator|n|a living organism that shows environmental quality|Insects can be bioindicators.|bioindicateur
+bioaccumulation|n|the build-up of chemicals in living things|Mercury bioaccumulation affects fish.|bioaccumulation
+food chain|n|a series of organisms each eating the next|Mercury moves up the food chain.|chaîne alimentaire
+decompose|v|to break down naturally|Plastic takes centuries to decompose.|se décomposer
+biodegradable|adj|able to break down naturally|Use biodegradable bags.|biodégradable
+degrade|v|to make worse in quality|Mining degrades the land.|dégrader
+restore|v|to bring back to a good condition|We must restore the mangroves.|restaurer
+rehabilitate|v|to return land to a useful state|The company rehabilitated the mine site.|réhabiliter
+conserve|v|to protect from loss|Conserve energy by turning off lights.|préserver, économiser
+threaten|v|to be a danger to|Pollution threatens the lagoon.|menacer
+mitigate|v|to make less severe|Trees mitigate heat in cities.|atténuer
+adapt|v|to change to suit new conditions|Farmers adapt to drought.|s'adapter
+absorb|v|to take in|Forests absorb carbon dioxide.|absorber
+release|v|to let out|Burning releases CO2.|libérer, rejeter
+dispose of|phr|to get rid of|Dispose of batteries safely.|se débarrasser de, éliminer
+dump|v|to leave waste illegally|They dumped waste in the river.|déverser, jeter
+clean-up|n|removing pollution|The beach clean-up collected 2 tonnes of plastic.|nettoyage
+oil spill|n|oil released into the sea by accident|The oil spill killed birds.|marée noire
+toxic waste|n|poisonous waste|Toxic waste was dumped in Abidjan in 2006.|déchets toxiques
+Probo Koala|n|the ship involved in the 2006 toxic waste disaster in Abidjan|The Probo Koala scandal affected thousands of people.|Probo Koala
+urban heat island|n|a city that is much warmer than surrounding areas|Abidjan has an urban heat island effect.|îlot de chaleur urbain
+green space|n|areas of grass and trees in a city|Green spaces cool the city.|espace vert
+smart city|n|a city using technology to improve services|Many countries develop smart cities.|ville intelligente
+public transport|n|buses and trains for everyone|Public transport reduces emissions.|transports en commun
+electric vehicle|n|a car powered by electricity|Electric vehicles produce no exhaust.|véhicule électrique
+emission reduction|n|lowering the amount of emissions|Emission reduction targets are ambitious.|réduction des émissions
+target|n|a goal|The 2030 target is 30 % renewable energy.|objectif, cible
+commitment|n|a promise to do something|Countries made climate commitments.|engagement
+NDC|n|Nationally Determined Contribution: a country's climate plan|Côte d'Ivoire updated its NDC.|CDN (contribution déterminée au niveau national)
+climate finance|n|money for climate action|Africa needs more climate finance.|finance climatique
+loss and damage|n|harm caused by climate change that cannot be avoided|The loss and damage fund helps poor countries.|pertes et préjudices
+global south|n|developing countries, mainly in Africa, Asia and Latin America|The global south suffers most from climate change.|Sud global
+developing country|n|a country with a growing economy and lower income|Developing countries need technology transfer.|pays en développement
+technology transfer|n|sharing technology between countries|The project supports technology transfer to local engineers.|transfert de technologie
+development bank|n|a bank that funds infrastructure in developing countries|The development bank funds the new power line.|banque de développement
+cooperation|n|working together|International cooperation is essential.|coopération
+environmental science|n|the study of the environment and human impacts|I want to do a Master's in environmental science.|sciences de l'environnement
+environmental engineering|n|engineering to protect the environment|Environmental engineering designs treatment plants.|génie de l'environnement
+ecology|n|the study of living things and their environment|Ecology explains food chains.|écologie
+ecological|adj|related to ecology|The lagoon is an ecological treasure.|écologique
+environmentalist|n|a person who works to protect the environment|Environmentalists protested against the dam.|écologiste
+green|adj|good for the environment|Green technologies are growing.|vert, écologique
+eco-friendly|adj|not harmful to the environment|Bamboo is an eco-friendly material.|écologique
+clean energy|n|energy that does not pollute|Clean energy is the future.|énergie propre
+emission factor|n|the amount of emission per unit of activity|The emission factor for diesel is high.|facteur d'émission
+life cycle assessment|n|analysis of environmental impacts from production to disposal|A life cycle assessment compared the two products.|analyse du cycle de vie
+greenhouse gas inventory|n|a list of emission sources and amounts|The national greenhouse gas inventory is updated every two years.|inventaire des gaz à effet de serre
+satellite monitoring|n|observing the Earth from space over time|Satellite monitoring detects deforestation.|surveillance satellitaire
+NDVI|n|a satellite index that measures vegetation health|NDVI values fell after the drought.|NDVI (indice de végétation)
+land surface temperature|n|the temperature of the ground measured from satellites|Land surface temperature is higher in cities.|température de surface
+change detection|n|comparing images from different dates to find changes|Change detection showed forest loss.|détection des changements
+deforestation rate|n|the speed at which forests are cut|The deforestation rate is high.|taux de déforestation
+coastal management|n|planning to protect coastal areas|Coastal management must include mangroves.|gestion du littoral
+mangrove restoration|n|replanting mangrove forests|Mangrove restoration protects against erosion.|restauration des mangroves
+coral reef|n|an underwater structure made by corals|Coral reefs are dying due to warm water.|récif corallien
+ocean acidification|n|the decrease in ocean pH due to CO2|Ocean acidification harms shellfish.|acidification des océans
+marine pollution|n|pollution of the sea|Marine pollution affects fishermen.|pollution marine
+fishing community|n|people who live from fishing|Fishing communities depend on the lagoon.|communauté de pêcheurs
+livelihood|n|the way someone earns money to live|Fishing is their main livelihood.|moyens de subsistance
+poverty|n|the state of being very poor|Poverty pushes people into illegal mining.|pauvreté
+migration|n|movement of people from one place to another|Climate change can cause migration.|migration
+climate refugee|n|a person forced to move because of climate change|Climate refugees are increasing.|réfugié climatique
+rural|adj|related to the countryside|Rural areas lack services.|rural
+urban|adj|related to cities|Urban growth is fast in Abidjan.|urbain
+informal settlement|n|an area of unplanned housing|Informal settlements are at high flood risk.|quartier précaire
+population growth|n|an increase in the number of people|Population growth increases water demand.|croissance démographique
+consumption pattern|n|how people use resources|Consumption patterns must change.|mode de consommation
+lifestyle|n|the way a person lives|A simple lifestyle reduces waste.|mode de vie
+behaviour change|n|changing habits|Behaviour change is needed to reduce plastic use.|changement de comportement
+incentive|n|something that encourages action|Tax incentives promote solar panels.|incitation
+subsidy|n|money from the government to reduce costs|Fuel subsidies are expensive.|subvention
+tax|n|money paid to the government|A carbon tax reduces emissions.|taxe, impôt
+ban|n|an official rule that forbids something|The plastic bag ban started in 2014.|interdiction
+ban|v|to officially forbid|The government banned plastic bags.|interdire
+impact|n|a strong effect|The impact of the drought was severe.|impact
+consequence|n|a result, often bad|Floods are a consequence of poor drainage.|conséquence
+long-term|adj|lasting a long time|We need long-term solutions.|à long terme
+short-term|adj|lasting a short time|This is only a short-term solution.|à court terme
+irreversible|adj|impossible to change back|Some damage is irreversible.|irréversible
+air quality|n|how clean or polluted the air is|Air quality is poor near the motorway.|qualité de l'air
+particulate matter|n|tiny particles in the air that harm health|Particulate matter comes from traffic and burning.|particules fines
+smog|n|a mixture of smoke and fog|Smog covers the city in the morning.|smog
+exhaust fumes|n|gases from vehicle engines|Exhaust fumes pollute the air.|gaz d'échappement
+noise pollution|n|harmful or annoying levels of noise|Noise pollution from the mine disturbs villagers.|pollution sonore
+light pollution|n|too much artificial light at night|Light pollution affects birds.|pollution lumineuse
+acid rain|n|rain made acidic by air pollution|Acid rain damages forests.|pluies acides
+sulphur dioxide|n|a polluting gas from burning coal and oil|Refineries emit sulphur dioxide.|dioxyde de soufre
+charcoal|n|a black fuel made by burning wood slowly|Charcoal production causes deforestation.|charbon de bois
+firewood|n|wood used as fuel|Many families cook with firewood.|bois de chauffe
+clean cooking|n|cooking with fuels that do not produce harmful smoke|Clean cooking improves women's health.|cuisson propre
+improved cookstove|n|a stove that uses less fuel and produces less smoke|Improved cookstoves reduce firewood use.|foyer amélioré
+energy access|n|the ability to get electricity and clean fuel|Energy access is limited in rural areas.|accès à l'énergie
+electrification|n|bringing electricity to an area|Rural electrification is progressing.|électrification
+mini-grid|n|a small local electricity network|A solar mini-grid powers the village.|mini-réseau
+solar panel|n|a device that turns sunlight into electricity|Solar panels are cheaper than before.|panneau solaire
+battery storage|n|storing electricity in batteries|Battery storage makes solar power reliable.|stockage par batteries
+hydrogen|n|a gas that can be used as clean fuel|Many countries invest in hydrogen.|hydrogène
+nuclear energy|n|energy produced by splitting atoms|France uses a lot of nuclear energy.|énergie nucléaire
+nuclear accident|n|a serious failure at a nuclear power plant|A nuclear accident can change a country's energy policy.|accident nucléaire
+radiation|n|energy emitted by radioactive substances|Radiation levels are monitored.|radiation, rayonnement
+radioactive|adj|emitting radiation|Radioactive waste must be stored safely.|radioactif
+decontamination|n|removing dangerous substances|Decontamination took several years.|décontamination
+environmental monitoring|n|regular measurement of environmental conditions|Environmental monitoring is required by law.|surveillance environnementale
+sensor|n|a device that detects and measures something|Low-cost sensors measure air quality.|capteur
+data collection|n|gathering information|Data collection took six months.|collecte de données
+field survey|n|collecting data on site|A field survey identified 50 pollution sources.|enquête de terrain
+questionnaire|n|a list of questions for a survey|Farmers answered a questionnaire.|questionnaire
+interview|n|a conversation to collect information|We conducted interviews with village leaders.|entretien
+focus group|n|a small group discussion for research|Focus groups were held with women.|groupe de discussion
+participatory|adj|involving local people|We used participatory mapping.|participatif
+community-based|adj|organised by local communities|Community-based forest management works well.|communautaire
+traditional knowledge|n|knowledge held by local communities|Traditional knowledge helps conservation.|savoirs traditionnels
+sacred forest|n|a forest protected for religious reasons|Sacred forests preserve biodiversity.|forêt sacrée
+Taï National Park|n|a large rainforest park in south-western Côte d'Ivoire|Taï National Park is home to chimpanzees.|parc national de Taï
+Comoé National Park|n|a large savanna park in north-eastern Côte d'Ivoire|Comoé National Park is a UNESCO site.|parc national de la Comoé
+chimpanzee|n|a great ape living in African forests|Chimpanzees use tools in Taï forest.|chimpanzé
+elephant|n|the largest land animal|Forest elephants are endangered.|éléphant
+poaching|n|illegal hunting|Poaching threatens elephants.|braconnage
+bushmeat|n|meat from wild animals|Bushmeat hunting reduces wildlife.|viande de brousse
+invasive species|n|a species that spreads and harms local ecosystems|Water hyacinth is an invasive species.|espèce envahissante
+pollinator|n|an animal that carries pollen|Bees are important pollinators.|pollinisateur
+wetland conservation|n|protecting wetlands|Wetland conservation protects birds.|conservation des zones humides
+Ramsar site|n|a wetland of international importance|The Fresco lagoon is a Ramsar site.|site Ramsar
+UNESCO World Heritage Site|n|a place of special cultural or natural importance|Grand-Bassam is a UNESCO World Heritage Site.|site du patrimoine mondial
+ecotourism|n|tourism that protects nature|Ecotourism provides income to villages.|écotourisme
+green economy|n|an economy that reduces environmental risks|The green economy creates jobs.|économie verte
+green jobs|n|jobs that help the environment|Solar installers have green jobs.|emplois verts
+corporate social responsibility|n|a company's duty to society and the environment|Corporate social responsibility includes building schools.|responsabilité sociétale des entreprises
+greenwashing|n|false claims that a product is good for the environment|Some companies are accused of greenwashing.|écoblanchiment
+certification|n|an official document showing a standard is met|Cocoa certification promotes sustainable farming.|certification
+traceability|n|the ability to follow a product's origin|Cocoa traceability fights deforestation.|traçabilité
+supply chain|n|the steps to produce and deliver a product|The cocoa supply chain is long.|chaîne d'approvisionnement
+deforestation-free|adj|produced without cutting forests|The EU requires deforestation-free cocoa.|zéro déforestation
+EU regulation|n|a law of the European Union|The new EU regulation affects cocoa exports.|règlement européen
+mangrove forest|n|a forest of mangrove trees on the coast|Mangrove forests store a lot of carbon.|forêt de mangrove
+blue carbon|n|carbon stored in coastal and marine ecosystems|Mangroves are important for blue carbon.|carbone bleu
+coastal protection|n|measures to protect the coast|Coastal protection includes sea walls.|protection côtière
+sea wall|n|a wall built to protect the coast|A sea wall protects the road.|digue, mur de protection
+groyne|n|a low wall built into the sea to reduce erosion|Groynes were built at Grand-Lahou.|épi
+nature-based solution|n|using nature to solve environmental problems|Mangrove planting is a nature-based solution.|solution fondée sur la nature
+green infrastructure|n|natural systems used for city services|Green infrastructure reduces flooding.|infrastructure verte
+urban planning|n|designing how cities grow|Good urban planning prevents floods.|urbanisme
+zoning|n|dividing land into areas with specific uses|Zoning prevents building in flood zones.|zonage
+environmental law|n|laws that protect the environment|I studied environmental law.|droit de l'environnement
+compliance|n|obeying rules|Compliance with standards is checked yearly.|conformité
+penalty|n|a punishment for breaking a rule|The company paid a penalty for pollution.|sanction, amende
+fine|n|money paid as punishment|The fine was 10 million CFA francs.|amende
+inspection|n|an official check|The inspection found illegal waste.|inspection
+inspector|n|a person who checks if rules are followed|Environmental inspectors visited the factory.|inspecteur
+environmental policy|n|government plans to protect the environment|The national environmental policy is strict.|politique environnementale
+Ministry of Environment|n|the government department for environmental issues|The Ministry of Environment launched a campaign.|ministère de l'Environnement
+precautionary principle|n|acting to prevent harm even without full certainty|The precautionary principle guides chemical regulation.|principe de précaution
+heat stress|n|health problems caused by very high temperatures|Outdoor workers suffer from heat stress.|stress thermique
+climate projection|n|a scientific estimate of future climate|Climate projections show less rain in the north.|projection climatique

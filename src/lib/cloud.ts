@@ -1,0 +1,246 @@
+/**
+ * Sauvegarde et synchronisation dans le compte Claude (page publiée sur claude.ai uniquement).
+ *
+ * La base locale (IndexedDB) reste la base de travail : l'interface ne change pas.
+ * Un instantané de toutes les tables est découpé en documents ≤ 150 Ko et écrit dans
+ * `data/users/<id>/`, l'espace privé de l'utilisateur (invisible pour toute autre personne).
+ * Un document `meta` horodaté permet de savoir quel appareil a la version la plus récente.
+ */
+import { useSyncExternalStore } from 'react'
+import { liveQuery } from 'dexie'
+import { db, TABLES } from '../db/db'
+import { getCap, inArtifact, type ClaudeDb } from './platform'
+import { exportData, importData, BACKUP_FORMAT } from './backup'
+
+export interface SyncStatus { state: 'off' | 'connecting' | 'synced' | 'saving' | 'error' | 'unavailable'; at?: number; message?: string }
+interface Meta { updatedAt: number; device: string; counts: Record<string, number>; version: number }
+type Rows = Record<string, unknown[]>
+
+export const CHUNK_BYTES = 150_000
+
+let status: SyncStatus = { state: inArtifact ? 'connecting' : 'off' }
+const listeners = new Set<() => void>()
+function setStatus(s: SyncStatus) { status = s; listeners.forEach((l) => l()) }
+export function useSyncStatus() {
+  return useSyncExternalStore((cb) => { listeners.add(cb); return () => listeners.delete(cb) }, () => status, () => status)
+}
+
+// --- Petites valeurs propres à cet appareil (localStorage, avec repli en mémoire) ---
+const mem = new Map<string, string>()
+const local = {
+  get(k: string) { try { return localStorage.getItem(k) ?? mem.get(k) ?? null } catch { return mem.get(k) ?? null } },
+  set(k: string, v: string) { mem.set(k, v); try { localStorage.setItem(k, v) } catch { /* mémoire seulement */ } },
+}
+const K = { hash: 'b2sync:lastHash', remoteAt: 'b2sync:lastRemoteAt', changedAt: 'b2sync:changedAt', device: 'b2sync:device' }
+function deviceId() {
+  let d = local.get(K.device)
+  if (!d) { d = Math.random().toString(36).slice(2, 10); local.set(K.device, d) }
+  return d
+}
+
+/** Empreinte rapide d'une chaîne (cyrb53). */
+export function hashString(str: string): string {
+  let h1 = 0xdeadbeef, h2 = 0x41c6ce57
+  for (let i = 0; i < str.length; i++) {
+    const ch = str.charCodeAt(i)
+    h1 = Math.imul(h1 ^ ch, 2654435761)
+    h2 = Math.imul(h2 ^ ch, 1597334677)
+  }
+  h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909)
+  h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909)
+  return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(36)
+}
+
+/** Découpe chaque table en morceaux dont le JSON reste sous `limit` octets. */
+export function chunkTables(tables: Rows, limit = CHUNK_BYTES): { docs: Record<string, { table: string; n: number; rows: unknown[] }>; counts: Record<string, number> } {
+  const docs: Record<string, { table: string; n: number; rows: unknown[] }> = {}
+  const counts: Record<string, number> = {}
+  for (const table of Object.keys(tables)) {
+    let n = 0, size = 0, rows: unknown[] = []
+    const flush = () => { if (rows.length) { docs[`chunk-${table}-${n}`] = { table, n, rows }; n++; rows = []; size = 0 } }
+    for (const row of tables[table]) {
+      const len = new Blob([JSON.stringify(row)]).size + 1
+      if (size + len > limit && rows.length) flush()
+      rows.push(row)
+      size += len
+    }
+    flush()
+    counts[table] = n
+  }
+  return { docs, counts }
+}
+
+/** Réassemble les tables à partir des documents distants ; null si un morceau manque. */
+export function assembleTables(docs: { id: string; data: Record<string, unknown> }[], counts: Record<string, number>): Rows | null {
+  const parts: Record<string, unknown[][]> = {}
+  for (const d of docs) {
+    if (!d.id.startsWith('chunk-')) continue
+    const { table, n, rows } = d.data as { table: string; n: number; rows: unknown[] }
+    ;(parts[table] ??= [])[n] = rows
+  }
+  const out: Rows = {}
+  for (const t of TABLES) {
+    const expected = counts[t] ?? 0
+    const got = parts[t] ?? []
+    for (let i = 0; i < expected; i++) if (!got[i]) return null
+    out[t] = got.slice(0, expected).flat()
+  }
+  return out
+}
+
+async function snapshot() {
+  const { data } = await exportData(false)
+  const tables = JSON.parse(JSON.stringify(data)) as Rows // JSON pur (sans undefined)
+  const json = JSON.stringify(tables)
+  const empty = TABLES.every((t) => !(tables[t]?.length))
+  return { tables, hash: hashString(json), empty }
+}
+
+function explain(e: unknown): string {
+  const code = (e as { code?: string })?.code
+  if (code === 'quota_exceeded') return 'Espace de sauvegarde plein : supprimez d’anciens textes dans « Mes textes ».'
+  if (code === 'invalid_argument') return 'Un élément est trop volumineux pour être sauvegardé.'
+  if (code === 'revoked' || code === 'not_granted') return 'Accès à la sauvegarde retiré pour cette page.'
+  return 'Sauvegarde momentanément impossible (connexion ?). Nouvel essai à la prochaine modification.'
+}
+
+async function withRetry<T>(fn: () => Promise<T>): Promise<T> {
+  try { return await fn() } catch (e) {
+    if ((e as { code?: string })?.code !== 'unavailable') throw e
+    await new Promise((r) => setTimeout(r, 500 + Math.random() * 1000))
+    return fn()
+  }
+}
+
+let store: ClaudeDb | null = null
+let colPath = ''
+let pulling = false
+let pushing = false
+let pushAgain = false
+let remoteCounts: Record<string, number> = {}
+const lastWritten = new Map<string, string>()
+
+async function push() {
+  if (!store || pulling) return
+  if (pushing) { pushAgain = true; return }
+  pushing = true
+  try {
+    const snap = await snapshot()
+    if (snap.hash === local.get(K.hash)) { setStatus({ state: 'synced', at: Number(local.get(K.remoteAt)) || undefined }); return }
+    setStatus({ state: 'saving' })
+    const { docs, counts } = chunkTables(snap.tables)
+    for (const [id, body] of Object.entries(docs)) {
+      const json = JSON.stringify(body)
+      if (lastWritten.get(id) === json) continue
+      await withRetry(() => store!.doc(`${colPath}/${id}`).set(body))
+      lastWritten.set(id, json)
+    }
+    for (const [table, n] of Object.entries(remoteCounts)) {
+      for (let i = counts[table] ?? 0; i < n; i++) {
+        await withRetry(() => store!.doc(`${colPath}/chunk-${table}-${i}`).delete())
+        lastWritten.delete(`chunk-${table}-${i}`)
+      }
+    }
+    const meta: Meta = { updatedAt: Date.now(), device: deviceId(), counts, version: 1 }
+    await withRetry(() => store!.doc(`${colPath}/meta`).set({ ...meta }))
+    remoteCounts = counts
+    local.set(K.remoteAt, String(meta.updatedAt))
+    local.set(K.hash, snap.hash)
+    setStatus({ state: 'synced', at: meta.updatedAt })
+  } catch (e) {
+    setStatus({ state: 'error', message: explain(e) })
+  } finally {
+    pushing = false
+    if (pushAgain) { pushAgain = false; schedulePush(500) }
+  }
+}
+
+async function pull(meta: Meta) {
+  if (!store) return
+  pulling = true
+  setStatus({ state: 'saving', message: 'Récupération de vos progrès…' })
+  try {
+    const q = await withRetry(() => store!.collection(colPath).get())
+    const docs = q.docs.filter((d) => d.exists).map((d) => ({ id: d.id, data: d.data() ?? {} }))
+    const tables = assembleTables(docs, meta.counts ?? {})
+    if (!tables) throw { code: 'unavailable' }
+    for (const d of docs) if (d.id.startsWith('chunk-')) lastWritten.set(d.id, JSON.stringify(d.data))
+    await importData({ format: BACKUP_FORMAT, version: 1, data: tables }, 'replace')
+    remoteCounts = meta.counts ?? {}
+    const after = await snapshot()
+    local.set(K.hash, after.hash)
+    local.set(K.remoteAt, String(meta.updatedAt))
+    setStatus({ state: 'synced', at: meta.updatedAt })
+  } catch (e) {
+    setStatus({ state: 'error', message: explain(e) })
+  } finally {
+    pulling = false
+  }
+}
+
+let timer: ReturnType<typeof setTimeout> | undefined
+function schedulePush(delay = 4000) {
+  clearTimeout(timer)
+  timer = setTimeout(() => { push() }, delay)
+}
+
+/** Décide entre envoyer et récupérer quand l'autre appareil a écrit. */
+async function reconcile(meta: Meta | null) {
+  const snap = await snapshot()
+  const lastHash = local.get(K.hash)
+  const lastRemoteAt = Number(local.get(K.remoteAt) || 0)
+  if (!meta) { if (!snap.empty) await push(); else setStatus({ state: 'synced' }); return }
+  remoteCounts = meta.counts ?? {}
+  if (meta.updatedAt === lastRemoteAt) {
+    if (snap.hash !== lastHash) await push()
+    else setStatus({ state: 'synced', at: meta.updatedAt })
+    return
+  }
+  const localChanged = !snap.empty && !!lastHash && snap.hash !== lastHash
+  const changedAt = Number(local.get(K.changedAt) || 0)
+  if (localChanged && changedAt > meta.updatedAt) await push() // modifications locales plus récentes
+  else await pull(meta)
+}
+
+export async function startCloudSync() {
+  if (!inArtifact) return
+  const [dbCap, user] = await Promise.all([getCap('db'), getCap('user')])
+  const uid = user ? await user.id().catch(() => null) : null
+  if (!dbCap || !uid) {
+    setStatus({ state: 'unavailable', message: 'Sauvegarde dans le compte indisponible ici : vos progrès restent sur cet appareil. Pensez à exporter.' })
+    return
+  }
+  store = dbCap
+  colPath = `data/users/${uid}`
+  try {
+    const metaSnap = await withRetry(() => store!.doc(`${colPath}/meta`).get())
+    await reconcile(metaSnap.exists ? (metaSnap.data() as unknown as Meta) : null)
+  } catch (e) {
+    setStatus({ state: 'error', message: explain(e) })
+  }
+  // Modifications locales → envoi groupé quelques secondes plus tard.
+  let first = true
+  liveQuery(() => Promise.all(TABLES.map((t) => db.table(t).toArray()))).subscribe({
+    next: () => {
+      if (first) { first = false; return }
+      if (pulling) return
+      local.set(K.changedAt, String(Date.now()))
+      schedulePush()
+    },
+  })
+  // Modifications faites sur un autre appareil → récupération en direct.
+  store.doc(`${colPath}/meta`).onSnapshot((snap) => {
+    if (!snap.exists || pushing || pulling) return
+    const m = snap.data() as unknown as Meta
+    if (m.device === deviceId() || m.updatedAt === Number(local.get(K.remoteAt) || 0)) return
+    reconcile(m)
+  }, () => { /* l'écoute s'arrête ; la synchronisation continue à chaque modification */ })
+  window.addEventListener('pagehide', () => { if (timer) { clearTimeout(timer); push() } })
+}
+
+/** Bouton « Synchroniser maintenant ». */
+export async function syncNow() {
+  if (!store) return
+  const m = await store.doc(`${colPath}/meta`).get().catch(() => null)
+  await reconcile(m?.exists ? (m.data() as unknown as Meta) : null)
+}

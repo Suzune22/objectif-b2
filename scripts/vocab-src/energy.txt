@@ -1,0 +1,302 @@
+electricity|n|a form of energy carried by electric current|The mine uses a lot of electricity.|électricité
+power|n|energy, especially electrical energy|The power went off during the storm.|courant, énergie
+energy|n|the ability to do work; power from fuel or electricity|Energy is the biggest cost at the plant.|énergie
+voltage|n|the force that pushes an electric current|The voltage is 400 volts.|tension
+volt|n|the unit of voltage|A car battery gives 12 volts.|volt
+ampere|n|the unit of electric current|The motor draws 50 amperes.|ampère
+watt|n|the unit of power|This lamp uses 10 watts.|watt
+kilowatt|n|one thousand watts|The pump has a 75-kilowatt motor.|kilowatt
+megawatt|n|one million watts|The solar farm produces 20 megawatts.|mégawatt
+gigawatt|n|one billion watts|The country needs 3 gigawatts of new capacity.|gigawatt
+kilowatt-hour|n|the energy used by one kilowatt in one hour|The price is 15 cents per kilowatt-hour.|kilowattheure
+resistance|n|the opposition to the flow of current|Long cables have high resistance.|résistance
+circuit|n|a closed path for electric current|The circuit is open, so the lamp is off.|circuit
+short circuit|n|an accidental low-resistance connection|A short circuit caused the fire.|court-circuit
+circuit breaker|n|a device that cuts the current automatically|The circuit breaker tripped.|disjoncteur
+fuse|n|a safety device that melts if the current is too high|Replace the fuse with the same rating.|fusible
+switch|n|a device that opens or closes a circuit|Turn off the switch before working.|interrupteur
+socket|n|a device in a wall to connect electrical equipment|Plug the drill into the socket.|prise de courant
+plug|n|a device that connects equipment to a socket|The plug is damaged.|fiche électrique
+cable|n|a thick wire that carries electricity|The cable is buried underground.|câble
+wire|n|a thin metal thread that carries electricity|Connect the red wire to the positive terminal.|fil
+conductor|n|a material that allows electricity to pass|Copper is a good conductor.|conducteur
+insulator|n|a material that does not conduct electricity|Rubber is an insulator.|isolant
+insulation|n|material that stops electricity or heat from passing|The cable insulation is damaged.|isolation
+earthing|n|a connection to the ground for safety|Check the earthing of the machine.|mise à la terre
+electric shock|n|a sudden injury caused by electricity|He received an electric shock.|choc électrique
+electrocution|n|death or injury caused by electricity|Isolation prevents electrocution.|électrocution
+direct current|n|current that flows in one direction (DC)|Batteries produce direct current.|courant continu
+alternating current|n|current that changes direction regularly (AC)|The grid supplies alternating current.|courant alternatif
+frequency|n|the number of cycles per second|The grid frequency is 50 hertz.|fréquence
+hertz|n|the unit of frequency|The motor runs at 60 hertz.|hertz
+phase|n|one of the separate currents in a power system|Industrial motors use three-phase power.|phase
+single-phase|adj|using one alternating current|Houses usually have single-phase power.|monophasé
+three-phase|adj|using three alternating currents|The crusher has a three-phase motor.|triphasé
+power factor|n|the ratio of real power to apparent power|A low power factor increases costs.|facteur de puissance
+load|n|the amount of power used by equipment|The load is highest in the evening.|charge
+peak load|n|the highest demand for power|Peak load is at 7 p.m.|pointe de consommation
+base load|n|the minimum constant demand for power|Hydropower covers the base load.|charge de base
+demand|n|the amount of electricity people need|Electricity demand grows every year.|demande
+installed capacity|n|the total maximum output of all power plants|Installed capacity has doubled.|puissance installée
+generation|n|the production of electricity|Gas dominates power generation.|production d'électricité
+generator|n|a machine that produces electricity|The backup generator starts automatically.|générateur
+turbine|n|a machine turned by water, steam, gas or wind|The steam turns the turbine.|turbine
+gas turbine|n|a turbine driven by burning gas|The gas turbine starts in ten minutes.|turbine à gaz
+steam turbine|n|a turbine driven by steam|The steam turbine drives the generator.|turbine à vapeur
+combined cycle|n|a plant using both gas and steam turbines|Combined cycle plants are very efficient.|cycle combiné
+alternator|n|a generator that produces alternating current|The alternator charges the battery.|alternateur
+rotor|n|the rotating part of a machine|The rotor turns at high speed.|rotor
+stator|n|the fixed part of a motor or generator|The stator winding is damaged.|stator
+coupling|n|a device that connects two shafts|Check the alignment of the coupling.|accouplement
+electric motor|n|a machine that turns electricity into movement|Electric motors drive the conveyors.|moteur électrique
+variable speed drive|n|a device that controls motor speed|A variable speed drive saves energy.|variateur de vitesse
+transformer|n|a device that changes voltage|The transformer reduces the voltage.|transformateur
+substation|n|a facility where voltage is changed|The mine has its own substation.|poste électrique
+switchgear|n|equipment that controls and protects electrical circuits|The switchgear room is locked.|appareillage de commutation
+busbar|n|a metal bar that carries large currents|The busbar overheated.|jeu de barres
+grid|n|the network that carries electricity|The village is not connected to the grid.|réseau électrique
+national grid|n|a country's main electricity network|The mine buys power from the national grid.|réseau national
+transmission|n|carrying electricity over long distances|Transmission losses are about 8 %.|transport d'électricité
+transmission line|n|a high-voltage line for long distances|A new transmission line links the two countries.|ligne de transport
+high voltage|n|very high electrical tension|Danger: high voltage!|haute tension
+low voltage|n|low electrical tension|Lighting uses low voltage.|basse tension
+pylon|n|a tall metal tower that holds power lines|Workers are painting the pylons.|pylône
+overhead line|n|a power line carried on poles|Keep cranes away from overhead lines.|ligne aérienne
+underground cable|n|a power cable buried in the ground|Underground cables are more expensive.|câble souterrain
+interconnection|n|a link between two power grids|The interconnection with Ghana is useful.|interconnexion
+power cut|n|a period without electricity|There was a power cut last night.|coupure de courant
+blackout|n|a total loss of electricity in an area|The storm caused a blackout.|panne générale
+outage|n|a period when a supply is stopped|The outage lasted two hours.|panne, interruption
+grid stability|n|the ability of the grid to stay balanced|Batteries improve grid stability.|stabilité du réseau
+backup power|n|power used when the main supply fails|The hospital has backup power.|alimentation de secours
+uninterruptible power supply|n|a battery system that prevents power loss (UPS)|The computers are on an uninterruptible power supply.|onduleur
+meter|n|a device that measures consumption|Read the electricity meter.|compteur
+smart meter|n|a meter that sends data automatically|Smart meters reduce billing errors.|compteur intelligent
+prepaid meter|n|a meter that works after payment|Many homes use prepaid meters.|compteur prépayé
+tariff|n|the price system for electricity|The industrial tariff is lower at night.|tarif
+electricity bill|n|the document showing what you must pay for power|The electricity bill doubled.|facture d'électricité
+utility|n|a company that supplies electricity or water|The utility will raise prices.|compagnie d'électricité / d'eau
+regulator|n|an official body that controls a sector|The energy regulator sets the tariffs.|régulateur
+independent power producer|n|a private company that sells electricity (IPP)|An independent power producer built the plant.|producteur indépendant d'électricité
+power purchase agreement|n|a contract to buy electricity (PPA)|The mine signed a power purchase agreement.|contrat d'achat d'électricité
+off-taker|n|the buyer of the energy produced|The utility is the off-taker.|acheteur (de l'énergie)
+levelised cost|n|the average cost of electricity over a plant's life|Solar has a low levelised cost.|coût actualisé
+payback period|n|the time needed to recover an investment|The payback period is three years.|délai de retour sur investissement
+capital cost|n|the initial cost of building something|The capital cost is high.|coût d'investissement
+energy audit|n|a study of how energy is used|The energy audit found many leaks.|audit énergétique
+energy saving|n|using less energy|Energy saving starts with simple habits.|économie d'énergie
+consume|v|to use energy or fuel|The mill consumes 30 MW.|consommer
+efficient|adj|producing good results with little waste|LED lamps are very efficient.|efficace, performant
+efficiency|n|the ratio of useful output to input|The motor's efficiency is 95 %.|rendement
+loss|n|energy that is not used usefully|Heat loss is high in old buildings.|perte
+heat recovery|n|reusing heat that would be lost|Heat recovery cuts fuel use.|récupération de chaleur
+cogeneration|n|producing heat and electricity together|The refinery uses cogeneration.|cogénération
+lighting|n|the lamps in a place|Replace the lighting with LEDs.|éclairage
+LED|n|a light-emitting diode, an efficient lamp|LED lamps last longer.|LED
+air conditioning|n|a system that cools the air|Air conditioning uses a lot of power.|climatisation
+compressed air|n|air under pressure used to power tools|Compressed air leaks waste energy.|air comprimé
+solar power|n|electricity from the sun|Solar power is cheap in Africa.|énergie solaire
+photovoltaic|adj|turning sunlight directly into electricity (PV)|Photovoltaic panels cover the roof.|photovoltaïque
+solar farm|n|a large area of solar panels|The solar farm covers 40 hectares.|centrale solaire
+solar cell|n|a small device that turns light into electricity|Each panel has 60 solar cells.|cellule solaire
+inverter|n|a device that changes DC into AC|The inverter failed.|onduleur (solaire)
+irradiance|n|the power of sunlight on a surface|Irradiance is high in the Sahel.|irradiance
+sun hours|n|hours of strong sunshine per day|The site has six sun hours per day.|heures d'ensoleillement
+tracker|n|a system that turns panels to follow the sun|Trackers increase output by 20 %.|suiveur solaire
+concentrated solar power|n|using mirrors to make heat for electricity (CSP)|Morocco has a large concentrated solar power plant.|solaire thermodynamique
+solar water heater|n|a device that heats water with sunlight|The camp uses solar water heaters.|chauffe-eau solaire
+rooftop solar|n|solar panels on buildings|Rooftop solar is growing fast.|solaire en toiture
+wind turbine|n|a tall machine that turns wind into electricity|The wind turbine is 120 m high.|éolienne
+wind farm|n|a group of wind turbines|The wind farm has 50 turbines.|parc éolien
+offshore wind|n|wind turbines at sea|Offshore wind is expensive but powerful.|éolien en mer
+blade|n|a long flat part of a turbine|Each blade is 60 m long.|pale
+nacelle|n|the box at the top of a wind turbine|The generator is inside the nacelle.|nacelle
+wind speed|n|how fast the wind blows|The average wind speed is 7 m/s.|vitesse du vent
+hydroelectric dam|n|a dam that produces electricity|The hydroelectric dam produces 275 MW.|barrage hydroélectrique
+penstock|n|a pipe that carries water to a turbine|The penstock is made of steel.|conduite forcée
+run-of-river|adj|using river flow without a big reservoir|Run-of-river plants have little impact.|au fil de l'eau
+pumped storage|n|storing energy by pumping water uphill|Pumped storage balances the grid.|stockage par pompage (STEP)
+small hydro|n|hydropower plants under 10 MW|Small hydro can power villages.|petite hydroélectricité
+head|n|the height difference used by a hydro plant|The plant has a head of 80 metres.|hauteur de chute
+geothermal energy|n|energy from heat inside the Earth|Kenya uses geothermal energy.|géothermie
+geothermal well|n|a well that brings up hot fluid|They drilled a new geothermal well.|puits géothermique
+heat pump|n|a machine that moves heat from one place to another|A heat pump is very efficient.|pompe à chaleur
+bioenergy|n|energy from organic material|Bioenergy can use farm waste.|bioénergie
+biogas|n|gas produced from organic waste|The farm produces biogas.|biogaz
+digester|n|a tank where organic waste produces biogas|The digester treats kitchen waste.|digesteur
+bioethanol|n|alcohol fuel made from crops|Brazil produces bioethanol from sugar cane.|bioéthanol
+biodiesel|n|diesel made from vegetable oil|Biodiesel can be made from palm oil.|biodiesel
+wood pellets|n|small pieces of compressed wood used as fuel|Wood pellets are burned in boilers.|granulés de bois
+nuclear power|n|electricity from nuclear reactions|Nuclear power produces no CO2.|énergie nucléaire
+nuclear reactor|n|a machine where nuclear fission produces heat|The nuclear reactor is cooled by water.|réacteur nucléaire
+nuclear power plant|n|a power station using nuclear reactors|South Africa has one nuclear power plant.|centrale nucléaire
+fission|n|the splitting of an atom|Fission releases a lot of heat.|fission
+uranium|n|a radioactive metal used as nuclear fuel|Niger produces uranium.|uranium
+enrichment|n|increasing the share of fissile uranium|Enrichment is strictly controlled.|enrichissement
+fuel rod|n|a tube containing nuclear fuel|The fuel rods are replaced every few years.|crayon de combustible
+nuclear waste|n|radioactive waste from nuclear plants|Nuclear waste must be stored for centuries.|déchets nucléaires
+small modular reactor|n|a small, factory-built nuclear reactor (SMR)|Small modular reactors could power remote mines.|petit réacteur modulaire
+coal-fired|adj|burning coal to produce electricity|Coal-fired plants emit a lot of CO2.|au charbon
+gas-fired|adj|burning gas to produce electricity|The new gas-fired plant is efficient.|au gaz
+diesel generator|n|a generator powered by a diesel engine|The camp runs on a diesel generator.|groupe électrogène diesel
+genset|n|a generator set, engine and generator together|The genset needs an oil change.|groupe électrogène
+heavy fuel oil|n|thick oil burned in power plants and ships|The old plant burns heavy fuel oil.|fioul lourd
+fuel consumption|n|the amount of fuel used|Fuel consumption is 300 litres per hour.|consommation de carburant
+fuel tank|n|a container for fuel|Fill the fuel tank before the shift.|réservoir de carburant
+fuel supply|n|the delivery of fuel|The fuel supply was delayed by the rain.|approvisionnement en carburant
+energy storage|n|keeping energy for later use|Energy storage is key for solar power.|stockage d'énergie
+battery|n|a device that stores electrical energy|The battery is fully charged.|batterie
+lithium-ion battery|n|a common rechargeable battery|Electric cars use lithium-ion batteries.|batterie lithium-ion
+lead-acid battery|n|an older type of rechargeable battery|Lead-acid batteries are heavy.|batterie au plomb
+charge|v|to put energy into a battery|Charge the radio every night.|charger
+state of charge|n|how full a battery is|The state of charge is 80 %.|état de charge
+cycle life|n|the number of times a battery can be charged|This battery has a cycle life of 6,000.|durée de vie en cycles
+hybrid system|n|a system combining several energy sources|The mine uses a solar-diesel hybrid system.|système hybride
+microgrid|n|a small local power network|The mine's microgrid can run alone.|micro-réseau
+off-grid|adj|not connected to the main grid|Off-grid mines depend on diesel.|hors réseau
+on-grid|adj|connected to the main grid|On-grid sites have cheaper power.|raccordé au réseau
+rural electrification|n|bringing electricity to villages|Rural electrification is a national priority.|électrification rurale
+access rate|n|the share of people with electricity|The access rate is 70 %.|taux d'accès
+energy poverty|n|lack of access to modern energy|Energy poverty affects millions of people.|précarité énergétique
+solar home system|n|a small solar kit for a house|A solar home system powers lights and a phone.|kit solaire domestique
+clean cooking fuel|n|fuel for cooking that produces little smoke|LPG is a clean cooking fuel.|combustible de cuisson propre
+decarbonisation|n|reducing carbon emissions|Decarbonisation of mines has started.|décarbonation
+carbon intensity|n|the CO2 emitted per unit of energy|The grid's carbon intensity is falling.|intensité carbone
+scope 1 emissions|n|direct emissions from a company's own activities|Diesel trucks are scope 1 emissions.|émissions du scope 1
+scope 2 emissions|n|emissions from purchased electricity|Buying solar power cuts scope 2 emissions.|émissions du scope 2
+green hydrogen|n|hydrogen made with renewable electricity|Green hydrogen could fuel trucks.|hydrogène vert
+electrolyser|n|a machine that splits water into hydrogen and oxygen|The electrolyser runs on solar power.|électrolyseur
+fuel cell|n|a device that turns hydrogen into electricity|The truck has a fuel cell.|pile à combustible
+ammonia|n|a gas made of nitrogen and hydrogen|Ammonia can carry hydrogen.|ammoniac
+electric truck|n|a truck powered by batteries|The mine is testing an electric truck.|camion électrique
+trolley assist|n|overhead lines that power haul trucks uphill|Trolley assist reduces diesel use.|assistance par trolley
+charging station|n|a place to charge electric vehicles|We installed a charging station.|borne de recharge
+critical mineral|n|a mineral essential for clean technologies|Lithium is a critical mineral.|minerai critique
+graphite|n|a form of carbon used in batteries|Graphite is used in the anode.|graphite
+rare earth elements|n|17 metals used in magnets and electronics|Wind turbines need rare earth elements.|terres rares
+power station|n|a plant that produces electricity|The power station is near the coast.|centrale électrique
+power line|n|a cable that carries electricity|A tree fell on the power line.|ligne électrique
+line loss|n|energy lost in power lines|Line losses are high in old networks.|pertes en ligne
+energy independence|n|not depending on imported energy|Solar power increases energy independence.|indépendance énergétique
+feed-in tariff|n|a fixed price paid for renewable electricity|The feed-in tariff attracted investors.|tarif de rachat
+auction|n|a competitive sale where the lowest price wins|The solar auction gave a record low price.|appel d'offres (enchère)
+project developer|n|a company that prepares and builds energy projects|The project developer found the land.|développeur de projets
+commissioning|n|testing and starting a new plant|Commissioning is planned for March.|mise en service
+grid connection|n|linking a plant to the grid|The grid connection was delayed.|raccordement au réseau
+dispatch|v|to send power from plants according to demand|The operator dispatches the cheapest plants first.|dispatcher, répartir
+dispatch centre|n|the centre that controls power flows|The dispatch centre balances supply and demand.|centre de dispatching
+load shedding|n|planned power cuts when supply is too low|Load shedding lasted four hours.|délestage
+intermittent|adj|not continuous; starting and stopping|Solar and wind are intermittent.|intermittent
+capacity factor|n|actual output compared with maximum output|Wind has a capacity factor of 35 %.|facteur de charge
+availability|n|the time a plant is ready to run|The plant's availability is 95 %.|disponibilité
+reliability|n|the ability to work without failure|Reliability is essential for mines.|fiabilité
+redundancy|n|extra equipment in case of failure|The system has N+1 redundancy.|redondance
+maintenance outage|n|a planned stop for maintenance|The turbine has a maintenance outage in May.|arrêt de maintenance
+overload|n|too much current or load|The overload tripped the breaker.|surcharge
+overheating|n|becoming too hot|Overheating damaged the motor.|surchauffe
+vibration|n|a fast shaking movement|Vibration shows a problem in the bearing.|vibration
+bearing|n|a part that lets a shaft turn smoothly|Replace the bearing.|roulement
+lubrication|n|adding oil or grease to reduce friction|Lubrication extends machine life.|lubrification
+thermography|n|using an infrared camera to find hot spots|Thermography found a loose connection.|thermographie
+lockout|n|locking an energy source so it cannot be turned on|Lockout is required before maintenance.|consignation
+tagout|n|attaching a warning tag to an isolated device|Lockout and tagout save lives.|étiquetage de consignation
+isolate|v|to disconnect equipment from its energy source|Isolate the pump before opening it.|isoler, consigner
+de-energise|v|to remove the power from equipment|De-energise the line before work.|mettre hors tension
+live|adj|carrying electric current|Don't touch: the wire is live.|sous tension
+arc flash|n|a dangerous explosion of electrical energy|Arc flash can cause severe burns.|arc électrique
+electrician|n|a person who installs and repairs electrical systems|The electrician fixed the lights.|électricien
+electrical engineer|n|an engineer who designs electrical systems|The electrical engineer checked the substation.|ingénieur électricien
+power engineer|n|an engineer specialising in power systems|Power engineers plan the grid.|ingénieur en énergie électrique
+energy manager|n|a person who manages energy use in a company|The energy manager set a new target.|responsable énergie
+single-line diagram|n|a simple drawing of an electrical system|Check the single-line diagram.|schéma unifilaire
+wiring diagram|n|a drawing showing electrical connections|Follow the wiring diagram.|schéma de câblage
+panel|n|a board with switches and controls|Open the control panel.|tableau, armoire
+multimeter|n|a tool that measures voltage, current and resistance|Use a multimeter to test the circuit.|multimètre
+megohmmeter|n|a tool that tests insulation|The megohmmeter shows good insulation.|mégohmmètre
+SCADA|n|a computer system that monitors and controls equipment|SCADA shows the status of every pump.|SCADA (supervision)
+automation|n|using machines to control processes|Automation improves safety.|automatisation
+sensor reading|n|a value measured by a sensor|The sensor reading is too high.|mesure du capteur
+renewable share|n|the part of energy from renewable sources|The renewable share reached 30 %.|part des renouvelables
+energy demand|n|the total energy needed|Energy demand will double by 2040.|demande énergétique
+emissions trading|n|buying and selling permission to emit CO2|Europe has an emissions trading system.|échange de quotas d'émission
+carbon tax|n|a tax on CO2 emissions|A carbon tax makes coal more expensive.|taxe carbone
+just transition|n|a fair energy transition for workers|Unions ask for a just transition.|transition juste
+stranded asset|n|an investment that loses its value early|Coal plants may become stranded assets.|actif échoué
+energy efficiency standard|n|a rule setting minimum efficiency|New motors must meet the energy efficiency standard.|norme d'efficacité énergétique
+peak hours|n|the hours of highest demand|Electricity is expensive in peak hours.|heures de pointe
+off-peak hours|n|the hours of lowest demand|Charge the batteries in off-peak hours.|heures creuses
+power rating|n|the maximum power a device can handle|Check the power rating of the cable.|puissance nominale
+nameplate|n|a plate on a machine showing its data|The nameplate says 110 kW.|plaque signalétique
+energy source|n|a resource that produces energy|Coal is a polluting energy source.|source d'énergie
+primary energy|n|energy in its natural form before conversion|Oil is a primary energy source.|énergie primaire
+final energy|n|energy delivered to the user|Electricity is a form of final energy.|énergie finale
+energy balance|n|a table of energy supply and use|The national energy balance is published every year.|bilan énergétique
+energy statistics|n|numbers about energy production and use|Energy statistics help planners.|statistiques énergétiques
+power sector|n|the industry that produces and sells electricity|The power sector needs investment.|secteur électrique
+energy company|n|a company that produces or sells energy|She works for a large energy company.|entreprise énergétique
+energy ministry|n|the government department for energy|The energy ministry approved the project.|ministère de l'Énergie
+energy access target|n|a goal for the share of people with electricity|The energy access target is 100 % by 2030.|objectif d'accès à l'énergie
+power demand|n|the amount of electrical power needed|Power demand peaks at night when the mill runs.|demande d'électricité
+power supply|n|the source of electricity for equipment|The power supply to the pump failed.|alimentation électrique
+power plant output|n|the electricity produced by a plant|Power plant output fell during the drought.|production de la centrale
+generating unit|n|one turbine and generator in a power plant|Unit 2 is the newest generating unit.|groupe de production
+spinning reserve|n|extra power available immediately|The grid needs a spinning reserve.|réserve tournante
+standby|adj|ready to be used if needed|The standby generator starts in 10 seconds.|de secours, en attente
+start-up|n|the act of starting a machine or plant|The start-up of the turbine takes an hour.|démarrage
+trip|v|to stop suddenly because of a fault|The generator tripped at 3 a.m.|disjoncter, déclencher
+earth fault|n|an unwanted connection to the ground|An earth fault stopped the conveyor.|défaut de terre
+relay|n|an electrically operated switch|The protection relay opened the breaker.|relais
+protection system|n|devices that protect equipment from faults|The protection system worked well.|système de protection
+surge|n|a sudden increase in voltage|A surge damaged the computers.|surtension
+lightning arrester|n|a device that protects against lightning|Install a lightning arrester on the line.|parafoudre
+harmonics|n|unwanted frequencies in an electrical system|Harmonics can overheat transformers.|harmoniques
+capacitor bank|n|a group of capacitors that improve the power factor|The capacitor bank reduced the bill.|batterie de condensateurs
+reactive power|n|power that flows back and forth without doing work|Reactive power increases losses.|puissance réactive
+active power|n|power that does useful work|Active power is measured in watts.|puissance active
+apparent power|n|the combination of active and reactive power|Apparent power is measured in kVA.|puissance apparente
+kVA|n|kilovolt-ampere, a unit of apparent power|The transformer is rated at 1,000 kVA.|kVA
+winding|n|a coil of wire in a motor or transformer|The winding is burnt.|bobinage
+coil|n|wire wound in circles|The coil creates a magnetic field.|bobine
+magnetic field|n|an area where a magnetic force acts|Generators use a magnetic field.|champ magnétique
+cooling system|n|a system that removes heat|The cooling system of the transformer uses oil.|système de refroidissement
+cooling tower|n|a tall structure that cools water from a plant|Steam rises from the cooling tower.|tour de refroidissement
+thermal efficiency|n|the share of fuel energy turned into electricity|Thermal efficiency is about 40 %.|rendement thermique
+heat rate|n|fuel energy needed per unit of electricity|A lower heat rate means a better plant.|consommation spécifique de chaleur
+calorific value|n|the energy contained in a fuel|Gas has a high calorific value.|pouvoir calorifique
+combustion|n|the process of burning|Combustion produces CO2 and water.|combustion
+exhaust gas|n|gas released after burning fuel|Exhaust gas contains nitrogen oxides.|gaz d'échappement
+stack|n|a tall chimney of a plant|Emissions are measured at the stack.|cheminée
+flue gas|n|gas leaving a boiler through the chimney|The flue gas is very hot.|fumées
+energy mix target|n|a goal for the share of each energy source|The energy mix target is 45 % renewables.|objectif de mix énergétique
+solar irradiation|n|the solar energy received over time|Solar irradiation is measured in kWh/m².|rayonnement solaire
+panel efficiency|n|how much sunlight a panel turns into electricity|Panel efficiency is about 21 %.|rendement du panneau
+soiling|n|dust and dirt on solar panels|Soiling reduces output, so we clean the panels.|encrassement
+mounting structure|n|the frame that holds solar panels|The mounting structure is made of steel.|structure de support
+string|n|solar panels connected in series|Each string has 28 panels.|chaîne (de panneaux)
+array|n|a group of solar panels|The array produces 5 MW.|champ (de panneaux)
+peak power|n|the maximum power of a solar panel (Wp)|Each panel has a peak power of 550 Wp.|puissance crête
+curtailment|n|reducing renewable output because the grid cannot use it|Curtailment wastes clean energy.|écrêtement
+grid code|n|technical rules for connecting to the grid|The plant must follow the grid code.|code de réseau
+balancing|n|keeping supply and demand equal|Batteries help with balancing.|équilibrage
+frequency control|n|keeping the grid frequency stable|Hydro plants provide frequency control.|réglage de fréquence
+black start|n|restarting a grid after a total blackout|This plant has black start capability.|démarrage autonome (black start)
+energy trading|n|buying and selling energy|Energy trading happens across borders.|négoce d'énergie
+power pool|n|a group of countries sharing electricity|The West African Power Pool links many countries.|système d'échanges d'énergie (pool)
+cross-border|adj|between two countries|A cross-border line connects the two grids.|transfrontalier
+wheeling|n|transporting a producer's power through another grid|Wheeling allows the mine to buy solar power.|transit d'électricité
+captive power|n|a power plant owned by the company that uses it|The mine has its own captive power plant.|production autonome
+self-generation|n|producing your own electricity|Self-generation is common at remote mines.|autoproduction
+diesel displacement|n|replacing diesel with another energy source|Solar gives 30 % diesel displacement.|substitution du diesel
+fuel saving|n|reducing the amount of fuel used|The hybrid system gives big fuel savings.|économie de carburant
+energy cost|n|the money spent on energy|Energy cost is 30 % of the mine budget.|coût de l'énergie
+electricity price|n|the price paid for electricity|The electricity price rose by 10 %.|prix de l'électricité
+cost-effective|adj|giving good value for the money spent|LED lighting is very cost-effective.|rentable
+return on investment|n|the profit compared with the money invested|The return on investment is 25 %.|retour sur investissement
+energy performance|n|how well energy is used|Energy performance improved this year.|performance énergétique
+energy target|n|a goal for energy use or savings|We met our energy target.|objectif énergétique
+energy-intensive|adj|using a lot of energy|Grinding is very energy-intensive.|énergivore
+grinding energy|n|the energy used to grind ore|Grinding energy is half of the plant's use.|énergie de broyage
+pump efficiency|n|how well a pump uses energy|Low pump efficiency wastes money.|rendement de la pompe
+oversized|adj|bigger than necessary|The pump is oversized for this job.|surdimensionné
+retrofit|v|to add new parts to old equipment|We retrofitted the motors with drives.|moderniser, rénover
+upgrade|v|to improve equipment|The company upgraded the substation.|mettre à niveau

@@ -1,0 +1,972 @@
+[
+ {
+  "id": "l01",
+  "phase": 1,
+  "level": "A2",
+  "title": "My name is Koffi",
+  "text": "Hello, my name is Koffi. I am twenty-two years old and I live in Abidjan. I am a student at university. I study geology and environmental science. Every morning, I wake up at six o'clock and I take the bus to the campus. My classes start at eight. I like my studies because I love nature and rocks. In the evening, I study English for one hour. My dream is to work as an engineer for an international mining company.",
+  "fr": "Bonjour, je m'appelle Koffi. J'ai vingt-deux ans et j'habite à Abidjan. Je suis étudiant à l'université. J'étudie la géologie et les sciences de l'environnement. Chaque matin, je me réveille à six heures et je prends le bus pour le campus. Mes cours commencent à huit heures. J'aime mes études parce que j'aime la nature et les roches. Le soir, j'étudie l'anglais pendant une heure. Mon rêve est de travailler comme ingénieur pour une entreprise minière internationale.",
+  "questions": [
+   {
+    "q": "How old is Koffi?",
+    "options": [
+     "20",
+     "22",
+     "26",
+     "12"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does he go to the campus?",
+    "options": [
+     "By car",
+     "On foot",
+     "By bus",
+     "By bicycle"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is his dream?",
+    "options": [
+     "To work in a mine",
+     "To work for an international mining company",
+     "To teach English",
+     "To live in Europe"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l02",
+  "phase": 1,
+  "level": "A2",
+  "title": "Ordering spare parts",
+  "text": "Storekeeper: Good morning, stores. How can I help you? — Engineer: Hello, I need two new bearings for the conveyor pump. — Storekeeper: Do you have the part number? — Engineer: Yes, it's 6312. — Storekeeper: Let me check... We have one in stock, but not two. — Engineer: Can you order another one? — Storekeeper: Yes. The supplier needs about one week. — Engineer: That's OK. Please send the first one to the workshop today. — Storekeeper: No problem. Please fill in a request form and sign it.",
+  "fr": "Magasinier : Bonjour, magasin. Que puis-je pour vous ? — Ingénieur : Bonjour, j'ai besoin de deux roulements neufs pour la pompe du convoyeur. — Magasinier : Vous avez la référence ? — Ingénieur : Oui, c'est 6312. — Magasinier : Je vérifie... Nous en avons un en stock, mais pas deux. — Ingénieur : Vous pouvez en commander un autre ? — Magasinier : Oui. Le fournisseur a besoin d'environ une semaine. — Ingénieur : D'accord. Envoyez le premier à l'atelier aujourd'hui, s'il vous plaît. — Magasinier : Pas de problème. Remplissez un bon de demande et signez-le, s'il vous plaît.",
+  "questions": [
+   {
+    "q": "What does the engineer need?",
+    "options": [
+     "Two bearings",
+     "Two pumps",
+     "A new conveyor",
+     "Two belts"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many are in stock?",
+    "options": [
+     "None",
+     "One",
+     "Two",
+     "Ten"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How long does the supplier need?",
+    "options": [
+     "One day",
+     "About one week",
+     "One month",
+     "One year"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l03",
+  "phase": 1,
+  "level": "A2",
+  "title": "How electricity reaches your home",
+  "text": "Electricity is produced in a power station, for example a gas plant or a hydroelectric dam. The generator produces electricity at about fifteen thousand volts. Then a transformer increases the voltage to a very high level, like two hundred and twenty-five thousand volts, because high voltage reduces losses on long transmission lines. The electricity travels on tall pylons across the country. Near a town, a substation reduces the voltage. Then the distribution network brings it to the streets. Finally, a small transformer reduces it again to two hundred and thirty volts for your home.",
+  "fr": "L'électricité est produite dans une centrale, par exemple une centrale au gaz ou un barrage hydroélectrique. L'alternateur produit de l'électricité à environ quinze mille volts. Puis un transformateur élève la tension à un niveau très élevé, par exemple deux cent vingt-cinq mille volts, car la haute tension réduit les pertes sur les longues lignes de transport. L'électricité voyage sur de grands pylônes à travers le pays. Près d'une ville, un poste électrique abaisse la tension. Ensuite, le réseau de distribution l'amène dans les rues. Enfin, un petit transformateur la réduit encore à deux cent trente volts pour votre maison.",
+  "questions": [
+   {
+    "q": "Why is the voltage increased?",
+    "options": [
+     "To make it more dangerous",
+     "To reduce losses on long lines",
+     "To change the colour",
+     "To make it cheaper to produce"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What reduces the voltage near a town?",
+    "options": [
+     "A pylon",
+     "A substation",
+     "A generator",
+     "A dam"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the voltage at home?",
+    "options": [
+     "15,000 volts",
+     "225,000 volts",
+     "230 volts",
+     "12 volts"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "l04",
+  "phase": 1,
+  "level": "A2",
+  "title": "A phone call with the supervisor",
+  "text": "Supervisor: Hello, Koffi, it's Mr. Brown. — Koffi: Good morning, sir. — Supervisor: Can you come to the plant at seven tomorrow instead of eight? We have a problem with the crusher. — Koffi: Yes, of course. What's the problem? — Supervisor: It's making a strange noise, and the vibration is high. I want you to check the bearings with the mechanic. — Koffi: OK. Should I bring the vibration meter? — Supervisor: Yes, please. And send me a short report before ten. — Koffi: No problem. See you tomorrow.",
+  "fr": "Superviseur : Allô, Koffi, c'est M. Brown. — Koffi : Bonjour, monsieur. — Superviseur : Peux-tu venir à l'usine à sept heures demain au lieu de huit ? Nous avons un problème avec le concasseur. — Koffi : Oui, bien sûr. Quel est le problème ? — Superviseur : Il fait un bruit bizarre et les vibrations sont fortes. Je veux que tu vérifies les roulements avec le mécanicien. — Koffi : D'accord. Je prends le vibromètre ? — Superviseur : Oui, s'il te plaît. Et envoie-moi un court rapport avant dix heures. — Koffi : Pas de problème. À demain.",
+  "questions": [
+   {
+    "q": "What time should Koffi come tomorrow?",
+    "options": [
+     "Six",
+     "Seven",
+     "Eight",
+     "Ten"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the problem with the crusher?",
+    "options": [
+     "It is on fire",
+     "A strange noise and high vibration",
+     "It is too slow",
+     "It has no power"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What must Koffi send before ten?",
+    "options": [
+     "A photo",
+     "A short report",
+     "An invoice",
+     "A new bearing"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l05",
+  "phase": 1,
+  "level": "A2",
+  "title": "Life at the mine camp",
+  "text": "Hi, I'm Moussa. I started working at the mine six months ago. I live in the camp near the pit. My room is small, but it is clean and quiet. I have a bed, a desk and a small fridge. The kitchen and the laundry are shared. In the camp, you must respect the rules: no alcohol, and silence after ten o'clock because people work night shifts. At first it was difficult, but now it is a habit. I go to the workshop by bus. It takes ten minutes. I like life here because my colleagues are friendly and the food is good.",
+  "fr": "Salut, je suis Moussa. J'ai commencé à travailler à la mine il y a six mois. J'habite à la base-vie, près de la fosse. Ma chambre est petite, mais propre et calme. J'ai un lit, un bureau et un petit réfrigérateur. La cuisine et la laverie sont partagées. À la base-vie, il faut respecter les règles : pas d'alcool, et silence après vingt-deux heures parce que des gens travaillent de nuit. Au début c'était difficile, mais maintenant c'est une habitude. Je vais à l'atelier en bus. Ça prend dix minutes. J'aime la vie ici parce que mes collègues sont sympathiques et la nourriture est bonne.",
+  "questions": [
+   {
+    "q": "When did Moussa start working at the mine?",
+    "options": [
+     "Six weeks ago",
+     "Six months ago",
+     "Six years ago",
+     "Last week"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is shared in the camp?",
+    "options": [
+     "The bedroom",
+     "The desk",
+     "The kitchen and laundry",
+     "The fridge"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is there silence after ten o'clock?",
+    "options": [
+     "Because of the rain",
+     "Because people work night shifts",
+     "Because of the managers",
+     "Because of the trucks"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l06",
+  "phase": 1,
+  "level": "A2",
+  "title": "Rocks around us",
+  "text": "Geologists divide rocks into three main groups. Igneous rocks form when hot magma cools down. Granite is an igneous rock, and it is very common in Côte d'Ivoire. Sedimentary rocks form from small pieces of other rocks, like sand and clay, that are pressed together for a long time. Sandstone is an example. Metamorphic rocks are rocks that change because of heat and pressure deep in the Earth. For example, limestone can become marble. Rocks are always changing, very slowly. We call this the rock cycle.",
+  "fr": "Les géologues divisent les roches en trois grands groupes. Les roches magmatiques se forment quand le magma chaud refroidit. Le granite est une roche magmatique, et il est très courant en Côte d'Ivoire. Les roches sédimentaires se forment à partir de petits morceaux d'autres roches, comme le sable et l'argile, qui sont pressés ensemble pendant longtemps. Le grès en est un exemple. Les roches métamorphiques sont des roches qui changent à cause de la chaleur et de la pression en profondeur. Par exemple, le calcaire peut devenir du marbre. Les roches changent toujours, très lentement. On appelle cela le cycle des roches.",
+  "questions": [
+   {
+    "q": "How do igneous rocks form?",
+    "options": [
+     "From sand",
+     "When magma cools",
+     "From shells",
+     "From ice"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which rock is sedimentary?",
+    "options": [
+     "Granite",
+     "Marble",
+     "Sandstone",
+     "Basalt"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Limestone can become…",
+    "options": [
+     "granite",
+     "marble",
+     "sand",
+     "clay"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l07",
+  "phase": 2,
+  "level": "B1",
+  "title": "How a drilling rig works",
+  "text": "An oil well is drilled by a drilling rig. At the top, a motor turns the drill string, which is a long column of steel pipes. At the bottom of the string, the drill bit cuts the rock. While drilling, a special fluid called drilling mud is pumped down inside the pipes. The mud cools the bit and carries the rock cuttings back to the surface. It also controls the pressure in the well. Every few hundred metres, the crew stops drilling and puts steel casing into the hole, and fixes it with cement. A blowout preventer at the top of the well can close it quickly in an emergency.",
+  "fr": "Un puits de pétrole est foré par un appareil de forage. En haut, un moteur fait tourner le train de tiges, une longue colonne de tubes en acier. Au bas du train, l'outil de forage coupe la roche. Pendant le forage, un fluide spécial, la boue de forage, est pompé à l'intérieur des tiges. La boue refroidit l'outil et remonte les déblais à la surface. Elle contrôle aussi la pression dans le puits. Toutes les quelques centaines de mètres, l'équipe arrête de forer, descend un tubage en acier dans le trou et le fixe avec du ciment. Un obturateur anti-éruption au sommet du puits peut le fermer rapidement en cas d'urgence.",
+  "questions": [
+   {
+    "q": "What cuts the rock?",
+    "options": [
+     "The casing",
+     "The drill bit",
+     "The mud",
+     "The cement"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the drilling mud do?",
+    "options": [
+     "It cools the bit and carries cuttings",
+     "It produces oil",
+     "It paints the pipes",
+     "It lights the rig"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What can close the well in an emergency?",
+    "options": [
+     "The drill bit",
+     "The blowout preventer",
+     "The mud pump",
+     "The casing"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l08",
+  "phase": 2,
+  "level": "B1",
+  "title": "Gas flaring",
+  "text": "When oil is produced, natural gas often comes out of the well at the same time. This is called associated gas. In many oil fields, especially remote ones, there are no pipelines to transport this gas, so companies burn it in a flare. Flaring wastes a valuable resource and releases carbon dioxide and other pollutants. Every year, the world flares enough gas to supply electricity to a large country. Solutions exist: the gas can be reinjected into the reservoir, used to produce electricity on site, or processed into liquefied petroleum gas for cooking. Many countries now limit flaring by law.",
+  "fr": "Quand on produit du pétrole, du gaz naturel sort souvent du puits en même temps. On l'appelle le gaz associé. Dans beaucoup de champs pétroliers, surtout isolés, il n'y a pas de gazoduc pour transporter ce gaz, alors les compagnies le brûlent dans une torchère. Le torchage gaspille une ressource précieuse et rejette du dioxyde de carbone et d'autres polluants. Chaque année, le monde brûle assez de gaz pour alimenter en électricité un grand pays. Des solutions existent : le gaz peut être réinjecté dans le réservoir, utilisé pour produire de l'électricité sur place, ou transformé en GPL pour la cuisine. Beaucoup de pays limitent aujourd'hui le torchage par la loi.",
+  "questions": [
+   {
+    "q": "What is associated gas?",
+    "options": [
+     "Gas produced with oil",
+     "Gas for cars",
+     "Gas from coal",
+     "Gas from the air"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why do companies flare gas?",
+    "options": [
+     "To make light",
+     "There is often no pipeline to transport it",
+     "It is the law",
+     "To heat the camp"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which solution is mentioned?",
+    "options": [
+     "Release the gas into the air",
+     "Produce electricity on site",
+     "Close all oil fields",
+     "Store it in bottles at sea"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l09",
+  "phase": 2,
+  "level": "B1",
+  "title": "How to write an executive summary",
+  "text": "The executive summary is the most important part of a technical report, because busy managers often read nothing else. It should be short, usually half a page, and it must stand alone: a reader should understand it without reading the rest. Start with one or two sentences on the problem and why it matters. Then give the main results, with key figures. Finally, state your recommendations clearly, with the expected cost and benefits. Do not include details of the method, references or new information that is not in the report. Write it last, when the report is finished.",
+  "fr": "La synthèse (executive summary) est la partie la plus importante d'un rapport technique, car les responsables pressés ne lisent souvent rien d'autre. Elle doit être courte, en général une demi-page, et se suffire à elle-même : un lecteur doit la comprendre sans lire le reste. Commencez par une ou deux phrases sur le problème et son importance. Donnez ensuite les principaux résultats, avec les chiffres clés. Enfin, formulez clairement vos recommandations, avec le coût et les bénéfices attendus. N'y mettez pas les détails de la méthode, les références ni d'informations absentes du rapport. Rédigez-la en dernier, quand le rapport est terminé.",
+  "questions": [
+   {
+    "q": "How long should an executive summary usually be?",
+    "options": [
+     "Five pages",
+     "Half a page",
+     "One sentence",
+     "Two pages"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What should NOT be included?",
+    "options": [
+     "Key figures",
+     "Recommendations",
+     "Details of the method",
+     "The problem"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When should you write it?",
+    "options": [
+     "First",
+     "Last",
+     "In the middle",
+     "Never"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l10",
+  "phase": 2,
+  "level": "B1",
+  "title": "Safety induction on site",
+  "text": "Welcome to the mine. Before you start work, you must know the basic rules. First, wear your personal protective equipment at all times: helmet, safety boots, high-visibility vest and safety glasses. Second, never walk in front of or behind a heavy vehicle; always make eye contact with the driver. Third, do not enter any area with a red barrier without permission. Fourth, alcohol and drugs are forbidden, and you can be tested at any time. If there is an emergency, the siren sounds continuously: go to the nearest muster point and wait for instructions. Report every incident, even a small one.",
+  "fr": "Bienvenue à la mine. Avant de commencer à travailler, vous devez connaître les règles de base. Premièrement, portez vos équipements de protection individuelle en permanence : casque, chaussures de sécurité, gilet haute visibilité et lunettes. Deuxièmement, ne marchez jamais devant ou derrière un engin lourd ; établissez toujours un contact visuel avec le conducteur. Troisièmement, n'entrez dans aucune zone délimitée par une barrière rouge sans autorisation. Quatrièmement, l'alcool et la drogue sont interdits, et vous pouvez être contrôlé à tout moment. En cas d'urgence, la sirène sonne en continu : rendez-vous au point de rassemblement le plus proche et attendez les instructions. Signalez chaque incident, même petit.",
+  "questions": [
+   {
+    "q": "What should you do near a heavy vehicle?",
+    "options": [
+     "Walk behind it",
+     "Make eye contact with the driver",
+     "Run in front of it",
+     "Ignore it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does a red barrier mean?",
+    "options": [
+     "Free access",
+     "No entry without permission",
+     "Parking area",
+     "Rest area"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What should you do when the siren sounds continuously?",
+    "options": [
+     "Continue working",
+     "Go to the nearest muster point",
+     "Go home",
+     "Call your family"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l11",
+  "phase": 2,
+  "level": "B1",
+  "title": "Blasting day at the quarry",
+  "text": "Blasting is one of the most dangerous activities in a mine or a quarry, so it is carefully controlled. First, the drill rig makes a pattern of holes in the rock, usually about ten metres deep. Then, the blasting crew loads the holes with explosives and connects the detonators. Before the blast, everybody must leave the danger zone, which is often five hundred metres around the pattern. Guards block the roads, and a siren sounds three times. After the blast, nobody can enter the area until the shot-firer checks that all the explosives have fired. Sensors also measure the vibration, because villages near the mine must not be disturbed.",
+  "fr": "Le tir à l'explosif est l'une des activités les plus dangereuses d'une mine ou d'une carrière, il est donc très contrôlé. D'abord, la foreuse fait une maille de trous dans la roche, généralement profonds d'environ dix mètres. Ensuite, l'équipe de tir charge les trous en explosifs et branche les détonateurs. Avant le tir, tout le monde doit quitter la zone dangereuse, souvent cinq cents mètres autour de la maille. Des gardes bloquent les routes et une sirène retentit trois fois. Après le tir, personne ne peut entrer dans la zone avant que le boutefeu vérifie que tous les explosifs ont sauté. Des capteurs mesurent aussi les vibrations, car les villages proches de la mine ne doivent pas être dérangés.",
+  "questions": [
+   {
+    "q": "How deep are the holes usually?",
+    "options": [
+     "About one metre",
+     "About ten metres",
+     "About fifty metres",
+     "About five hundred metres"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How many times does the siren sound?",
+    "options": [
+     "Once",
+     "Twice",
+     "Three times",
+     "Ten times"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why do sensors measure vibration?",
+    "options": [
+     "To find gold",
+     "To protect nearby villages",
+     "To count trucks",
+     "To check the weather"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l12",
+  "phase": 2,
+  "level": "B1",
+  "title": "Mercury in artisanal gold mining",
+  "text": "In many artisanal gold mining sites, miners mix crushed ore with liquid mercury. The mercury sticks to gold particles and forms an amalgam. The miners then heat the amalgam to evaporate the mercury and keep the gold. This method is cheap and simple, but it is extremely dangerous. Mercury vapour damages the brain and the kidneys, and mercury released into rivers is transformed into methylmercury, which accumulates in fish. The Minamata Convention, named after a Japanese city where mercury poisoning killed many people, aims to reduce and eventually eliminate mercury use.",
+  "fr": "Sur de nombreux sites d'orpaillage, les mineurs mélangent le minerai broyé avec du mercure liquide. Le mercure se fixe aux particules d'or et forme un amalgame. Les mineurs chauffent ensuite l'amalgame pour évaporer le mercure et garder l'or. Cette méthode est bon marché et simple, mais extrêmement dangereuse. La vapeur de mercure endommage le cerveau et les reins, et le mercure rejeté dans les rivières se transforme en méthylmercure, qui s'accumule dans les poissons. La Convention de Minamata, qui porte le nom d'une ville japonaise où l'empoisonnement au mercure a tué beaucoup de personnes, vise à réduire et à terme éliminer l'utilisation du mercure.",
+  "questions": [
+   {
+    "q": "What is an amalgam?",
+    "options": [
+     "A type of rock",
+     "A mixture of mercury and gold",
+     "A mining tool",
+     "A river"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where does methylmercury accumulate?",
+    "options": [
+     "In rocks",
+     "In fish",
+     "In the air only",
+     "In gold"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is the convention called Minamata?",
+    "options": [
+     "It is a type of fish",
+     "It is a Japanese city affected by mercury poisoning",
+     "It is a gold mine",
+     "It is a scientist's name"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l13",
+  "phase": 3,
+  "level": "B1+",
+  "title": "IELTS Listening — Booking a safety training course",
+  "text": "Receptionist: Good afternoon, Training Centre. — Caller: Hello, I'd like to book a place on the first aid course for my team. — Receptionist: Certainly. How many people? — Caller: Eight. — Receptionist: We have a course on the fourteenth of March, from eight thirty to four. It costs ninety-five dollars per person, including lunch and the certificate. — Caller: Is the certificate valid for long? — Receptionist: For three years. — Caller: Good. Where does it take place? — Receptionist: In Room 12, on the second floor. Can I have your name? — Caller: Yes, it's Kouamé, K-O-U-A-M-E.",
+  "fr": "Réceptionniste : Bonjour, centre de formation. — Appelant : Bonjour, j'aimerais réserver des places au stage de premiers secours pour mon équipe. — Réceptionniste : Bien sûr. Combien de personnes ? — Appelant : Huit. — Réceptionniste : Nous avons une session le 14 mars, de huit heures trente à seize heures. C'est quatre-vingt-quinze dollars par personne, déjeuner et certificat compris. — Appelant : Le certificat est valable longtemps ? — Réceptionniste : Trois ans. — Appelant : Bien. Où cela se passe-t-il ? — Réceptionniste : En salle 12, au deuxième étage. Puis-je avoir votre nom ? — Appelant : Oui, Kouamé, K-O-U-A-M-E.",
+  "questions": [
+   {
+    "q": "How many people need the course?",
+    "options": [
+     "Six",
+     "Eight",
+     "Twelve",
+     "Fourteen"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How much does it cost per person?",
+    "options": [
+     "$59",
+     "$95",
+     "$90",
+     "$195"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How long is the certificate valid?",
+    "options": [
+     "One year",
+     "Two years",
+     "Three years",
+     "Five years"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where is the course?",
+    "options": [
+     "Room 2",
+     "Room 12, second floor",
+     "Room 14",
+     "On site"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l14",
+  "phase": 3,
+  "level": "B1+",
+  "title": "IELTS Listening — Lecture on battery storage",
+  "text": "Today I'd like to talk about battery storage, which is becoming essential for power systems with a lot of solar and wind energy. The main problem with these sources is that they are intermittent: solar plants produce nothing at night, and wind speed changes all the time. Batteries store electricity when production is high and release it when demand is higher than supply. Most large projects today use lithium-ion batteries, because their cost has fallen dramatically and they respond in less than a second. However, their capacity decreases slowly with each cycle, and after about ten to fifteen years they usually need to be replaced. Recycling these batteries is therefore a growing challenge.",
+  "fr": "Aujourd'hui, j'aimerais parler du stockage par batteries, qui devient indispensable pour les réseaux comprenant beaucoup de solaire et d'éolien. Le principal problème de ces sources est leur intermittence : les centrales solaires ne produisent rien la nuit, et la vitesse du vent change sans cesse. Les batteries stockent l'électricité quand la production est forte et la restituent quand la demande dépasse l'offre. La plupart des grands projets utilisent aujourd'hui des batteries lithium-ion, car leur coût a fortement baissé et elles réagissent en moins d'une seconde. Cependant, leur capacité diminue lentement à chaque cycle, et après dix à quinze ans environ, il faut généralement les remplacer. Le recyclage de ces batteries est donc un défi croissant.",
+  "questions": [
+   {
+    "q": "Why are solar and wind called intermittent?",
+    "options": [
+     "They are expensive",
+     "Their production is not continuous",
+     "They are dangerous",
+     "They use fuel"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why are lithium-ion batteries popular?",
+    "options": [
+     "Their cost has fallen and they respond quickly",
+     "They last forever",
+     "They are heavy",
+     "They use diesel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "After how long do batteries usually need replacing?",
+    "options": [
+     "1–2 years",
+     "10–15 years",
+     "50 years",
+     "Never"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l15",
+  "phase": 3,
+  "level": "B2",
+  "title": "IELTS Listening — Discussing a group project",
+  "text": "Fatou: So, for our environmental management project, I think we should focus on plastic waste in Abidjan. Kenji: That's a good topic, but isn't it a bit broad? Maybe we could narrow it down to one district, like Yopougon. Fatou: Fair point. We could survey households about how they dispose of plastic. Kenji: And I could analyse satellite images to locate illegal dumping sites. Fatou: Great. What about the deadline? Kenji: The report is due on the third of May, and the presentation is a week later. Fatou: Then let's finish the survey by the end of March, so we have a month for analysis and writing.",
+  "fr": "Fatou : Alors, pour notre projet de gestion environnementale, je pense qu'on devrait se concentrer sur les déchets plastiques à Abidjan. Kenji : C'est un bon sujet, mais n'est-il pas un peu large ? On pourrait peut-être le restreindre à une commune, comme Yopougon. Fatou : C'est juste. On pourrait interroger les ménages sur la façon dont ils se débarrassent du plastique. Kenji : Et je pourrais analyser des images satellites pour localiser les dépôts sauvages. Fatou : Super. Et la date limite ? Kenji : Le rapport est à rendre le 3 mai, et la présentation a lieu une semaine plus tard. Fatou : Alors terminons l'enquête d'ici fin mars, pour avoir un mois d'analyse et de rédaction.",
+  "questions": [
+   {
+    "q": "Why does Kenji want to change the topic slightly?",
+    "options": [
+     "It is too narrow",
+     "It is too broad",
+     "It is boring",
+     "It is too expensive"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What will Kenji do?",
+    "options": [
+     "Survey households",
+     "Analyse satellite images",
+     "Write the presentation",
+     "Interview the mayor"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When is the presentation?",
+    "options": [
+     "3 May",
+     "About 10 May",
+     "End of March",
+     "3 April"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l16",
+  "phase": 3,
+  "level": "B2",
+  "title": "IELTS Listening — Lecture on refining",
+  "text": "Crude oil, as it comes out of the ground, is a mixture of thousands of different hydrocarbons, and it is almost useless in that form. The first stage of refining is fractional distillation. The crude is heated to around 350 degrees Celsius and enters a tall column. As the vapour rises, it cools, and different fractions condense at different heights according to their boiling points. Light products such as gas and petrol are collected near the top, while heavy residues remain at the bottom. Because demand for petrol is higher than what distillation alone produces, refineries then use cracking, which breaks large molecules into smaller, more valuable ones.",
+  "fr": "Le pétrole brut, tel qu'il sort du sol, est un mélange de milliers d'hydrocarbures différents, et il est presque inutilisable sous cette forme. La première étape du raffinage est la distillation fractionnée. Le brut est chauffé à environ 350 °C et entre dans une haute colonne. En montant, la vapeur se refroidit, et différentes fractions se condensent à différentes hauteurs selon leur point d'ébullition. Les produits légers comme le gaz et l'essence sont recueillis près du sommet, tandis que les résidus lourds restent en bas. Comme la demande en essence est supérieure à ce que la distillation seule produit, les raffineries utilisent ensuite le craquage, qui casse les grosses molécules en molécules plus petites et plus précieuses.",
+  "questions": [
+   {
+    "q": "At what temperature is crude heated?",
+    "options": [
+     "About 35 °C",
+     "About 350 °C",
+     "About 3,500 °C",
+     "About 100 °C"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where are light products collected?",
+    "options": [
+     "At the bottom",
+     "In the middle",
+     "Near the top",
+     "Outside the column"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is cracking used?",
+    "options": [
+     "To clean the column",
+     "Because petrol demand is high",
+     "To heat the crude",
+     "To remove water"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l17",
+  "phase": 3,
+  "level": "B2",
+  "title": "IELTS Listening — Talk on energy efficiency in a mill",
+  "text": "Good evening, everyone. Tonight's talk is about energy efficiency in mineral processing. In a typical gold plant, grinding uses about half of all the electricity, so even small improvements make a big difference. The first step is measurement: you need meters on the main motors to know where the energy goes. Then you can act. For example, feeding the mill with finer ore, by improving blasting in the pit, reduces the grinding energy. Variable speed drives on pumps and fans can save twenty to thirty per cent of their consumption. Finally, training operators to avoid running equipment empty is cheap but very effective.",
+  "fr": "Bonsoir à tous. Ce soir, nous parlons d'efficacité énergétique dans le traitement des minerais. Dans une usine d'or classique, le broyage consomme environ la moitié de l'électricité : même de petites améliorations font une grande différence. La première étape est la mesure : il faut des compteurs sur les principaux moteurs pour savoir où va l'énergie. Ensuite, on peut agir. Par exemple, alimenter le broyeur avec un minerai plus fin, en améliorant le tir dans la fosse, réduit l'énergie de broyage. Les variateurs de vitesse sur les pompes et les ventilateurs peuvent économiser vingt à trente pour cent de leur consommation. Enfin, former les opérateurs à ne pas faire tourner les équipements à vide est peu coûteux mais très efficace.",
+  "questions": [
+   {
+    "q": "How much of the electricity does grinding use?",
+    "options": [
+     "About a quarter",
+     "About half",
+     "About ten per cent",
+     "All of it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the first step?",
+    "options": [
+     "Buying new mills",
+     "Measurement",
+     "Training",
+     "Stopping the plant"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How much can variable speed drives save?",
+    "options": [
+     "2–3 %",
+     "20–30 %",
+     "50 %",
+     "90 %"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l18",
+  "phase": 3,
+  "level": "B2",
+  "title": "IELTS Listening — Seminar on mine closure",
+  "text": "Professor: Today we're looking at mine closure. Many people assume that a mine's environmental responsibility ends when production stops. In fact, closure can last decades. Student: Why does it take so long? Professor: Several reasons. Tailings facilities must remain stable, sometimes forever. If the ore contained sulphides, acid mine drainage can continue for centuries unless the water is treated. And the land has to be reshaped and revegetated. Student: Who pays for all that? Professor: Good question. Modern regulations, including the Ivorian Mining Code, require companies to set aside money in a rehabilitation fund during the life of the mine, so that the state is not left with the bill.",
+  "fr": "Professeur : Aujourd'hui, nous étudions la fermeture des mines. Beaucoup de gens pensent que la responsabilité environnementale d'une mine s'arrête quand la production cesse. En réalité, la fermeture peut durer des décennies. Étudiant : Pourquoi est-ce si long ? Professeur : Pour plusieurs raisons. Les parcs à résidus doivent rester stables, parfois pour toujours. Si le minerai contenait des sulfures, le drainage minier acide peut continuer pendant des siècles si l'eau n'est pas traitée. Et le terrain doit être remodelé et revégétalisé. Étudiant : Qui paie tout cela ? Professeur : Bonne question. Les réglementations modernes, y compris le Code minier ivoirien, obligent les entreprises à constituer un fonds de réhabilitation pendant la vie de la mine, pour que l'État ne se retrouve pas avec la facture.",
+  "questions": [
+   {
+    "q": "What do many people wrongly assume?",
+    "options": [
+     "Mines never close",
+     "Responsibility ends when production stops",
+     "Closure is cheap",
+     "Tailings are safe"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How long can acid mine drainage continue?",
+    "options": [
+     "A few weeks",
+     "A few years",
+     "Centuries",
+     "It stops immediately"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do regulations require companies to do?",
+    "options": [
+     "Pay the state after closure",
+     "Save money in a rehabilitation fund",
+     "Close within one year",
+     "Stop using water"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l19",
+  "phase": 4,
+  "level": "B2",
+  "title": "Advice from an experienced mining engineer",
+  "text": "When I started my career, my biggest mistake was trying to solve every problem at once. I wanted to 'improve the whole plant'. My superintendent told me kindly that this was a career goal, not a three-month project. So I narrowed it down: I focused on one problem, the frequent breakdowns of one conveyor, with clear objectives and a realistic method. I also spoke to the operators and the maintenance team before proposing anything, and I explained how my idea would help them. That made a huge difference. My advice: be specific, be realistic, listen to the people on the ground, and always put safety first.",
+  "fr": "Au début de ma carrière, ma plus grande erreur a été de vouloir régler tous les problèmes à la fois. Je voulais « améliorer toute l'usine ». Mon chef de service m'a dit gentiment que c'était un objectif de carrière, pas un projet de trois mois. Alors j'ai réduit : je me suis concentré sur un seul problème, les pannes fréquentes d'un convoyeur, avec des objectifs clairs et une méthode réaliste. J'ai aussi parlé aux conducteurs et à l'équipe de maintenance avant de proposer quoi que ce soit, et j'ai expliqué en quoi mon idée les aiderait. Ça a tout changé. Mon conseil : soyez précis, soyez réaliste, écoutez les gens du terrain et mettez toujours la sécurité en premier.",
+  "questions": [
+   {
+    "q": "What was the speaker's first mistake?",
+    "options": [
+     "Arriving late",
+     "Trying to solve every problem at once",
+     "Choosing the wrong company",
+     "Not speaking English"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who did he talk to before proposing his idea?",
+    "options": [
+     "The CEO",
+     "The operators and the maintenance team",
+     "The government",
+     "His family"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which advice is NOT given?",
+    "options": [
+     "Be specific",
+     "Be realistic",
+     "Listen to people on the ground",
+     "Change jobs often"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ {
+  "id": "l20",
+  "phase": 4,
+  "level": "B2",
+  "title": "The recruitment process in a mining company",
+  "text": "Recruitment in a large mining company usually has several stages. First, candidates send their application online, including a CV, a cover letter and copies of their degrees and certificates. Then, shortlisted candidates take a short telephone or video interview with the human resources team, often in English. After that comes a technical interview with the department manager, and sometimes a written test or a case study. Successful candidates must then pass a medical examination and a background check before they receive a formal job offer. Since every company has its own rules, applicants should always read the job description carefully and respect the deadline.",
+  "fr": "Le recrutement dans une grande entreprise minière comporte généralement plusieurs étapes. D'abord, les candidats envoient leur candidature en ligne, avec un CV, une lettre de motivation et des copies de leurs diplômes et certificats. Ensuite, les candidats présélectionnés passent un court entretien téléphonique ou en visio avec l'équipe des ressources humaines, souvent en anglais. Vient ensuite un entretien technique avec le chef de service, et parfois un test écrit ou une étude de cas. Les candidats retenus doivent ensuite passer une visite médicale et une vérification des antécédents avant de recevoir une offre d'emploi officielle. Comme chaque entreprise a ses propres règles, les candidats doivent toujours lire attentivement la fiche de poste et respecter la date limite.",
+  "questions": [
+   {
+    "q": "What do candidates send first?",
+    "options": [
+     "Only a photo",
+     "A CV, a cover letter and copies of degrees",
+     "A medical report",
+     "Nothing"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who conducts the technical interview?",
+    "options": [
+     "The human resources team",
+     "The department manager",
+     "A doctor",
+     "The CEO"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What must successful candidates pass before the job offer?",
+    "options": [
+     "A driving test",
+     "A medical examination and a background check",
+     "An English exam",
+     "A sports test"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l21",
+  "phase": 4,
+  "level": "B2",
+  "title": "Answering 'Why our company?'",
+  "text": "Interviewers often ask, 'Why do you want to work for our company?' A weak answer is, 'Because it is a big company and the salary is good.' A strong answer connects the company's specific strengths to your own experience and goals. For example: 'Your company has an excellent safety record and it is investing in solar power to reduce the cost of energy at its mines. In my last job, I worked on reducing diesel consumption at a processing plant. I would like to use this experience in your energy transition projects and continue learning from a team with high standards.' This answer shows knowledge, motivation and a clear purpose.",
+  "fr": "Les recruteurs demandent souvent : « Pourquoi voulez-vous travailler pour notre entreprise ? ». Une réponse faible est : « Parce que c'est une grande entreprise et que le salaire est bon. » Une bonne réponse relie les atouts précis de l'entreprise à votre propre expérience et à vos objectifs. Par exemple : « Votre entreprise a un excellent bilan en sécurité et elle investit dans le solaire pour réduire le coût de l'énergie dans ses mines. Dans mon dernier poste, j'ai travaillé sur la réduction de la consommation de diesel d'une usine de traitement. J'aimerais utiliser cette expérience dans vos projets de transition énergétique et continuer à apprendre auprès d'une équipe exigeante. » Cette réponse montre des connaissances, de la motivation et un objectif clair.",
+  "questions": [
+   {
+    "q": "Why is 'it is a big company and the salary is good' a weak answer?",
+    "options": [
+     "It is false",
+     "It is too general",
+     "It is too long",
+     "It is in French"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the company investing in, in the example?",
+    "options": [
+     "Coal",
+     "Solar power",
+     "Diamonds",
+     "Trucks"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the strong answer show?",
+    "options": [
+     "Only motivation",
+     "Knowledge, motivation and a clear purpose",
+     "Only grammar",
+     "Only salary expectations"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l22",
+  "phase": 4,
+  "level": "B2",
+  "title": "Writing to a recruiter",
+  "text": "Before writing to a recruiter, find a position that really matches your skills. Read the job description and the company's website carefully. Your first email should be short: around 200 words. Introduce yourself in one or two sentences, mention the exact position and its reference number, explain in two or three sentences how your experience matches the requirements, and attach your CV and your cover letter in PDF format. Use a clear subject line, such as 'Application – Process Engineer, ref. PE-2027'. Be patient: recruiters receive many applications, so wait about two weeks before sending a polite follow-up email.",
+  "fr": "Avant d'écrire à un recruteur, trouvez un poste qui correspond vraiment à vos compétences. Lisez attentivement la fiche de poste et le site de l'entreprise. Votre premier e-mail doit être court : environ 200 mots. Présentez-vous en une ou deux phrases, indiquez le poste exact et sa référence, expliquez en deux ou trois phrases en quoi votre expérience correspond aux exigences, et joignez votre CV et votre lettre de motivation en PDF. Utilisez un objet clair, comme « Candidature – Ingénieur procédés, réf. PE-2027 ». Soyez patient : les recruteurs reçoivent beaucoup de candidatures, attendez donc environ deux semaines avant d'envoyer une relance polie.",
+  "questions": [
+   {
+    "q": "How long should the first email be?",
+    "options": [
+     "About 50 words",
+     "About 200 words",
+     "About 1,000 words",
+     "Two pages"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What should you attach?",
+    "options": [
+     "Photos",
+     "Your CV and cover letter in PDF",
+     "Your passport",
+     "Nothing"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How long should you wait before a follow-up?",
+    "options": [
+     "Two days",
+     "About two weeks",
+     "Two months",
+     "Never send a follow-up"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l23",
+  "phase": 4,
+  "level": "B2",
+  "title": "Presenting a project to managers",
+  "text": "When you present a technical project to managers, you have little time, so prepare a clear and concrete message. Avoid long explanations of the technology. Instead, describe the problem, its cost, your solution and the expected benefits. For instance: 'Every month, our mill stops for about twenty hours because of liner failures. This costs us around two hundred thousand dollars. I propose to change the liner material and to inspect it every two weeks. The new liners are more expensive, but the payback period is only four months.' Finish with a clear request, for example approval of the budget, and be ready to answer questions about risks and safety.",
+  "fr": "Quand vous présentez un projet technique à des responsables, vous avez peu de temps : préparez un message clair et concret. Évitez les longues explications sur la technologie. Décrivez plutôt le problème, son coût, votre solution et les bénéfices attendus. Par exemple : « Chaque mois, notre broyeur s'arrête environ vingt heures à cause de ruptures de blindages. Cela nous coûte environ deux cent mille dollars. Je propose de changer le matériau des blindages et de les inspecter toutes les deux semaines. Les nouveaux blindages sont plus chers, mais le retour sur investissement n'est que de quatre mois. » Terminez par une demande claire, par exemple l'approbation du budget, et soyez prêt à répondre aux questions sur les risques et la sécurité.",
+  "questions": [
+   {
+    "q": "What should you avoid?",
+    "options": [
+     "Concrete figures",
+     "Long explanations of the technology",
+     "A clear request",
+     "Questions about safety"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How long does the mill stop every month?",
+    "options": [
+     "Two hours",
+     "About twenty hours",
+     "Four months",
+     "Two weeks"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the payback period in the example?",
+    "options": [
+     "Four weeks",
+     "Four months",
+     "Two years",
+     "Twenty hours"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "l24",
+  "phase": 4,
+  "level": "B2",
+  "title": "Staying calm during the interview",
+  "text": "Even well-prepared candidates feel nervous during an interview. Here are a few techniques. First, breathe slowly before you enter the room. Second, if you don't understand a question, it is perfectly acceptable to say, 'Could you rephrase the question, please?' Third, take a few seconds before answering; you can say, 'That's an interesting question. Let me think for a moment.' Fourth, structure your answers: give your main point, explain it, give an example, and conclude. Finally, remember that the interviewers want to know you as a person. Speak naturally, smile, and show genuine enthusiasm for your research.",
+  "fr": "Même les candidats bien préparés sont nerveux pendant un entretien. Voici quelques techniques. Premièrement, respirez lentement avant d'entrer dans la salle. Deuxièmement, si vous ne comprenez pas une question, il est tout à fait acceptable de dire : « Pourriez-vous reformuler la question, s'il vous plaît ? » Troisièmement, prenez quelques secondes avant de répondre ; vous pouvez dire : « C'est une question intéressante. Laissez-moi réfléchir un instant. » Quatrièmement, structurez vos réponses : donnez votre idée principale, expliquez-la, donnez un exemple et concluez. Enfin, rappelez-vous que les examinateurs veulent vous connaître en tant que personne. Parlez naturellement, souriez et montrez un réel enthousiasme pour votre recherche.",
+  "questions": [
+   {
+    "q": "What can you say if you don't understand?",
+    "options": [
+     "What?",
+     "Could you rephrase the question, please?",
+     "Next question.",
+     "I don't know."
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What structure is recommended?",
+    "options": [
+     "Example only",
+     "Point, explanation, example, conclusion",
+     "Conclusion first, nothing else",
+     "Very short yes/no answers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do interviewers want?",
+    "options": [
+     "Perfect grammar only",
+     "To know you as a person",
+     "Long memorised speeches",
+     "Only your grades"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+]

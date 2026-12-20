@@ -1,0 +1,300 @@
+mine|n|a place where minerals are dug from the ground|The Ity mine produces gold.|mine
+mining|n|the process of extracting minerals|Mining is an important sector in Côte d'Ivoire.|exploitation minière
+miner|n|a person who works in a mine|Miners work long hours.|mineur
+open-pit mine|n|a mine dug from the surface in a large hole|The open-pit mine is 200 m deep.|mine à ciel ouvert
+underground mine|n|a mine with tunnels below the surface|Underground mines need ventilation.|mine souterraine
+pit|n|a large hole in the ground|The pit is filled with water.|fosse
+shaft|n|a vertical tunnel in a mine|The shaft is 50 metres deep.|puits de mine
+tunnel|n|an underground passage|The tunnel collapsed.|tunnel, galerie
+gallery|n|a horizontal passage in a mine|The gallery follows the vein.|galerie
+adit|n|a horizontal entrance to a mine|They entered through the adit.|galerie d'accès
+ore body|n|a mass of ore that can be mined|The ore body is 500 m long.|corps minéralisé
+grade|n|the concentration of metal in ore|The gold grade is 2 grams per tonne.|teneur
+cut-off grade|n|the minimum grade that is profitable to mine|The cut-off grade is 0.5 g/t.|teneur de coupure
+tonnage|n|the amount of ore in tonnes|The tonnage is 20 million tonnes.|tonnage
+gold|n|a precious yellow metal|Gold is the main mineral export.|or
+nugget|n|a small lump of gold|He found a gold nugget.|pépite
+gold dust|n|very fine particles of gold|Gold dust is sold by weight.|poudre d'or
+precious metal|n|a rare and valuable metal|Gold and silver are precious metals.|métal précieux
+base metal|n|a common metal such as copper or zinc|Copper is a base metal.|métal de base
+copper|n|a reddish metal used in electrical wires|Copper prices are rising.|cuivre
+zinc|n|a bluish-white metal|Zinc is used to protect steel.|zinc
+lead|n|a heavy, toxic grey metal|Lead pollution is dangerous for children.|plomb
+silver|n|a shiny white precious metal|Silver is found with lead.|argent
+lithium|n|a light metal used in batteries|Lithium was discovered in Côte d'Ivoire.|lithium
+critical minerals|n|minerals essential for modern technology|Lithium and cobalt are critical minerals.|minéraux critiques
+cobalt|n|a metal used in batteries|Cobalt mining has social problems.|cobalt
+coltan|n|an ore used in electronics|Coltan is used in phones.|coltan
+artisanal mining|n|small-scale mining using simple tools|Artisanal mining employs thousands of people.|exploitation minière artisanale
+artisanal and small-scale gold mining|n|gold mining by individuals or small groups with basic tools (ASGM)|ASGM is the largest source of mercury pollution.|orpaillage (EMAPE)
+ASGM|n|Artisanal and Small-scale Gold Mining|ASGM is common in northern Côte d'Ivoire.|EMAPE
+gold panning|n|washing sediment in a pan to find gold|Women do gold panning in the river.|orpaillage à la battée
+gold panner|n|a person who looks for gold by panning|Gold panners work in the riverbed.|orpailleur
+pan|n|a wide shallow dish used to wash sediment|Shake the pan gently.|battée
+sluice|n|a long channel used to separate gold from sediment|Water flows through the sluice.|sluice, rampe de lavage
+illegal mining|n|mining without a permit|Illegal mining destroys farmland.|exploitation illégale, orpaillage clandestin
+clandestine|adj|done secretly|Clandestine mining sites are hidden in the forest.|clandestin
+galamsey|n|illegal small-scale mining (word used in Ghana)|Galamsey has polluted many rivers in Ghana.|galamsey (orpaillage illégal)
+mining permit|n|official permission to mine|They received a mining permit for 10 years.|permis d'exploitation
+exploration licence|n|official permission to explore for minerals|The company holds three exploration licences.|permis de recherche
+concession|n|an area where a company has the right to mine|The concession covers 300 km².|concession
+Mining Code|n|the law that regulates mining|The 2014 Mining Code reformed the sector.|Code minier
+royalty|n|money paid to the state for each unit extracted|The royalty on gold is 3 %.|redevance
+taxation|n|the system of taxes|Mining taxation funds public services.|fiscalité
+revenue|n|income|Mining revenue increased in 2023.|revenus, recettes
+export|n|a product sold to another country|Gold is a major export.|exportation
+SODEMI|n|the state mining development company of Côte d'Ivoire|SODEMI promotes the mining sector.|SODEMI
+junior company|n|a small mining exploration company|Junior companies find many new deposits.|société junior
+feasibility study|n|a study to see if a project is possible and profitable|The feasibility study took two years.|étude de faisabilité
+mine life|n|how long a mine will operate|The mine life is 12 years.|durée de vie de la mine
+production|n|the amount produced|Gold production reached 50 tonnes.|production
+output|n|the amount produced|Annual output is 5 tonnes.|production, rendement
+extraction|n|removing minerals from the ground|Extraction uses heavy machinery.|extraction
+excavation|n|digging out earth|Excavation began in 2022.|excavation
+blasting|n|using explosives to break rock|Blasting happens at noon.|dynamitage, tir
+explosive|n|a substance that can explode|Explosives are stored safely.|explosif
+overburden|n|rock and soil above an ore body|The overburden is removed first.|morts-terrains
+waste rock|n|rock without enough metal to process|Waste rock is stored in dumps.|stériles
+stockpile|n|a large pile of material stored for later|The ore stockpile is near the plant.|stock, terril
+haul truck|n|a very large truck used in mines|Haul trucks carry 200 tonnes.|camion de roulage
+excavator|n|a machine for digging|The excavator loads the trucks.|pelle mécanique
+bulldozer|n|a heavy machine that pushes earth|A bulldozer cleared the forest.|bulldozer
+drill rig|n|a machine for drilling holes|The drill rig works day and night.|foreuse
+crusher|n|a machine that breaks rocks into small pieces|The crusher reduces ore to 10 cm.|concasseur
+crushing|n|breaking rock into smaller pieces|Crushing is the first step of processing.|concassage
+grinding|n|reducing rock to fine powder|Grinding uses ball mills.|broyage
+mill|n|a machine or plant that grinds ore|The mill processes 5,000 tonnes per day.|broyeur, usine de traitement
+ball mill|n|a rotating drum with steel balls that grinds ore|The ball mill needs a lot of energy.|broyeur à boulets
+processing plant|n|a facility that extracts metal from ore|The processing plant uses cyanide.|usine de traitement
+ore processing|n|treating ore to recover metal|Ore processing produces tailings.|traitement du minerai
+beneficiation|n|improving the grade of ore|Beneficiation increases the iron content.|enrichissement
+concentrate|n|ore with a higher metal content after processing|Copper concentrate is exported.|concentré
+gravity separation|n|separating minerals by density|Gold is heavy, so gravity separation works.|séparation gravimétrique
+flotation|n|separating minerals using bubbles|Flotation is used for copper ore.|flottation
+leaching|n|dissolving metals with chemicals|Heap leaching uses cyanide.|lixiviation
+heap leaching|n|piling ore and spraying it with chemicals to dissolve metal|Heap leaching is cheap but risky.|lixiviation en tas
+cyanide|n|a toxic chemical used to extract gold|Cyanide spills kill fish.|cyanure
+cyanidation|n|extracting gold with cyanide|Cyanidation recovers 90 % of the gold.|cyanuration
+carbon-in-leach|n|a gold recovery process using activated carbon|The plant uses carbon-in-leach technology.|charbon en lixiviation (CIL)
+activated carbon|n|carbon that absorbs gold from solution|Activated carbon is reused many times.|charbon actif
+smelting|n|melting ore to extract metal|Smelting produces gold bars.|fonte, fusion
+refinery|n|a facility that purifies metals|Gold is sent to a refinery in Switzerland.|raffinerie
+gold bar|n|a block of pure gold|Each gold bar weighs one kilogram.|lingot d'or
+doré|n|a bar of mixed gold and silver from a mine|The mine ships doré bars.|doré (lingot impur)
+recovery rate|n|the percentage of metal recovered|The recovery rate is 92 %.|taux de récupération
+mercury|n|a toxic liquid metal used to amalgamate gold|Mercury use in mining is dangerous.|mercure
+amalgam|n|a mixture of mercury and gold|They burn the amalgam to get gold.|amalgame
+amalgamation|n|using mercury to capture gold|Whole-ore amalgamation should be banned.|amalgamation
+burning amalgam|n|heating amalgam to evaporate mercury|Burning amalgam releases toxic vapour.|brûlage de l'amalgame
+retort|n|a device that captures mercury when heating amalgam|Retorts reduce mercury exposure.|cornue
+Minamata Convention|n|the global treaty to reduce mercury pollution|Côte d'Ivoire ratified the Minamata Convention.|Convention de Minamata
+Minamata disease|n|a nervous disease caused by mercury poisoning, first seen in Japan|Minamata disease shocked the world.|maladie de Minamata
+mercury-free|adj|not using mercury|Mercury-free methods are safer.|sans mercure
+borax method|n|a mercury-free method using borax to melt gold|The borax method is cheap and safe.|méthode au borax
+tailings|n|waste material left after processing ore|Tailings contain cyanide and metals.|résidus miniers
+tailings dam|n|a structure that stores tailings|The tailings dam failed in Brazil.|digue à résidus
+tailings storage facility|n|an engineered area to store mine waste|The tailings storage facility is lined.|parc à résidus
+acid mine drainage|n|acidic water flowing from mines|Acid mine drainage kills rivers.|drainage minier acide
+sulphide oxidation|n|reaction of sulphide minerals with air and water|Sulphide oxidation produces acid.|oxydation des sulfures
+dewatering|n|removing water from a mine|Dewatering lowers the water table.|exhaure, dénoyage
+pit lake|n|a lake formed in an old open pit|The pit lake water is acidic.|lac de fosse
+mine closure|n|the process of shutting down a mine|Mine closure must be planned early.|fermeture de mine
+closure plan|n|a plan for closing a mine safely|The closure plan includes revegetation.|plan de fermeture
+rehabilitation|n|restoring mined land|Rehabilitation costs millions of dollars.|réhabilitation
+revegetation|n|planting vegetation on disturbed land|Revegetation prevents erosion.|revégétalisation
+backfilling|n|filling a pit with waste rock|Backfilling reduces the size of the dump.|remblayage
+abandoned mine|n|a mine left without closure|Abandoned mines are dangerous.|mine abandonnée
+land reclamation|n|making land usable again|Land reclamation allows farming.|remise en état des terres
+reclaim|v|to make damaged land usable again|They reclaimed the land after mining.|remettre en état
+mine site|n|the area where mining happens|The mine site is fenced.|site minier
+mining site|n|a place where people dig for minerals|There are hundreds of mining sites in the north.|site d'orpaillage
+mining camp|n|a temporary settlement near a mine|The mining camp has 3,000 people.|campement minier
+land conflict|n|a dispute over land|Mining causes land conflicts with farmers.|conflit foncier
+compensation|n|money paid for loss or damage|Farmers received compensation for their land.|indemnisation
+resettlement|n|moving people to a new place|Resettlement must respect human rights.|réinstallation
+displacement|n|forcing people to leave their homes|Mining led to the displacement of villages.|déplacement
+host community|n|the community living near a mine|The host community wants jobs.|communauté riveraine
+local content|n|using local workers and suppliers|Local content rules create jobs.|contenu local
+community development|n|projects to improve local life|The mine funds community development.|développement communautaire
+social licence to operate|n|the acceptance of a project by local communities|Without a social licence to operate, the mine will fail.|acceptabilité sociale
+grievance|n|a complaint about unfair treatment|Villagers filed a grievance.|plainte, doléance
+human rights|n|basic rights of every person|Mining must respect human rights.|droits de l'homme
+child labour|n|work done by children that harms them|Child labour exists in some gold sites.|travail des enfants
+working conditions|n|the environment in which people work|Working conditions are poor in artisanal mines.|conditions de travail
+occupational health|n|health and safety at work|Occupational health is neglected.|santé au travail
+safety|n|protection from danger|Safety comes first.|sécurité
+personal protective equipment|n|clothing and gear that protects workers|Wear personal protective equipment.|équipement de protection individuelle
+helmet|n|a hard hat that protects the head|Wear a helmet in the mine.|casque
+dust|n|fine dry powder|Dust causes lung disease.|poussière
+silicosis|n|a lung disease caused by silica dust|Silicosis affects many miners.|silicose
+collapse|n|a sudden fall of a structure|A pit collapse killed five miners.|effondrement
+cave-in|n|the collapse of a tunnel or pit|Cave-ins are common in the rainy season.|éboulement
+ventilation|n|the supply of fresh air|Underground mines need good ventilation.|ventilation, aérage
+accident rate|n|the number of accidents per period|The accident rate decreased.|taux d'accidents
+fatality|n|a death caused by an accident|There were three fatalities last year.|décès, accident mortel
+formalisation|n|making informal activities legal and regulated|Formalisation of artisanal mining is a priority.|formalisation
+cooperative|n|a group that works together and shares profits|Miners formed a cooperative.|coopérative
+artisanal mining corridor|n|an area reserved for legal artisanal mining|The government created artisanal mining corridors.|couloir d'orpaillage
+gold buyer|n|a person who buys gold from miners|Gold buyers pay in cash.|acheteur d'or, comptoir
+middleman|n|a person who buys and resells|Middlemen take a large share of profits.|intermédiaire
+smuggling|n|moving goods illegally across borders|Gold smuggling reduces state revenue.|contrebande
+traceability system|n|a way to track where a product comes from|A traceability system for gold is needed.|système de traçabilité
+conflict minerals|n|minerals that finance armed groups|Conflict minerals are a global concern.|minerais de conflit
+due diligence|n|careful checks to avoid harm in a supply chain|Buyers must do due diligence.|devoir de vigilance
+transparency|n|openness about information|Transparency reduces corruption.|transparence
+EITI|n|Extractive Industries Transparency Initiative|Côte d'Ivoire is a member of the EITI.|ITIE
+extractive industries|n|industries that remove resources from the earth|Extractive industries include oil and mining.|industries extractives
+resource curse|n|when natural resources lead to poor development|Good governance can avoid the resource curse.|malédiction des ressources
+corruption|n|dishonest use of power|Corruption weakens mining governance.|corruption
+governance|n|the way an organisation or country is managed|Mining governance has improved.|gouvernance
+artisanal miner|n|a person who mines with simple tools|Artisanal miners earn little money.|orpailleur, mineur artisanal
+shovel|n|a tool for digging|He digs with a shovel.|pelle
+pickaxe|n|a tool with a pointed metal head for breaking rock|The miner uses a pickaxe.|pioche
+sieve|n|a tool with small holes to separate particles|They use a sieve to remove stones.|tamis
+motor pump|n|a pump with an engine|Motor pumps remove water from pits.|motopompe
+metal detector|n|a device that finds metal underground|Metal detectors are used to find nuggets.|détecteur de métaux
+dredge|n|a machine that removes material from a riverbed|Dredges destroy rivers.|drague
+dredging|n|removing sediment from a riverbed|River dredging for gold is illegal.|dragage
+alluvial gold|n|gold found in river sediments|Alluvial gold is easy to extract.|or alluvionnaire
+primary gold|n|gold found in hard rock|Primary gold needs crushing.|or primaire
+hard rock mining|n|mining of minerals in solid rock|Hard rock mining needs explosives.|exploitation en roche dure
+placer deposit|n|a deposit of heavy minerals in sediments|Placer deposits form in rivers.|gisement alluvionnaire, placer
+lode|n|a vein of metal ore in rock|The miners followed the lode.|filon
+reef|n|a gold-bearing vein of quartz|The reef is rich in gold.|filon (aurifère)
+grade control|n|checking ore quality during mining|Grade control reduces dilution.|contrôle des teneurs
+dilution|n|mixing waste rock with ore|Dilution lowers the grade.|dilution
+assay|n|a test to find the metal content of ore|The assay showed 5 g/t gold.|analyse, titrage
+fire assay|n|a standard method to measure gold content|Fire assay is very accurate.|analyse par voie sèche
+mineral resource estimate|n|a calculation of the size and grade of a deposit|The mineral resource estimate was updated.|estimation des ressources
+JORC Code|n|an international standard for reporting mineral resources|The report follows the JORC Code.|code JORC
+measured resource|n|a resource known with high confidence|Measured resources are well drilled.|ressource mesurée
+indicated resource|n|a resource known with reasonable confidence|Indicated resources need more drilling.|ressource indiquée
+inferred resource|n|a resource known with low confidence|Inferred resources are uncertain.|ressource présumée
+geological model|n|a 3D representation of an ore body|The geological model guides mining.|modèle géologique
+block model|n|a 3D grid of blocks with grade estimates|The block model is used for planning.|modèle de blocs
+mine planning|n|designing how a mine will be developed|Mine planning optimises profit.|planification minière
+mine design|n|the layout of pits, roads and dumps|The mine design includes a ramp.|conception de la mine
+bench|n|a step in an open pit|Each bench is 10 m high.|gradin
+ramp|n|a sloping road in a pit|Trucks use the ramp.|rampe
+pit slope|n|the side wall of an open pit|Pit slope stability is monitored.|talus de fosse
+geotechnical|adj|related to soil and rock engineering|Geotechnical tests check slope stability.|géotechnique
+rock mechanics|n|the study of how rocks behave under stress|Rock mechanics is important in mining.|mécanique des roches
+mining engineer|n|an engineer who designs and manages mines|She is a mining engineer.|ingénieur des mines
+mining geologist|n|a geologist who works in a mine|The mining geologist maps the ore.|géologue minier
+metallurgist|n|a specialist in extracting and processing metals|The metallurgist improved recovery.|métallurgiste
+metallurgy|n|the science of metals|Metallurgy is taught at INP-HB.|métallurgie
+INP-HB|n|the national polytechnic institute in Yamoussoukro|INP-HB trains mining engineers.|INP-HB
+quarry|n|a place where stone is extracted|The quarry produces gravel for roads.|carrière
+quarrying|n|extracting stone from the ground|Quarrying creates dust.|exploitation de carrière
+aggregate|n|sand, gravel or crushed stone used in construction|Aggregate is needed for concrete.|granulat
+sand mining|n|extracting sand from rivers or beaches|Sand mining causes coastal erosion.|extraction de sable
+manganese mine|n|a mine producing manganese|The Lauzoua manganese mine is in the south.|mine de manganèse
+nickel laterite|n|a nickel deposit formed by tropical weathering|Nickel laterites exist near Biankouma.|latérite nickélifère
+Ity mine|n|a major gold mine in western Côte d'Ivoire|The Ity mine uses carbon-in-leach.|mine d'Ity
+Tongon mine|n|a gold mine in northern Côte d'Ivoire|The Tongon mine opened in 2010.|mine de Tongon
+mining sector|n|the part of the economy related to mining|The mining sector grew by 15 %.|secteur minier
+mining company|n|a business that operates mines|The mining company employs 1,500 people.|société minière
+investor|n|a person or company that puts money into a business|Foreign investors are interested in gold.|investisseur
+investment|n|money put into a project|Mining requires huge investment.|investissement
+commodity price|n|the market price of raw materials|Commodity prices are volatile.|cours des matières premières
+gold price|n|the market value of gold|The gold price reached a record.|cours de l'or
+volatile|adj|changing quickly and unpredictably|Metal prices are volatile.|volatil
+boom|n|a period of rapid growth|The gold boom attracted many miners.|boom, essor
+gold rush|n|a rush of people to a place where gold was found|A gold rush started after the discovery.|ruée vers l'or
+deforestation from mining|n|forest loss caused by mining activities|Deforestation from mining is visible on satellite images.|déforestation liée à l'exploitation minière
+river siltation|n|filling of rivers with sediment|Mining causes river siltation.|envasement des cours d'eau
+water turbidity|n|cloudiness of water|Mining increases water turbidity.|turbidité de l'eau
+mercury exposure|n|contact with mercury|Mercury exposure affects pregnant women.|exposition au mercure
+health risk|n|a possible danger to health|Mercury is a serious health risk.|risque sanitaire
+biomonitoring|n|measuring chemicals in human or animal samples|Hair biomonitoring shows mercury levels.|biosurveillance
+hair sample|n|a small amount of hair taken for analysis|Hair samples revealed high mercury.|échantillon de cheveux
+environmental baseline study|n|a study of conditions before a project starts|The environmental baseline study took one year.|état initial de l'environnement
+impact mitigation|n|reducing negative effects|Impact mitigation includes water treatment.|atténuation des impacts
+sustainable mining|n|mining that limits harm and benefits communities|Sustainable mining is possible.|exploitation minière durable
+responsible sourcing|n|buying materials produced ethically|Responsible sourcing is required by buyers.|approvisionnement responsable
+fair trade gold|n|gold produced under fair conditions|Fair trade gold pays miners better.|or équitable
+mine waste|n|all waste produced by mining|Mine waste must be managed safely.|déchets miniers
+dump|n|a place where waste rock is stored|The waste dump is 50 m high.|verse, terril
+erosion control|n|measures to reduce erosion|Erosion control uses vegetation.|lutte contre l'érosion
+sediment pond|n|a pond that traps sediment|Sediment ponds protect the river.|bassin de décantation
+water management plan|n|a plan for using and protecting water|The mine's water management plan is strict.|plan de gestion de l'eau
+zero discharge|n|releasing no wastewater|The plant aims for zero discharge.|rejet zéro
+dig|v|to make a hole in the ground|They dig with shovels.|creuser
+extract|v|to remove from the ground|They extract gold from the ore.|extraire
+crush|v|to break into small pieces|Crush the ore into powder.|concasser
+grind|v|to reduce to fine powder|The mill grinds the ore.|broyer
+wash|v|to clean with water|They wash the gravel in the river.|laver
+separate|v|to divide into different parts|Water separates gold from sand.|séparer
+recover|v|to get back|The plant recovers 90 % of the gold.|récupérer
+refine|v|to make pure|Gold is refined abroad.|raffiner
+explore|v|to search an area for minerals|The company explores for lithium.|explorer, prospecter
+prospect|v|to search for minerals|Miners prospect in the forest.|prospecter
+license|v|to give official permission|The state licensed ten companies.|autoriser, délivrer un permis
+regulate|v|to control by rules|The state must regulate artisanal mining.|réglementer
+formalise|v|to make legal and official|We must formalise artisanal mining.|formaliser
+rehabilitate|v|to restore to good condition|They rehabilitated the old pit.|réhabiliter
+drill core|n|a cylinder of rock recovered by drilling|The drill core shows quartz veins.|carotte de forage
+diamond drilling|n|drilling with a diamond bit to get core samples|Diamond drilling is expensive but precise.|forage au diamant
+reverse circulation drilling|n|drilling that brings rock chips to the surface|Reverse circulation drilling is fast.|forage à circulation inverse
+auger drilling|n|shallow drilling with a screw|Auger drilling tests the soil.|forage à la tarière
+trenching|n|digging long narrow holes to expose rock|Trenching revealed a vein.|tranchée d'exploration
+soil sampling|n|collecting soil to test for metals|Soil sampling found a gold anomaly.|échantillonnage de sol
+stream sediment sampling|n|collecting river sediment to find mineral sources|Stream sediment sampling covers large areas.|échantillonnage des sédiments de ruisseau
+geochemical anomaly|n|an unusually high concentration of an element|The geochemical anomaly is 3 km long.|anomalie géochimique
+airborne survey|n|a survey made from an aircraft|An airborne magnetic survey covered the region.|levé aéroporté
+magnetic survey|n|measuring the magnetic field to map rocks|The magnetic survey shows faults.|levé magnétique
+induced polarisation|n|a geophysical method that detects sulphides|Induced polarisation found the ore body.|polarisation provoquée
+drill hole|n|a hole made by drilling|Drill hole 12 intersected 20 m of ore.|sondage
+intersection|n|the part of a drill hole that crosses ore|The best intersection was 10 m at 4 g/t.|intersection (minéralisée)
+mineralisation|n|the presence of valuable minerals in rock|Gold mineralisation is linked to quartz veins.|minéralisation
+alteration|n|changes in rock minerals caused by fluids|Alteration zones guide exploration.|altération hydrothermale
+host rock|n|the rock that contains the ore|The host rock is schist.|roche encaissante
+orogenic gold|n|gold deposits formed during mountain building|Most West African deposits are orogenic gold.|or orogénique
+discovery|n|the finding of something new|The discovery was announced in 2021.|découverte
+greenfield|adj|in an area with no previous mining|Greenfield exploration is risky.|en zone vierge
+brownfield|adj|near an existing mine|Brownfield exploration extends mine life.|près d'une mine existante
+capital expenditure|n|money spent to build a project|Capital expenditure was 400 million dollars.|dépenses d'investissement (CAPEX)
+operating cost|n|the cost of running a mine|Operating costs rose with fuel prices.|coût d'exploitation (OPEX)
+all-in sustaining cost|n|a measure of the total cost to produce gold|The all-in sustaining cost is 1,100 dollars per ounce.|coût de maintien tout compris
+ounce|n|a unit of weight for gold (31.1 grams)|The mine produced 300,000 ounces.|once
+troy ounce|n|the unit used for precious metals: 31.1 g|Gold is priced per troy ounce.|once troy
+profitability|n|the ability to make profit|Profitability depends on the gold price.|rentabilité
+profitable|adj|making a profit|The deposit is profitable.|rentable
+economic viability|n|whether a project can make money|Economic viability was confirmed.|viabilité économique
+stakeholder consultation|n|meetings to hear the views of people affected|Stakeholder consultation is required.|consultation des parties prenantes
+free, prior and informed consent|n|the right of communities to agree to projects affecting them|Free, prior and informed consent must be respected.|consentement libre, préalable et éclairé
+benefit sharing|n|sharing profits with communities|Benefit sharing reduces conflicts.|partage des bénéfices
+local development fund|n|money from mining for local projects|The local development fund built a clinic.|fonds de développement local
+community relations|n|the relationship between a company and locals|Good community relations are essential.|relations communautaires
+employment|n|having paid work|The mine provides employment for youth.|emploi
+unemployment|n|not having a job|Youth unemployment pushes young people into mining.|chômage
+income|n|money received from work|Mining income is irregular.|revenu
+livelihood diversification|n|developing new ways to earn a living|Livelihood diversification reduces dependence on mining.|diversification des moyens de subsistance
+alternative livelihood|n|another way to earn money|Fish farming is an alternative livelihood.|activité alternative
+farmland|n|land used for farming|Mining destroyed farmland.|terres agricoles
+land rights|n|the rights to use or own land|Land rights are often unclear.|droits fonciers
+customary land|n|land owned according to tradition|Most rural land is customary land.|terre coutumière
+chief|n|a traditional leader|The village chief approved the project.|chef (de village)
+land owner|n|a person who owns land|Land owners were compensated.|propriétaire foncier
+security forces|n|police and army|Security forces closed illegal sites.|forces de sécurité
+crackdown|n|strong action against illegal activities|The crackdown on illegal mining continued.|répression
+GSLCOI|n|the group fighting illegal gold mining in Côte d'Ivoire|The GSLCOI destroyed illegal sites.|groupe de lutte contre l'orpaillage illégal
+seizure|n|taking something by force of law|Police made a seizure of mercury.|saisie
+confiscate|v|to take away officially|Police confiscated the pumps.|confisquer
+mineral wealth|n|the value of a country's mineral resources|Côte d'Ivoire has great mineral wealth.|richesse minérale
+mining potential|n|possible mineral resources not yet developed|The mining potential is large.|potentiel minier
+geological potential|n|the likelihood of finding deposits|The Birimian belts have high geological potential.|potentiel géologique
+energy consumption|n|the amount of energy used|Mining has high energy consumption.|consommation d'énergie
+diesel|n|fuel used by engines and generators|Diesel powers the haul trucks.|gazole, diesel
+water consumption|n|amount of water used|Gold processing has high water consumption.|consommation d'eau
+reagent|n|a chemical used in processing|Lime is a common reagent.|réactif
+lime|n|a white chemical used to control pH|Lime neutralises acid water.|chaux
+neutralisation|n|making an acid less acidic|Neutralisation treats acid drainage.|neutralisation
+detoxification|n|removing toxic substances|Cyanide detoxification is required.|détoxification
+spill|n|an accidental release of liquid|The cyanide spill killed fish.|déversement
+incident|n|an unexpected event, often harmful|The incident was reported to ANDE.|incident
+emergency response|n|actions taken in an emergency|The emergency response team arrived quickly.|intervention d'urgence
+risk management|n|identifying and reducing risks|Risk management is part of mine planning.|gestion des risques
+monitoring programme|n|a planned series of measurements|The monitoring programme covers water and air.|programme de surveillance
+environmental permit|n|official permission related to environmental rules|The mine received its environmental permit.|permis environnemental
+gold mining|n|the extraction of gold from the earth|Gold mining is growing in Côte d'Ivoire.|exploitation aurifère

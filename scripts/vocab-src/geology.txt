@@ -1,0 +1,304 @@
+rock|n|a hard natural material made of minerals|Granite is a common rock in Côte d'Ivoire.|roche
+mineral|n|a natural solid substance with a fixed chemical composition|Quartz is a very common mineral.|minéral
+crystal|n|a solid with a regular repeated shape|Salt forms small cubic crystals.|cristal
+grain|n|a very small piece of a mineral or rock|Sand grains are mostly quartz.|grain
+igneous rock|n|rock formed when magma cools|Basalt is an igneous rock.|roche magmatique
+sedimentary rock|n|rock formed from layers of sediment|Sandstone is a sedimentary rock.|roche sédimentaire
+metamorphic rock|n|rock changed by heat and pressure|Gneiss is a metamorphic rock.|roche métamorphique
+magma|n|melted rock below the Earth's surface|Magma rises through cracks in the crust.|magma
+lava|n|melted rock that comes out of a volcano|Lava flowed down the mountain.|lave
+volcano|n|a mountain with an opening through which lava erupts|Mount Fuji is an active volcano.|volcan
+eruption|n|the sudden release of lava, gas and ash|The eruption lasted three days.|éruption
+earthquake|n|a sudden shaking of the ground|Earthquakes can damage tailings dams.|séisme, tremblement de terre
+fault|n|a crack in rocks along which movement occurs|The San Andreas Fault is very long.|faille
+fold|n|a bend in rock layers|The rocks show a large fold.|pli
+plate tectonics|n|the theory that the Earth's surface is made of moving plates|Plate tectonics explains earthquakes.|tectonique des plaques
+tectonic plate|n|a large piece of the Earth's lithosphere|The Andes formed where two tectonic plates meet.|plaque tectonique
+crust|n|the outer layer of the Earth|The continental crust is thicker than the oceanic crust.|croûte
+mantle|n|the layer of the Earth between the crust and the core|The mantle is very hot.|manteau
+core|n|the central part of the Earth|The Earth's core is made of iron and nickel.|noyau
+lithosphere|n|the rigid outer part of the Earth|The lithosphere includes the crust and upper mantle.|lithosphère
+subduction|n|the process by which one plate moves under another|Subduction causes deep earthquakes.|subduction
+weathering|n|the breakdown of rocks at the Earth's surface|Chemical weathering is strong in tropical climates.|altération
+erosion|n|the removal of soil or rock by water, wind or ice|Deforestation increases soil erosion.|érosion
+deposition|n|the laying down of sediment|Deposition occurs where the river slows down.|dépôt, sédimentation
+sediment|n|small pieces of rock moved by water or wind|The river carries a lot of sediment.|sédiment
+layer|n|a level of material lying over or under another|Each layer represents a different period.|couche
+stratum|n|a layer of rock (plural: strata)|The strata are tilted.|strate
+outcrop|n|a place where rock appears at the surface|We studied an outcrop of granite.|affleurement
+sample|n|a small part taken for analysis|We collected rock samples.|échantillon
+hand lens|n|a small magnifying glass used in the field|Use a hand lens to see the crystals.|loupe de terrain
+geological hammer|n|a hammer used to break rocks|Bring your geological hammer.|marteau de géologue
+compass|n|an instrument showing direction|We measured the dip with a compass.|boussole
+dip|n|the angle of a rock layer from the horizontal|The beds dip at 30 degrees.|pendage
+strike|n|the direction of a horizontal line on a rock layer|The strike is north–south.|direction (d'une couche)
+geological map|n|a map showing types and ages of rocks|The geological map shows granite in the north.|carte géologique
+cross-section|n|a drawing of what is under the surface|Draw a cross-section of the valley.|coupe géologique
+borehole|n|a deep narrow hole drilled into the ground|The borehole is 80 metres deep.|forage
+core sample|n|a cylinder of rock taken from a borehole|The core sample shows three layers.|carotte
+drilling|n|the process of making a hole in the ground|Drilling started in March.|forage
+granite|n|a hard igneous rock with large crystals|Granite is used in construction.|granite
+basalt|n|a dark, fine-grained volcanic rock|Basalt forms the ocean floor.|basalte
+sandstone|n|a sedimentary rock made of sand grains|Sandstone is often porous.|grès
+limestone|n|a sedimentary rock made mainly of calcium carbonate|Limestone reacts with acid.|calcaire
+shale|n|a fine-grained sedimentary rock that splits easily|Shale can contain oil.|schiste argileux
+clay|n|very fine sediment that is sticky when wet|Clay has low permeability.|argile
+silt|n|sediment finer than sand but coarser than clay|The lagoon floor is covered with silt.|limon
+gravel|n|small stones|The riverbed is made of gravel.|gravier
+conglomerate|n|a rock made of rounded pebbles cemented together|The conglomerate contains quartz pebbles.|conglomérat
+schist|n|a metamorphic rock with flat, layered minerals|Schist splits into thin sheets.|schiste
+gneiss|n|a banded metamorphic rock|Gneiss is common in the West African Craton.|gneiss
+quartzite|n|a hard metamorphic rock formed from sandstone|Quartzite is very resistant to erosion.|quartzite
+marble|n|a metamorphic rock formed from limestone|Marble is used for statues.|marbre
+laterite|n|a red soil rich in iron and aluminium formed in tropical areas|Laterite covers large parts of Côte d'Ivoire.|latérite
+quartz|n|a hard mineral made of silica|Gold is often found in quartz veins.|quartz
+feldspar|n|a common group of rock-forming minerals|Feldspar is abundant in granite.|feldspath
+mica|n|a mineral that forms thin shiny sheets|Mica shines in the sunlight.|mica
+calcite|n|a mineral made of calcium carbonate|Calcite fizzes in dilute acid.|calcite
+pyrite|n|a yellow iron sulphide mineral, called fool's gold|Pyrite is often mistaken for gold.|pyrite
+hematite|n|an iron oxide mineral|Hematite gives rocks a red colour.|hématite
+magnetite|n|a magnetic iron oxide mineral|Magnetite attracts a magnet.|magnétite
+bauxite|n|the main ore of aluminium|Guinea has large bauxite deposits.|bauxite
+ore|n|rock containing a valuable metal|The ore contains 5 grams of gold per tonne.|minerai
+vein|n|a thin layer of mineral filling a crack in rock|The quartz vein contains gold.|filon, veine
+deposit|n|a natural accumulation of a mineral|They discovered a large gold deposit.|gisement
+hardness|n|resistance of a mineral to scratching|Diamond has a hardness of 10.|dureté
+lustre|n|the way a mineral reflects light|Pyrite has a metallic lustre.|éclat
+cleavage|n|the way a mineral breaks along flat surfaces|Mica has perfect cleavage.|clivage
+streak|n|the colour of a mineral's powder|Hematite has a red-brown streak.|trait (couleur de la poudre)
+density|n|mass per unit of volume|Gold has a very high density.|densité
+texture|n|the size, shape and arrangement of grains|The rock has a coarse texture.|texture
+porosity|n|the percentage of empty space in a rock|Sandstone has high porosity.|porosité
+permeability|n|the ability of a rock to let fluids pass|Clay has very low permeability.|perméabilité
+fracture|n|a crack in a rock|Water flows through fractures in granite.|fracture
+joint|n|a fracture without movement|The granite has many vertical joints.|diaclase
+fossil|n|the remains of an ancient living thing preserved in rock|We found a fossil shell.|fossile
+geological time scale|n|the system dividing Earth's history into periods|The geological time scale covers 4.6 billion years.|échelle des temps géologiques
+era|n|a long division of geological time|The Mesozoic era is the age of dinosaurs.|ère
+period|n|a division of an era|The Jurassic period lasted about 56 million years.|période
+Precambrian|n|the earliest part of Earth's history|Most rocks in Côte d'Ivoire are Precambrian.|Précambrien
+craton|n|an old and stable part of a continent|The West African Craton is very old.|craton
+shield|n|a large area of exposed ancient rocks|The Man Shield is in western Côte d'Ivoire.|bouclier
+greenstone belt|n|a zone of metamorphosed volcanic and sedimentary rocks|Gold is common in greenstone belts.|ceinture de roches vertes
+Birimian|adj|relating to a group of 2.1-billion-year-old rocks in West Africa|Birimian rocks host many gold deposits.|birimien
+intrusion|n|igneous rock that forced its way into other rocks|A granite intrusion cuts the schists.|intrusion
+dyke|n|a vertical sheet of igneous rock that cuts across layers|A dolerite dyke crosses the area.|dyke, filon
+sill|n|a horizontal sheet of igneous rock between layers|The sill is ten metres thick.|sill
+pluton|n|a large body of intrusive igneous rock|The pluton is made of granite.|pluton
+metamorphism|n|the change of rocks by heat and pressure|Regional metamorphism created the gneiss.|métamorphisme
+recrystallisation|n|the formation of new crystals in a solid rock|Recrystallisation occurs during metamorphism.|recristallisation
+foliation|n|a parallel arrangement of minerals in a rock|Schist shows strong foliation.|foliation
+uplift|n|the rising of part of the Earth's crust|Uplift created the mountains.|soulèvement
+subsidence|n|the sinking of the ground|Pumping groundwater can cause subsidence.|subsidence, affaissement
+landslide|n|a mass of earth or rock that slides down a slope|Heavy rain caused a landslide.|glissement de terrain
+slope|n|a surface that is higher at one end|The slope is very steep.|pente
+valley|n|low land between hills or mountains|The village is in a valley.|vallée
+plateau|n|a large area of flat high land|The northern plateau is dry.|plateau
+basin|n|a low area where sediments accumulate|The Ivorian coastal basin contains oil.|bassin
+delta|n|land formed where a river enters the sea|The Niger Delta produces oil.|delta
+lagoon|n|a shallow body of water separated from the sea|The Ébrié Lagoon surrounds Abidjan.|lagune
+coastline|n|the shape of the land along the sea|The coastline is 550 km long.|littoral, côte
+estuary|n|the wide part of a river where it meets the sea|The estuary is rich in fish.|estuaire
+alluvial|adj|made of sediment deposited by rivers|Alluvial gold is found in riverbeds.|alluvial
+floodplain|n|flat land next to a river that floods|Farmers grow rice on the floodplain.|plaine inondable
+terrace|n|a flat step-like area on a valley side|Old river terraces contain gravel.|terrasse
+landform|n|a natural feature of the Earth's surface|Hills and valleys are landforms.|forme du relief
+relief|n|differences in height of an area|The relief is flat in the south.|relief
+topography|n|the shape and features of the land surface|The topography controls water flow.|topographie
+altitude|n|height above sea level|The village is at an altitude of 500 m.|altitude
+geochemistry|n|the study of the chemical composition of the Earth|Geochemistry helps to find ore.|géochimie
+geophysics|n|the study of the Earth using physics|Geophysics can detect groundwater.|géophysique
+petrology|n|the study of rocks|Petrology describes how rocks form.|pétrologie
+mineralogy|n|the study of minerals|Mineralogy is a core course in geology.|minéralogie
+stratigraphy|n|the study of rock layers|Stratigraphy helps to date rocks.|stratigraphie
+sedimentology|n|the study of sediments|Sedimentology explains how sandstone forms.|sédimentologie
+structural geology|n|the study of folds, faults and deformation|Structural geology helps mining exploration.|géologie structurale
+geomorphology|n|the study of landforms|Geomorphology studies how valleys form.|géomorphologie
+seismology|n|the study of earthquakes|Seismology helps to design safe dams.|sismologie
+seismic wave|n|a wave of energy that travels through the Earth|Seismic waves are recorded by seismometers.|onde sismique
+epicentre|n|the point on the surface above an earthquake's origin|The epicentre was near the coast.|épicentre
+magnitude|n|a measure of an earthquake's energy|The earthquake had a magnitude of 7.|magnitude
+tsunami|n|a huge sea wave caused by an earthquake|The 2004 tsunami hit many countries.|tsunami
+hot spring|n|a natural source of hot water|Hot springs show geothermal activity.|source chaude
+geothermal|adj|relating to heat from inside the Earth|Geothermal energy is renewable.|géothermique
+remote sensing|n|collecting information using satellites or aircraft|Remote sensing helps map geology.|télédétection
+satellite image|n|a picture of the Earth taken from space|We used satellite images to map faults.|image satellite
+GIS|n|Geographic Information System: software for spatial data|I use GIS to make maps.|SIG
+GPS|n|a system that gives your exact position|Record each sample location with GPS.|GPS
+coordinates|n|numbers that show a position on a map|Write the coordinates in the notebook.|coordonnées
+field notebook|n|a book for writing observations in the field|Always carry a field notebook.|carnet de terrain
+fieldwork|n|research done outside the laboratory|Fieldwork lasted two weeks.|travail de terrain
+survey|n|a detailed study of an area|We carried out a geological survey.|levé, étude
+mapping|n|the process of making maps|Geological mapping is a key skill.|cartographie
+thin section|n|a very thin slice of rock for microscope study|We studied thin sections under the microscope.|lame mince
+microscope|n|an instrument that makes small things look bigger|The polarising microscope shows minerals.|microscope
+X-ray diffraction|n|a method to identify minerals using X-rays|X-ray diffraction confirmed the clay minerals.|diffraction des rayons X
+analysis|n|a detailed examination|Chemical analysis showed high iron content.|analyse
+composition|n|the parts that make up something|The composition of the rock is granitic.|composition
+silica|n|silicon dioxide, a main component of rocks|Granite is rich in silica.|silice
+oxide|n|a compound of oxygen with another element|Iron oxides colour the soil red.|oxyde
+sulphide|n|a compound of sulphur with a metal|Sulphide minerals can produce acid water.|sulfure
+carbonate|n|a compound containing CO3|Limestone is a carbonate rock.|carbonate
+element|n|a basic chemical substance|Gold is a chemical element.|élément
+trace element|n|an element present in very small amounts|Arsenic is a trace element in the ore.|élément trace
+isotope|n|a form of an element with a different number of neutrons|Isotopes are used to date rocks.|isotope
+radiometric dating|n|a method of finding the age of rocks using radioactivity|Radiometric dating gave an age of 2.1 billion years.|datation radiométrique
+age|n|how old something is|What is the age of this granite?|âge
+billion|n|one thousand million|The Earth is 4.6 billion years old.|milliard
+formation|n|a body of rock with similar characteristics|The formation is 200 m thick.|formation (géologique)
+unconformity|n|a surface showing a gap in the geological record|An unconformity separates the two series.|discordance
+bedrock|n|solid rock under soil and loose material|The bedrock is granite.|socle, substratum rocheux
+regolith|n|loose material covering bedrock|The regolith is 30 m thick here.|régolithe
+saprolite|n|soft, weathered rock that keeps its original structure|Saprolite is common in tropical regions.|saprolite, altérite
+soil|n|the top layer of the ground where plants grow|The soil is very fertile.|sol
+soil profile|n|a vertical section through the soil layers|The soil profile shows three horizons.|profil de sol
+horizon|n|a layer in a soil profile|The A horizon is rich in organic matter.|horizon (du sol)
+humus|n|dark organic material in soil|Humus improves soil fertility.|humus
+geohazard|n|a natural danger related to geology|Landslides are a common geohazard.|risque géologique
+stability|n|the state of being steady|Engineers check slope stability.|stabilité
+deformation|n|a change in the shape of rocks|Deformation produced folds and faults.|déformation
+stress|n|force applied to a rock|Tectonic stress breaks rocks.|contrainte
+strain|n|change in shape caused by stress|The strain is visible in the folded layers.|déformation (strain)
+pressure|n|force per unit area|Pressure increases with depth.|pression
+heat flow|n|the movement of heat from the Earth's interior|Heat flow is high in volcanic areas.|flux de chaleur
+gradient|n|the rate of change of a value with distance|The geothermal gradient is 30 °C per km.|gradient
+depth|n|how deep something is|At what depth did you find water?|profondeur
+thickness|n|how thick something is|The thickness of the layer is 5 m.|épaisseur
+scale|n|the ratio between a map and reality|The map scale is 1:50,000.|échelle
+legend|n|the key that explains symbols on a map|Look at the legend of the map.|légende
+contour line|n|a line joining points of equal height|Contour lines are close on steep slopes.|courbe de niveau
+north arrow|n|a symbol showing north on a map|Every map needs a north arrow.|flèche du nord
+interpret|v|to explain the meaning of data|We interpreted the seismic data.|interpréter
+identify|v|to recognise and name something|Can you identify this mineral?|identifier
+classify|v|to arrange into groups|We classified the rocks by texture.|classer
+observe|v|to watch carefully|Observe the colour and grain size.|observer
+estimate|v|to calculate approximately|We estimated the volume of the deposit.|estimer
+form|v|to come into existence|Granite forms deep in the crust.|se former
+cool|v|to become colder|Magma cools slowly underground.|refroidir
+melt|v|to change from solid to liquid with heat|Rocks melt at high temperature.|fondre
+crystallise|v|to form crystals|Minerals crystallise from magma.|cristalliser
+erode|v|to wear away gradually|The river eroded the valley.|éroder
+transport|v|to carry from one place to another|Rivers transport sediment to the sea.|transporter
+compact|v|to press together|Sediments are compacted over time.|compacter
+cement|v|to stick grains together|Silica cemented the sand grains.|cimenter
+uplifted|adj|raised to a higher level|The uplifted block forms a ridge.|soulevé
+weathered|adj|broken down by weathering|The granite is strongly weathered.|altéré
+fresh|adj|not weathered|Break the rock to see a fresh surface.|sain, frais
+coarse-grained|adj|having large grains|Granite is coarse-grained.|à grain grossier
+fine-grained|adj|having small grains|Basalt is fine-grained.|à grain fin
+porous|adj|having many small holes|Porous rocks can store water.|poreux
+impermeable|adj|not allowing water to pass|Clay layers are impermeable.|imperméable
+brittle|adj|breaking easily|Cold rocks are brittle.|cassant, fragile
+ductile|adj|able to deform without breaking|Hot rocks are ductile.|ductile
+active|adj|still able to erupt or move|Iceland has many active volcanoes.|actif
+dormant|adj|not active now but may become active|The volcano is dormant.|endormi
+extinct|adj|no longer active|This is an extinct volcano.|éteint
+ancient|adj|very old|These are ancient rocks.|ancien
+hydrothermal|adj|relating to hot water inside the Earth|Hydrothermal fluids deposited the gold.|hydrothermal
+mineralised|adj|containing valuable minerals|The mineralised zone is 2 km long.|minéralisé
+anomaly|n|a value that is different from normal|There is a gold anomaly in the soil.|anomalie
+exploration|n|searching for mineral deposits|Gold exploration is increasing in Côte d'Ivoire.|exploration
+prospect|n|an area that may contain a deposit|This prospect looks promising.|prospect, cible
+target|n|an area chosen for further study|We chose three drilling targets.|cible
+resource|n|a natural supply that can be used|Mineral resources are not renewable.|ressource
+reserve|n|the part of a resource that can be mined profitably|The reserves will last 10 years.|réserve
+geologist|n|a scientist who studies the Earth|I want to become a geologist.|géologue
+geoscience|n|the sciences that study the Earth|Geoscience includes geology and geophysics.|géosciences
+earth science|n|the study of the Earth|Earth science explains natural hazards.|sciences de la Terre
+hypothesis|n|an idea that can be tested|Our hypothesis is that the fault controls gold.|hypothèse
+evidence|n|facts that show something is true|There is evidence of an old river.|preuve, indices
+model|n|a simplified representation of a system|We built a 3D geological model.|modèle
+cycle|n|a series of events that repeat|The rock cycle never stops.|cycle
+rock cycle|n|the processes that change rocks from one type to another|The rock cycle links all rock types.|cycle des roches
+plate boundary|n|the line where two tectonic plates meet|Volcanoes form at plate boundaries.|limite de plaques
+ridge|n|a long narrow raised area|The Mid-Atlantic Ridge is underwater.|dorsale, crête
+trench|n|a deep long depression in the ocean floor|Ocean trenches are very deep.|fosse océanique
+rift|n|a zone where the crust is pulling apart|The East African Rift is growing.|rift
+continental drift|n|the slow movement of continents|Africa and South America separated by continental drift.|dérive des continents
+supercontinent|n|a very large ancient continent|Pangaea was a supercontinent.|supercontinent
+mountain range|n|a line of mountains|The Alps are a mountain range.|chaîne de montagnes
+orogeny|n|the process of mountain building|The Eburnean orogeny affected West Africa.|orogenèse
+Eburnean|adj|relating to the mountain-building event about 2 billion years ago in West Africa|Eburnean granites are common in Côte d'Ivoire.|éburnéen
+cavity|n|an empty space inside rock|The cavity is filled with crystals.|cavité
+cave|n|a large natural hole underground|Limestone caves form by dissolution.|grotte
+karst|n|landscape formed by dissolution of limestone|Karst areas have many caves.|karst
+dissolution|n|the process of dissolving|Dissolution of limestone creates caves.|dissolution
+precipitate|v|to form a solid from a solution|Calcite precipitates from groundwater.|précipiter
+leaching|n|removal of substances by water passing through|Leaching removes nutrients from soil.|lessivage
+concretion|n|a hard mass formed in sediment|Iron concretions are common in laterite.|concrétion
+nodule|n|a small rounded lump of mineral|The soil contains iron nodules.|nodule
+pebble|n|a small smooth stone|The beach is covered with pebbles.|galet
+boulder|n|a very large rock|A boulder blocked the road.|bloc rocheux
+cliff|n|a high steep rock face|The cliff is 50 m high.|falaise
+dune|n|a hill of sand formed by wind|Dunes are common in the Sahara.|dune
+desertification|n|the process of land becoming desert|Desertification affects the Sahel.|désertification
+amphibolite|n|a metamorphic rock rich in amphibole|Amphibolite is common in greenstone belts.|amphibolite
+amphibole|n|a group of dark silicate minerals|Hornblende is an amphibole.|amphibole
+pyroxene|n|a group of dark silicate minerals found in basalt|Pyroxene is common in mafic rocks.|pyroxène
+olivine|n|a green mineral common in the mantle|Olivine is rich in magnesium.|olivine
+garnet|n|a red mineral found in metamorphic rocks|Garnet indicates high pressure.|grenat
+tourmaline|n|a mineral often black, found in granites|Tourmaline crystals are long and thin.|tourmaline
+zircon|n|a resistant mineral used for dating|Zircon gives very precise ages.|zircon
+kaolinite|n|a white clay mineral formed by weathering|Kaolinite forms from feldspar.|kaolinite
+gibbsite|n|an aluminium hydroxide mineral in bauxite|Gibbsite is the main mineral of bauxite.|gibbsite
+goethite|n|an iron hydroxide mineral|Goethite gives soil a yellow-brown colour.|goethite
+mafic|adj|rich in magnesium and iron|Basalt is a mafic rock.|mafique
+felsic|adj|rich in silica and feldspar|Granite is a felsic rock.|felsique
+ultramafic|adj|very rich in magnesium and iron, very poor in silica|Ultramafic rocks can contain nickel.|ultrabasique
+volcanic|adj|formed by or related to volcanoes|Volcanic ash covered the town.|volcanique
+plutonic|adj|formed deep underground from magma|Granite is a plutonic rock.|plutonique
+ash|n|fine powder produced by a volcanic eruption|Volcanic ash closed the airport.|cendre
+pyroclastic|adj|made of fragments thrown out by a volcano|Pyroclastic flows are very dangerous.|pyroclastique
+crater|n|a bowl-shaped hole at the top of a volcano|The crater contains a lake.|cratère
+caldera|n|a very large crater formed after an eruption|A caldera can be many kilometres wide.|caldeira
+aftershock|n|a smaller earthquake after a main one|There were many aftershocks.|réplique
+seismometer|n|an instrument that records ground motion|The seismometer recorded the earthquake.|sismomètre
+liquefaction|n|when wet soil behaves like a liquid during an earthquake|Liquefaction damaged buildings in Kobe.|liquéfaction
+hazard map|n|a map showing areas at risk from natural dangers|Every mine should have a hazard map.|carte des aléas
+shear zone|n|a zone of strong deformation in rocks|Gold is concentrated in the shear zone.|zone de cisaillement
+lineament|n|a long straight feature on the Earth's surface|Lineaments can indicate faults.|linéament
+anticline|n|an arch-shaped fold|Oil can be trapped in an anticline.|anticlinal
+syncline|n|a U-shaped fold|The town is built in a syncline.|synclinal
+graben|n|a block of crust that dropped between two faults|The lake fills a graben.|graben, fossé d'effondrement
+horst|n|a raised block of crust between two faults|The horst forms a ridge.|horst
+thrust|n|a low-angle fault where older rocks push over younger ones|The thrust moved rocks 10 km.|chevauchement
+displacement|n|the distance moved along a fault|The displacement is about 2 metres.|déplacement, rejet
+bedding|n|layering in sedimentary rocks|The bedding is horizontal.|stratification
+cross-bedding|n|inclined layers within a bed|Cross-bedding shows the current direction.|stratification oblique
+clast|n|a fragment of rock in a sediment|The clasts are well rounded.|claste
+matrix|n|fine material between larger grains|The matrix is clay-rich.|matrice
+sorting|n|how similar the grain sizes are|The sand shows good sorting.|tri, classement
+rounded|adj|having smooth curved edges|Rounded pebbles were transported far.|arrondi
+angular|adj|having sharp corners|Angular fragments indicate little transport.|anguleux
+lithology|n|the physical characteristics of a rock|The lithology changes with depth.|lithologie
+facies|n|the characteristics of a rock that show its environment|This facies shows a marine environment.|faciès
+diagenesis|n|changes in sediment after deposition|Diagenesis turns sand into sandstone.|diagenèse
+lithification|n|the process of turning sediment into rock|Lithification takes millions of years.|lithification
+marine|adj|related to the sea|These are marine sediments.|marin
+continental|adj|related to land rather than the sea|Continental sediments are often red.|continental
+coastal|adj|near the coast|Coastal erosion is a big problem in Grand-Lahou.|côtier
+offshore|adj|in the sea, away from the coast|Offshore oil fields produce a lot.|en mer, offshore
+onshore|adj|on land|Onshore exploration is cheaper.|à terre
+geological hazard|n|a natural danger from Earth processes|Earthquakes are a geological hazard.|aléa géologique
+groundwork|n|basic preparation|Fieldwork is the groundwork of geology.|travail préparatoire
+compass-clinometer|n|an instrument to measure dip and direction|The compass-clinometer gave a dip of 45°.|boussole-clinomètre
+magnifying|adj|making things look bigger|Use a magnifying lens.|grossissant
+specimen|n|a typical example collected for study|This specimen is from Mount Nimba.|spécimen
+collection|n|a group of objects kept together|The university has a rock collection.|collection
+Mount Nimba|n|a mountain on the border of Côte d'Ivoire, Guinea and Liberia, rich in iron|Mount Nimba is a UNESCO site.|mont Nimba
+iron ore|n|rock from which iron is extracted|Mount Nimba contains high-grade iron ore.|minerai de fer
+manganese|n|a metal used to make steel|Manganese is mined near Bondoukou.|manganèse
+nickel|n|a silver-coloured metal|Nickel deposits exist in western Côte d'Ivoire.|nickel
+diamond|n|the hardest natural mineral, made of carbon|Diamonds are mined in Séguéla.|diamant
+kimberlite|n|a volcanic rock that can contain diamonds|Diamonds come from kimberlite pipes.|kimberlite
+gemstone|n|a precious stone used in jewellery|Sapphire is a gemstone.|pierre précieuse
+weathering profile|n|the layers formed by weathering above bedrock|The weathering profile is 50 m deep.|profil d'altération
+iron crust|n|a hard layer rich in iron oxides|The plateau is covered by an iron crust.|cuirasse ferrugineuse
+duricrust|n|a hard surface layer formed in soil|Duricrusts protect hills from erosion.|cuirasse
+geological survey|n|a national organisation that studies geology|SODEMI and the geological survey map the country.|service géologique
+geodynamics|n|the study of forces that move and deform the Earth|Geodynamics explains mountain building.|géodynamique
+craton margin|n|the edge of an old stable continental block|Gold deposits occur along the craton margin.|bordure de craton
+banded iron formation|n|an ancient sedimentary rock with layers of iron oxide and silica|Banded iron formations are found at Mount Nimba.|formation de fer rubanée
+cratonic|adj|relating to a craton|Cratonic areas have few earthquakes.|cratonique
+outwash|n|sediment deposited by meltwater|Outwash plains are flat and sandy.|épandage fluvio-glaciaire
+weather|v|to break down by the action of air and water|Granite weathers into sand and clay.|s'altérer

@@ -1,0 +1,322 @@
+[
+ {
+  "id": "moi",
+  "title": "Me présenter en 1 minute",
+  "icon": "🙋🏾",
+  "skillFr": "Entretien, premier jour sur site",
+  "lines": [
+   {
+    "en": "Hello, my name is Yao, and I am a mining engineer.",
+    "fr": "Bonjour, je m'appelle Yao et je suis ingénieur des mines."
+   },
+   {
+    "en": "I studied mining engineering at university in my country.",
+    "fr": "J'ai étudié le génie minier à l'université dans mon pays."
+   },
+   {
+    "en": "Then I worked for two years at a gold mine.",
+    "fr": "Puis j'ai travaillé deux ans dans une mine d'or."
+   },
+   {
+    "en": "I was in charge of production planning and safety.",
+    "fr": "J'étais chargé de la planification de la production et de la sécurité."
+   },
+   {
+    "en": "This experience taught me the value of teamwork.",
+    "fr": "Cette expérience m'a appris la valeur du travail d'équipe."
+   },
+   {
+    "en": "Now I want to work on bigger international projects.",
+    "fr": "Maintenant je veux travailler sur de plus grands projets internationaux."
+   },
+   {
+    "en": "My goal is to make mining cleaner and safer.",
+    "fr": "Mon objectif est de rendre l'exploitation minière plus propre et plus sûre."
+   },
+   {
+    "en": "Thank you for listening.",
+    "fr": "Merci de votre écoute."
+   }
+  ]
+ },
+ {
+  "id": "mine",
+  "title": "Comment fonctionne une mine à ciel ouvert",
+  "icon": "⛏️",
+  "skillFr": "Expliquer un procédé",
+  "lines": [
+   {
+    "en": "An open pit mine is a large hole in the ground.",
+    "fr": "Une mine à ciel ouvert est un grand trou dans le sol."
+   },
+   {
+    "en": "First, the rock is drilled and blasted.",
+    "fr": "D'abord, la roche est forée et abattue à l'explosif."
+   },
+   {
+    "en": "Then, excavators load the broken rock into trucks.",
+    "fr": "Ensuite, des pelles chargent la roche abattue dans des camions."
+   },
+   {
+    "en": "Waste rock goes to the waste dump.",
+    "fr": "Le stérile va à la verse."
+   },
+   {
+    "en": "Ore goes to the crusher and then to the mill.",
+    "fr": "Le minerai va au concasseur puis à l'usine."
+   },
+   {
+    "en": "In the mill, the ore is ground into a fine powder.",
+    "fr": "À l'usine, le minerai est broyé en une poudre fine."
+   },
+   {
+    "en": "The metal is separated and sold as a concentrate.",
+    "fr": "Le métal est séparé et vendu sous forme de concentré."
+   },
+   {
+    "en": "At the end of the mine's life, the site is restored.",
+    "fr": "À la fin de la vie de la mine, le site est réhabilité."
+   }
+  ]
+ },
+ {
+  "id": "petrole",
+  "title": "Comment se forme le pétrole",
+  "icon": "🛢️",
+  "skillFr": "Géologie pétrolière",
+  "lines": [
+   {
+    "en": "Millions of years ago, tiny organisms died in the sea.",
+    "fr": "Il y a des millions d'années, de minuscules organismes sont morts dans la mer."
+   },
+   {
+    "en": "They were buried under layers of mud and sand.",
+    "fr": "Ils ont été enfouis sous des couches de boue et de sable."
+   },
+   {
+    "en": "Heat and pressure slowly changed them into oil and gas.",
+    "fr": "La chaleur et la pression les ont lentement transformés en pétrole et en gaz."
+   },
+   {
+    "en": "This happens in the source rock.",
+    "fr": "Cela se produit dans la roche mère."
+   },
+   {
+    "en": "The oil then migrates upwards through porous rock.",
+    "fr": "Le pétrole migre ensuite vers le haut à travers une roche poreuse."
+   },
+   {
+    "en": "It is stopped by an impermeable seal and forms a trap.",
+    "fr": "Il est arrêté par une couverture imperméable et forme un piège."
+   },
+   {
+    "en": "Geologists use seismic data to find these traps.",
+    "fr": "Les géologues utilisent la sismique pour trouver ces pièges."
+   },
+   {
+    "en": "Finally, a well is drilled to produce the oil.",
+    "fr": "Enfin, un puits est foré pour produire le pétrole."
+   }
+  ]
+ },
+ {
+  "id": "raffinerie",
+  "title": "La raffinerie en 8 phrases",
+  "icon": "🏭",
+  "skillFr": "Expliquer un procédé (passif)",
+  "lines": [
+   {
+    "en": "Crude oil is delivered to the refinery by ship or pipeline.",
+    "fr": "Le brut arrive à la raffinerie par bateau ou par pipeline."
+   },
+   {
+    "en": "First, it is heated in a furnace to about four hundred degrees.",
+    "fr": "D'abord, il est chauffé dans un four à environ quatre cents degrés."
+   },
+   {
+    "en": "Then it enters the distillation column.",
+    "fr": "Puis il entre dans la colonne de distillation."
+   },
+   {
+    "en": "Light fractions rise to the top.",
+    "fr": "Les fractions légères montent en haut."
+   },
+   {
+    "en": "Heavy fractions stay at the bottom.",
+    "fr": "Les fractions lourdes restent en bas."
+   },
+   {
+    "en": "Some heavy fractions are cracked into lighter products.",
+    "fr": "Certaines fractions lourdes sont craquées en produits plus légers."
+   },
+   {
+    "en": "The products are treated to remove sulphur.",
+    "fr": "Les produits sont traités pour enlever le soufre."
+   },
+   {
+    "en": "Finally, they are stored and sent to customers.",
+    "fr": "Enfin, ils sont stockés et envoyés aux clients."
+   }
+  ]
+ },
+ {
+  "id": "securite",
+  "title": "Causerie sécurité du matin",
+  "icon": "⛑️",
+  "skillFr": "Donner des consignes",
+  "lines": [
+   {
+    "en": "Good morning, everyone. Let's start with safety.",
+    "fr": "Bonjour à tous. Commençons par la sécurité."
+   },
+   {
+    "en": "Today we are working near the conveyor.",
+    "fr": "Aujourd'hui, nous travaillons près du convoyeur."
+   },
+   {
+    "en": "The main hazards are moving parts, noise and dust.",
+    "fr": "Les principaux dangers sont les pièces en mouvement, le bruit et la poussière."
+   },
+   {
+    "en": "You must isolate the conveyor before any work.",
+    "fr": "Vous devez consigner le convoyeur avant toute intervention."
+   },
+   {
+    "en": "Wear your helmet, glasses, gloves and earplugs.",
+    "fr": "Portez casque, lunettes, gants et bouchons d'oreille."
+   },
+   {
+    "en": "Never work alone, and stay in radio contact.",
+    "fr": "Ne travaillez jamais seul et restez en contact radio."
+   },
+   {
+    "en": "If you see something unsafe, stop and report it.",
+    "fr": "Si vous voyez quelque chose de dangereux, arrêtez et signalez-le."
+   },
+   {
+    "en": "Any questions? OK, let's work safely.",
+    "fr": "Des questions ? Bien, travaillons en sécurité."
+   }
+  ]
+ },
+ {
+  "id": "pays",
+  "title": "L'énergie dans mon pays",
+  "icon": "🌍",
+  "skillFr": "Présenter un contexte avec des chiffres",
+  "lines": [
+   {
+    "en": "My country produces oil, gas and gold.",
+    "fr": "Mon pays produit du pétrole, du gaz et de l'or."
+   },
+   {
+    "en": "Most of our electricity comes from natural gas.",
+    "fr": "La plupart de notre électricité vient du gaz naturel."
+   },
+   {
+    "en": "Hydropower produces about a quarter of it.",
+    "fr": "L'hydroélectricité en produit environ un quart."
+   },
+   {
+    "en": "Demand for electricity grows every year.",
+    "fr": "La demande d'électricité augmente chaque année."
+   },
+   {
+    "en": "Many rural villages still need reliable power.",
+    "fr": "Beaucoup de villages ruraux ont encore besoin d'un courant fiable."
+   },
+   {
+    "en": "The country is building new solar plants.",
+    "fr": "Le pays construit de nouvelles centrales solaires."
+   },
+   {
+    "en": "We also want to process more minerals locally.",
+    "fr": "Nous voulons aussi transformer davantage de minerais sur place."
+   },
+   {
+    "en": "This energy transition is a huge challenge and a great opportunity.",
+    "fr": "Cette transition énergétique est un énorme défi et une belle opportunité."
+   }
+  ]
+ },
+ {
+  "id": "recherche",
+  "title": "Mon projet d'amélioration",
+  "icon": "🎯",
+  "skillFr": "Présenter un projet",
+  "lines": [
+   {
+    "en": "My project is gold recovery from low-grade ore.",
+    "fr": "Mon projet porte sur la récupération de l'or des minerais pauvres."
+   },
+   {
+    "en": "In my country, many small mines use mercury.",
+    "fr": "Dans mon pays, beaucoup de petites mines utilisent du mercure."
+   },
+   {
+    "en": "Mercury is very dangerous for people and rivers.",
+    "fr": "Le mercure est très dangereux pour les gens et les rivières."
+   },
+   {
+    "en": "My objective is to test a cleaner method based on bioleaching.",
+    "fr": "Mon objectif est de tester une méthode plus propre fondée sur la biolixiviation."
+   },
+   {
+    "en": "First, I will study the ore in the laboratory.",
+    "fr": "D'abord, j'étudierai le minerai en laboratoire."
+   },
+   {
+    "en": "Then, I will compare recovery rates and costs.",
+    "fr": "Ensuite, je comparerai les taux de récupération et les coûts."
+   },
+   {
+    "en": "I expect this method to be safer and cheaper for small mines.",
+    "fr": "J'espère que cette méthode sera plus sûre et moins chère pour les petites mines."
+   },
+   {
+    "en": "Next year, we want to test it on a pilot plant.",
+    "fr": "L'année prochaine, nous voulons la tester sur une usine pilote."
+   }
+  ]
+ },
+ {
+  "id": "pourquoi",
+  "title": "Pourquoi ce poste ?",
+  "icon": "💼",
+  "skillFr": "Motivation (entretien d'embauche)",
+  "lines": [
+   {
+    "en": "I applied for this position for three reasons.",
+    "fr": "J'ai postulé à ce poste pour trois raisons."
+   },
+   {
+    "en": "First, your company is a leader in the mining sector.",
+    "fr": "D'abord, votre entreprise est un leader du secteur minier."
+   },
+   {
+    "en": "Second, your projects match my experience.",
+    "fr": "Ensuite, vos projets correspondent à mon expérience."
+   },
+   {
+    "en": "Third, I admire your culture of safety and quality.",
+    "fr": "Enfin, j'admire votre culture de la sécurité et de la qualité."
+   },
+   {
+    "en": "I know that the team works in English.",
+    "fr": "Je sais que l'équipe travaille en anglais."
+   },
+   {
+    "en": "That is why I practise English every day.",
+    "fr": "C'est pourquoi je pratique l'anglais chaque jour."
+   },
+   {
+    "en": "I want to learn and grow with your company.",
+    "fr": "Je veux apprendre et progresser avec votre entreprise."
+   },
+   {
+    "en": "I am ready for this challenge.",
+    "fr": "Je suis prêt pour ce défi."
+   }
+  ]
+ }
+]

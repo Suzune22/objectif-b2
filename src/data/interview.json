@@ -1,0 +1,270 @@
+{
+ "categories": [
+  {
+   "id": "intro",
+   "label": "Présentation"
+  },
+  {
+   "id": "motivation",
+   "label": "Motivation"
+  },
+  {
+   "id": "technical",
+   "label": "Compétences techniques"
+  },
+  {
+   "id": "safety",
+   "label": "Sécurité et situations"
+  },
+  {
+   "id": "future",
+   "label": "Carrière"
+  },
+  {
+   "id": "personal",
+   "label": "Personnalité et équipe"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q01",
+   "cat": "intro",
+   "q": "Please introduce yourself.",
+   "fr": "Présentez-vous.",
+   "tipFr": "1 minute : nom, poste actuel, années d'expérience, spécialité, une réussite, ce que vous cherchez. Ne récitez pas votre CV.",
+   "sample": "Good morning. My name is Koffi Yao. I am a mining engineer with four years of experience in open-pit gold mining. I currently work as a production engineer at a mine in the west of Côte d'Ivoire, where I plan daily operations for a fleet of twenty trucks. Last year, I helped reduce fuel consumption by twelve percent. I am now looking for a position where I can work on larger projects, especially in energy efficiency."
+  },
+  {
+   "id": "q02",
+   "cat": "intro",
+   "q": "Tell us about your education.",
+   "fr": "Parlez-nous de votre formation.",
+   "tipFr": "Diplôme, spécialité, un projet ou stage marquant, et le lien avec le poste.",
+   "sample": "I have a degree in mining, geology and petroleum engineering. My final-year project was about blasting optimisation in a granite quarry. I also did a six-month internship in a processing plant, where I learned a lot about grinding and gold recovery. This background gives me both a geological and a processing view of a mine."
+  },
+  {
+   "id": "q03",
+   "cat": "intro",
+   "q": "Walk us through your work experience.",
+   "fr": "Présentez-nous votre parcours professionnel.",
+   "tipFr": "Ordre chronologique, 2 ou 3 postes maximum, une responsabilité et un résultat chiffré par poste.",
+   "sample": "I started as a junior engineer in a quarry, where I was in charge of drilling and blasting. Two years later, I joined a gold mine as a production engineer. There, I plan shifts, follow production targets and write the daily report. I also coordinate with maintenance to reduce equipment downtime, which fell by fifteen percent last year."
+  },
+  {
+   "id": "q04",
+   "cat": "intro",
+   "q": "What is your greatest professional achievement?",
+   "fr": "Quelle est votre plus grande réussite professionnelle ?",
+   "tipFr": "Méthode STAR : Situation, Tâche, Action, Résultat (avec un chiffre).",
+   "sample": "Last year, our crusher was stopping almost every day because of blockages. I was asked to find a solution. I analysed three months of data and found that oversized boulders from one part of the pit were the main cause. We changed the blasting pattern in that area. As a result, crusher stoppages fell by sixty percent in two months."
+  },
+  {
+   "id": "q05",
+   "cat": "motivation",
+   "q": "Why did you apply for this position?",
+   "fr": "Pourquoi avez-vous postulé à ce poste ?",
+   "tipFr": "Reliez 2 exigences de l'offre à votre expérience. Montrez que vous avez lu la fiche de poste.",
+   "sample": "I applied because the position matches both my experience and my goals. The job description asks for experience in open-pit operations and in energy management. I have four years in production, and I recently worked on a project to reduce diesel consumption. I would like to develop these skills further in a company with high standards."
+  },
+  {
+   "id": "q06",
+   "cat": "motivation",
+   "q": "Why do you want to work for our company?",
+   "fr": "Pourquoi voulez-vous travailler pour notre entreprise ?",
+   "tipFr": "Citez un fait précis sur l'entreprise (projet, valeurs, sécurité, énergie) et reliez-le à vous.",
+   "sample": "Your company has an excellent safety record and it is investing in solar power at its mines. These are two areas that matter a lot to me. I believe I can contribute to your energy transition projects, and at the same time learn from experienced international teams."
+  },
+  {
+   "id": "q07",
+   "cat": "motivation",
+   "q": "Why did you choose the mining and energy sector?",
+   "fr": "Pourquoi avez-vous choisi le secteur des mines et de l'énergie ?",
+   "tipFr": "Une raison personnelle courte + une raison professionnelle (importance pour le pays, défis techniques).",
+   "sample": "I grew up in a mining region, so I saw both the benefits and the problems of mining from a young age. Later, I understood that mining and energy are essential for my country's development and for the global energy transition. I like this sector because the technical challenges are real and the impact is visible."
+  },
+  {
+   "id": "q08",
+   "cat": "motivation",
+   "q": "What do you know about our company?",
+   "fr": "Que savez-vous de notre entreprise ?",
+   "tipFr": "3 faits : activités, pays, un projet récent. Préparez-les avant l'entretien.",
+   "sample": "Your company operates three gold mines in West Africa and one copper project in Zambia. You produced about 600,000 ounces last year. I also read that you are building a solar plant with battery storage at your largest mine, which is a very interesting project for me."
+  },
+  {
+   "id": "q09",
+   "cat": "motivation",
+   "q": "Why should we hire you?",
+   "fr": "Pourquoi devrions-nous vous embaucher ?",
+   "tipFr": "Résumez : compétence technique + résultat chiffré + qualité personnelle + motivation.",
+   "sample": "You should hire me because I combine practical production experience with a strong interest in energy efficiency. I have already reduced fuel consumption at my current mine, I am reliable and safety-focused, and I communicate well with operators and managers. I am also very motivated to keep learning."
+  },
+  {
+   "id": "q10",
+   "cat": "technical",
+   "q": "Describe a technical problem you solved.",
+   "fr": "Décrivez un problème technique que vous avez résolu.",
+   "tipFr": "STAR. Expliquez simplement, sans trop de jargon, et donnez le résultat.",
+   "sample": "At our plant, a slurry pump was failing every two weeks. I checked the operating data and found that the pump was running far from its best efficiency point, which caused cavitation. We replaced the impeller with a smaller one and adjusted the speed with a variable speed drive. The pump then ran for six months without failure."
+  },
+  {
+   "id": "q11",
+   "cat": "technical",
+   "q": "How do you plan daily production?",
+   "fr": "Comment planifiez-vous la production quotidienne ?",
+   "tipFr": "Étapes : objectifs, équipements disponibles, contraintes (sécurité, météo, maintenance), suivi.",
+   "sample": "Every afternoon, I check the monthly target and the tonnes still needed. Then I look at equipment availability with maintenance and at the geology model to choose the faces. I prepare the plan for the next day, present it at the pre-start meeting, and follow the production every two hours during the shift."
+  },
+  {
+   "id": "q12",
+   "cat": "technical",
+   "q": "How would you reduce energy costs at a mine site?",
+   "fr": "Comment réduiriez-vous les coûts énergétiques d'un site minier ?",
+   "tipFr": "Mesurer d'abord, puis actions rapides (fuites, éclairage, moteurs), puis gros projets (solaire, batteries).",
+   "sample": "First, I would measure: you cannot manage what you do not measure. Then I would start with quick wins, such as fixing compressed-air leaks, installing LED lighting and variable speed drives on pumps. Finally, I would study larger projects, for example a solar plant with batteries to reduce diesel use."
+  },
+  {
+   "id": "q13",
+   "cat": "technical",
+   "q": "What software and tools do you use?",
+   "fr": "Quels logiciels et outils utilisez-vous ?",
+   "tipFr": "Citez les outils avec un exemple d'utilisation concret.",
+   "sample": "I use Excel every day for production reports and data analysis. I also use a mine planning software for pit design, and a GIS tool for maps. For maintenance data, I work with the company's computerised maintenance system. I am currently learning Python to automate some reports."
+  },
+  {
+   "id": "q14",
+   "cat": "technical",
+   "q": "How do you analyse equipment downtime?",
+   "fr": "Comment analysez-vous les arrêts d'équipements ?",
+   "tipFr": "Collecte des données, classement (Pareto), causes racines, actions, suivi.",
+   "sample": "I collect downtime data from the maintenance system and the operators' reports. Then I classify the stoppages by cause and draw a Pareto chart to find the few causes that create most of the downtime. For each main cause, we do a root cause analysis with maintenance and agree on actions, which we follow every week."
+  },
+  {
+   "id": "q15",
+   "cat": "technical",
+   "q": "Explain a complex technical process to a non-specialist.",
+   "fr": "Expliquez un procédé technique complexe à un non-spécialiste.",
+   "tipFr": "Utilisez une comparaison simple et 3 ou 4 étapes avec first, then, finally.",
+   "sample": "Think of a gold processing plant as a big kitchen. First, we break the rock into small pieces, like crushing nuts. Then we grind it into a fine powder, like flour. Next, we mix the powder with water and a chemical that dissolves the gold, like sugar in tea. Finally, we recover the gold from the solution and melt it into bars."
+  },
+  {
+   "id": "q16",
+   "cat": "safety",
+   "q": "What would you do if a colleague ignored a safety rule?",
+   "fr": "Que feriez-vous si un collègue ignorait une règle de sécurité ?",
+   "tipFr": "Stopper le travail, parler calmement, expliquer le risque, signaler. La sécurité avant la production.",
+   "sample": "I would stop the work immediately and speak to him calmly. I would explain the risk and make sure the task is done safely before we continue. Then I would report the situation to the supervisor, not to punish my colleague, but so that we can understand why it happened and prevent it."
+  },
+  {
+   "id": "q17",
+   "cat": "safety",
+   "q": "Tell us about a time you put safety first.",
+   "fr": "Racontez une situation où vous avez fait passer la sécurité en premier.",
+   "tipFr": "STAR. Montrez que vous avez accepté une perte de production pour la sécurité.",
+   "sample": "One night, a truck driver reported a crack in the ramp after heavy rain. Production was behind target, but I closed the ramp and called the geotechnical engineer. The inspection showed that the wall was unstable. We lost four hours of production, but nobody was hurt, and we repaired the ramp safely."
+  },
+  {
+   "id": "q18",
+   "cat": "safety",
+   "q": "What would you do if your project was behind schedule?",
+   "fr": "Que feriez-vous si votre projet prenait du retard ?",
+   "tipFr": "Analyser la cause, informer tôt, proposer un plan de rattrapage réaliste, sans sacrifier la sécurité.",
+   "sample": "First, I would find out exactly why we are late. Then I would inform my manager early, because bad news gets worse with time. I would propose a recovery plan, for example adding a night shift or changing the order of tasks, but never by reducing safety controls."
+  },
+  {
+   "id": "q19",
+   "cat": "safety",
+   "q": "How do you handle a conflict with a contractor?",
+   "fr": "Comment gérez-vous un conflit avec un sous-traitant ?",
+   "tipFr": "Rester factuel : contrat, données, réunion, solution écrite.",
+   "sample": "I try to stay calm and factual. I first check what the contract says, then I meet the contractor's supervisor to listen to their point of view. We look at the data together and agree on a solution, which I confirm by email. If we cannot agree, I involve my manager and the contracts department."
+  },
+  {
+   "id": "q20",
+   "cat": "safety",
+   "q": "What would you do if you made a mistake that cost money?",
+   "fr": "Que feriez-vous si vous faisiez une erreur coûteuse ?",
+   "tipFr": "Reconnaître vite, limiter les dégâts, informer, apprendre.",
+   "sample": "I would tell my manager immediately and take responsibility. Then I would focus on limiting the impact and fixing the problem. Finally, I would analyse what went wrong and change my way of working so that it does not happen again. Hiding a mistake always makes it worse."
+  },
+  {
+   "id": "q21",
+   "cat": "future",
+   "q": "Where do you see yourself in five years?",
+   "fr": "Où vous voyez-vous dans cinq ans ?",
+   "tipFr": "Ambitieux mais réaliste, en lien avec l'entreprise.",
+   "sample": "In five years, I see myself as a senior engineer or a superintendent, leading a team and managing larger projects. I would also like to become a specialist in energy efficiency for mining operations. I hope to grow with your company and to help train younger engineers."
+  },
+  {
+   "id": "q22",
+   "cat": "future",
+   "q": "What are your salary expectations?",
+   "fr": "Quelles sont vos prétentions salariales ?",
+   "tipFr": "Renseignez-vous avant. Donnez une fourchette et restez ouvert.",
+   "sample": "Based on my experience and the market for this type of position, I would expect a salary in the range of … per month. However, I am open to discussion, and the whole package, including training and career development, is also important to me."
+  },
+  {
+   "id": "q23",
+   "cat": "future",
+   "q": "Are you willing to work on a rotation at a remote site?",
+   "fr": "Êtes-vous prêt à travailler en rotation sur un site isolé ?",
+   "tipFr": "Oui, avec un exemple qui montre que vous connaissez ce mode de vie.",
+   "sample": "Yes, absolutely. I have worked on a four-weeks-on, two-weeks-off rotation for three years, so I know this lifestyle well. I am organised, I adapt easily to camp life, and my family supports my career choice."
+  },
+  {
+   "id": "q24",
+   "cat": "future",
+   "q": "What training would you like to receive?",
+   "fr": "Quelles formations aimeriez-vous suivre ?",
+   "tipFr": "Une formation technique + une formation managériale, en lien avec le poste.",
+   "sample": "I would like to receive training in energy management and in project management. I would also like to improve my English further, because it is the working language of international projects. These skills would help me take on more responsibility in the company."
+  },
+  {
+   "id": "q25",
+   "cat": "personal",
+   "q": "What are your strengths and weaknesses?",
+   "fr": "Quelles sont vos qualités et vos défauts ?",
+   "tipFr": "Une qualité prouvée par un exemple ; un vrai défaut + ce que vous faites pour l'améliorer.",
+   "sample": "My main strength is perseverance: when a problem is difficult, I keep looking for the cause until I find it. One weakness is that I sometimes spend too much time on details. To improve, I now set clear deadlines for each task and I ask for feedback earlier."
+  },
+  {
+   "id": "q26",
+   "cat": "personal",
+   "q": "Tell us about a time you worked in a team.",
+   "fr": "Racontez une expérience de travail en équipe.",
+   "tipFr": "STAR. Votre rôle précis + le résultat collectif.",
+   "sample": "During a plant shutdown, I worked with mechanics, electricians and contractors to replace the mill liners in 48 hours. My role was to coordinate the schedule and check that every team had the permits and the equipment. We finished two hours early and without any accident."
+  },
+  {
+   "id": "q27",
+   "cat": "personal",
+   "q": "How do you deal with stress and pressure?",
+   "fr": "Comment gérez-vous le stress et la pression ?",
+   "tipFr": "Méthodes concrètes : priorités, communication, pause, sport.",
+   "sample": "I deal with pressure by organising my priorities: I list the tasks and start with the most urgent and important ones. I also communicate early with my team when there is a problem. Outside work, I play football, which helps me relax and keep a clear mind."
+  },
+  {
+   "id": "q28",
+   "cat": "personal",
+   "q": "How do you work with people from different cultures?",
+   "fr": "Comment travaillez-vous avec des personnes de cultures différentes ?",
+   "tipFr": "Respect, écoute, langage clair, vérifier la compréhension, un exemple.",
+   "sample": "I have worked with colleagues from South Africa, Australia and Burkina Faso. I listen carefully, I speak clearly, and I check that everyone understands, especially on safety. I think different points of view often lead to better solutions."
+  },
+  {
+   "id": "q29",
+   "cat": "personal",
+   "q": "What do you do in your free time?",
+   "fr": "Que faites-vous pendant votre temps libre ?",
+   "tipFr": "Réponse courte et sincère ; un lien avec une qualité utile est un plus.",
+   "sample": "In my free time, I play football with friends and I read about new energy technologies. I also study English every day with an app. These activities help me stay fit, curious and disciplined."
+  },
+  {
+   "id": "q30",
+   "cat": "personal",
+   "q": "Do you have any questions for us?",
+   "fr": "Avez-vous des questions à nous poser ?",
+   "tipFr": "Toujours oui ! Posez 1 ou 2 questions sur le poste, l'équipe ou la formation.",
+   "sample": "Yes, thank you. Could you tell me more about the team I would work with? And what would be the main priorities for this position in the first six months?"
+  }
+ ]
+}

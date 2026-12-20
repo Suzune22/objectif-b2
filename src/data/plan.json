@@ -1,0 +1,454 @@
+{
+ "startDate": "2026-12-21",
+ "phases": [
+  {
+   "id": 1,
+   "title": "Bases solides",
+   "subtitle": "Grammaire A2→B1, 1 500 mots courants"
+  },
+  {
+   "id": 2,
+   "title": "B1 et anglais académique",
+   "subtitle": "Lecture scientifique, vocabulaire de spécialité"
+  },
+  {
+   "id": 3,
+   "title": "B1+ → B2 : format IELTS",
+   "subtitle": "4 épreuves IELTS, tests blancs"
+  },
+  {
+   "id": 4,
+   "title": "Carrière : projet, exposés et entretien",
+   "subtitle": "Proposition technique, exposés oraux, entretien d'embauche"
+  }
+ ],
+ "weeks": [
+  {
+   "week": 1,
+   "phase": 1,
+   "grammar": "g01",
+   "vocab": [
+    "general"
+   ],
+   "focusFr": "Installer la routine : 1 h/jour, 6 jours sur 7. Présent simple/continu.",
+   "goalsFr": [
+    "Faire le test de niveau",
+    "Apprendre 120 mots",
+    "Lire chaque texte deux fois"
+   ]
+  },
+  {
+   "week": 2,
+   "phase": 1,
+   "grammar": "g02",
+   "vocab": [
+    "general"
+   ],
+   "focusFr": "Raconter des faits passés (prétérit).",
+   "goalsFr": [
+    "Apprendre la liste des 40 verbes irréguliers les plus courants",
+    "Écrire 3 paragraphes sur votre parcours"
+   ]
+  },
+  {
+   "week": 3,
+   "phase": 1,
+   "grammar": "g03",
+   "vocab": [
+    "general",
+    "energy"
+   ],
+   "focusFr": "Quantités et noms indénombrables.",
+   "goalsFr": [
+    "Découvrir la partie Exposés (un exposé par jour en bonus)",
+    "Écouter chaque texte sans lire d'abord"
+   ]
+  },
+  {
+   "week": 4,
+   "phase": 1,
+   "grammar": "g04",
+   "vocab": [
+    "general",
+    "energy"
+   ],
+   "focusFr": "Comparer (comparatifs/superlatifs).",
+   "goalsFr": [
+    "Comparer deux sources d'énergie à l'oral (2 min)"
+   ]
+  },
+  {
+   "week": 5,
+   "phase": 1,
+   "grammar": "g05",
+   "vocab": [
+    "general",
+    "energy"
+   ],
+   "focusFr": "Parler de l'avenir et de ses projets.",
+   "goalsFr": [
+    "Enregistrer « My career plans for the next two years »"
+   ]
+  },
+  {
+   "week": 6,
+   "phase": 1,
+   "grammar": "g06",
+   "vocab": [
+    "general",
+    "academic"
+   ],
+   "focusFr": "Present perfect : expériences et durée.",
+   "goalsFr": [
+    "Commencer l'anglais académique (connecteurs)",
+    "Atteindre 600 mots vus"
+   ]
+  },
+  {
+   "week": 7,
+   "phase": 1,
+   "grammar": "g07",
+   "vocab": [
+    "general",
+    "academic"
+   ],
+   "focusFr": "Modaux : obligation, conseil, capacité.",
+   "goalsFr": [
+    "Rédiger des consignes de sécurité pour une mine"
+   ]
+  },
+  {
+   "week": 8,
+   "phase": 1,
+   "grammar": "g08",
+   "vocab": [
+    "general",
+    "academic",
+    "energy"
+   ],
+   "focusFr": "Prépositions de temps et de lieu.",
+   "goalsFr": [
+    "Décrire votre ville à l'écrit (120 mots)"
+   ]
+  },
+  {
+   "week": 9,
+   "phase": 1,
+   "grammar": "g09",
+   "vocab": [
+    "general",
+    "academic",
+    "energy"
+   ],
+   "focusFr": "Révision de la phase 1 + test de niveau intermédiaire.",
+   "goalsFr": [
+    "Refaire le test de niveau",
+    "Objectif : B1 débutant"
+   ]
+  },
+  {
+   "week": 10,
+   "phase": 2,
+   "grammar": "g10",
+   "vocab": [
+    "geology",
+    "academic"
+   ],
+   "focusFr": "La voix passive pour décrire des méthodes.",
+   "goalsFr": [
+    "Commencer la banque Géologie",
+    "Lire un résumé (abstract) par jour"
+   ]
+  },
+  {
+   "week": 11,
+   "phase": 2,
+   "grammar": "g11",
+   "vocab": [
+    "geology",
+    "academic"
+   ],
+   "focusFr": "Propositions relatives.",
+   "goalsFr": [
+    "Définir 10 termes de géologie en anglais avec who/which"
+   ]
+  },
+  {
+   "week": 12,
+   "phase": 2,
+   "grammar": "g12",
+   "vocab": [
+    "geology",
+    "energy"
+   ],
+   "focusFr": "Conditionnels 0, 1 et 2.",
+   "goalsFr": [
+    "Commencer la banque Énergie et électricité",
+    "Écrire : If I were the Minister of Energy…"
+   ]
+  },
+  {
+   "week": 13,
+   "phase": 2,
+   "grammar": "g13",
+   "vocab": [
+    "energy",
+    "academic"
+   ],
+   "focusFr": "Connecteurs : opposition, cause, conséquence.",
+   "goalsFr": [
+    "Premier essai IELTS Task 2 (250 mots, sans limite de temps)"
+   ]
+  },
+  {
+   "week": 14,
+   "phase": 2,
+   "grammar": "g14",
+   "vocab": [
+    "mining",
+    "environment"
+   ],
+   "focusFr": "Gérondif et infinitif.",
+   "goalsFr": [
+    "Commencer la banque Environnement",
+    "Répéter 2 exposés de la semaine à voix haute"
+   ]
+  },
+  {
+   "week": 15,
+   "phase": 2,
+   "grammar": "g15",
+   "vocab": [
+    "environment",
+    "academic"
+   ],
+   "focusFr": "Les articles (erreur n°1 des francophones).",
+   "goalsFr": [
+    "Relire vos écrits et corriger les articles"
+   ]
+  },
+  {
+   "week": 16,
+   "phase": 2,
+   "grammar": "g16",
+   "vocab": [
+    "environment",
+    "geology"
+   ],
+   "focusFr": "Discours indirect : résumer un article.",
+   "goalsFr": [
+    "Résumer oralement un texte lu (1 min)"
+   ]
+  },
+  {
+   "week": 17,
+   "phase": 2,
+   "grammar": "g17",
+   "vocab": [
+    "environment",
+    "energy"
+   ],
+   "focusFr": "Décrire des tendances (IELTS Task 1).",
+   "goalsFr": [
+    "Premier IELTS Task 1",
+    "Refaire le test de niveau (objectif B1)"
+   ]
+  },
+  {
+   "week": 18,
+   "phase": 3,
+   "grammar": "g18",
+   "vocab": [
+    "mining",
+    "academic"
+   ],
+   "focusFr": "Temps du récit + début du format IELTS.",
+   "goalsFr": [
+    "Commencer la banque Mines et orpaillage",
+    "Task 2 en 40 min chrono"
+   ]
+  },
+  {
+   "week": 19,
+   "phase": 3,
+   "grammar": "g19",
+   "vocab": [
+    "mining",
+    "environment"
+   ],
+   "focusFr": "Hedging : la prudence scientifique.",
+   "goalsFr": [
+    "Task 1 en 20 min chrono",
+    "Rédiger le brouillon « Contexte » du projet technique"
+   ]
+  },
+  {
+   "week": 20,
+   "phase": 3,
+   "grammar": "g20",
+   "vocab": [
+    "petroleum",
+    "academic"
+   ],
+   "focusFr": "Conditionnels 3 et mixtes.",
+   "goalsFr": [
+    "Commencer la banque Pétrole et raffinage",
+    "Brouillon « Problème et objectifs » du projet technique"
+   ]
+  },
+  {
+   "week": 21,
+   "phase": 3,
+   "grammar": "g21",
+   "vocab": [
+    "petroleum",
+    "mining"
+   ],
+   "focusFr": "Nominalisation et style académique.",
+   "goalsFr": [
+    "Test blanc complet (test de niveau + Task 1 + Task 2)"
+   ]
+  },
+  {
+   "week": 22,
+   "phase": 3,
+   "grammar": "g22",
+   "vocab": [
+    "mining",
+    "hydro",
+    "academic"
+   ],
+   "focusFr": "Connecteurs avancés.",
+   "goalsFr": [
+    "Brouillon « Méthode » du projet technique",
+    "S'inscrire à une certification B2 (IELTS, TOEIC…) si vous le souhaitez"
+   ]
+  },
+  {
+   "week": 23,
+   "phase": 3,
+   "grammar": "g23",
+   "vocab": [
+    "petroleum",
+    "environment",
+    "academic"
+   ],
+   "focusFr": "Propositions participiales.",
+   "goalsFr": [
+    "Test blanc n°2",
+    "Objectif : B1+/B2 au test de niveau"
+   ]
+  },
+  {
+   "week": 24,
+   "phase": 4,
+   "grammar": "g24",
+   "vocab": [
+    "academic",
+    "energy",
+    "environment"
+   ],
+   "focusFr": "Argumenter (IELTS Task 2) + rédaction du projet technique.",
+   "goalsFr": [
+    "Rédiger les sections 1 à 3 du projet technique dans l'atelier",
+    "Faire corriger par l'IA",
+    "Écouter 2 exposés modèles"
+   ]
+  },
+  {
+   "week": 25,
+   "phase": 4,
+   "grammar": "g28",
+   "vocab": [
+    "academic",
+    "energy",
+    "mining"
+   ],
+   "focusFr": "Temps et structures pour présenter un projet.",
+   "goalsFr": [
+    "Rédiger les sections 4 et 5",
+    "Préparer votre exposé « Mon projet » (3 min)"
+   ]
+  },
+  {
+   "week": 26,
+   "phase": 4,
+   "grammar": "g30",
+   "vocab": [
+    "academic",
+    "energy"
+   ],
+   "focusFr": "E-mails formels : candidature, fournisseurs, clients.",
+   "goalsFr": [
+    "Version finale du projet technique",
+    "Écrire un e-mail de candidature avec CV"
+   ]
+  },
+  {
+   "week": 27,
+   "phase": 4,
+   "grammar": "g29",
+   "vocab": [
+    "energy",
+    "academic"
+   ],
+   "focusFr": "Anglais de l'entretien d'embauche : parler de soi.",
+   "goalsFr": [
+    "Simulateur : 5 questions par jour",
+    "Répéter l’exposé « Me présenter »"
+   ]
+  },
+  {
+   "week": 28,
+   "phase": 4,
+   "grammar": "g25",
+   "vocab": [
+    "energy",
+    "general"
+   ],
+   "focusFr": "Erreurs fréquentes des francophones.",
+   "goalsFr": [
+    "Simulateur : catégorie « Compétences techniques »",
+    "Enregistrer un exposé complet et le faire corriger"
+   ]
+  },
+  {
+   "week": 29,
+   "phase": 4,
+   "grammar": "g26",
+   "vocab": [
+    "review"
+   ],
+   "focusFr": "Révision IELTS : précision grammaticale.",
+   "goalsFr": [
+    "Entretien complet chronométré (15 min)"
+   ]
+  },
+  {
+   "week": 30,
+   "phase": 4,
+   "grammar": "g27",
+   "vocab": [
+    "review"
+   ],
+   "focusFr": "Mise en relief pour l'oral.",
+   "goalsFr": [
+    "Répéter vos réponses-clés à voix haute",
+    "Présenter 2 exposés sans lire"
+   ]
+  },
+  {
+   "week": 31,
+   "phase": 4,
+   "grammar": "g31",
+   "vocab": [
+    "review"
+   ],
+   "focusFr": "Révision finale et bilan.",
+   "goalsFr": [
+    "Refaire le test de niveau final",
+    "Objectif : B2"
+   ]
+  }
+ ]
+}

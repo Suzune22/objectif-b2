@@ -1,0 +1,405 @@
+[
+  {
+    "id": "g01", "level": "A2", "title": "Present simple vs present continuous", "titleFr": "Présent simple ou présent continu",
+    "explanationFr": "Le présent simple exprime les habitudes, les vérités générales et les faits scientifiques (Water boils at 100 °C). Le présent continu (am/is/are + -ing) exprime une action en cours maintenant ou temporaire (I am studying for an exam this month). Les verbes d'état (know, believe, contain, belong) ne se mettent normalement pas au continu.",
+    "examples": ["Groundwater moves slowly through rocks.", "Right now, the engineers are testing the water samples.", "This rock contains quartz and feldspar."],
+    "exercises": [
+      { "q": "Every year, the river ___ during the rainy season.", "options": ["floods", "is flooding", "flood", "flooding"], "answer": 0, "fr": "Habitude/fait régulier → présent simple, 3e personne avec -s." },
+      { "q": "Look! The geologist ___ a sample from the outcrop.", "options": ["takes", "is taking", "take", "taken"], "answer": 1, "fr": "« Look! » indique une action en cours → présent continu." },
+      { "q": "This mineral ___ a lot of iron.", "options": ["is containing", "contains", "contain", "containing"], "answer": 1, "fr": "« contain » est un verbe d'état : pas de forme continue." },
+      { "q": "I ___ English every evening after class.", "options": ["am studying usually", "study", "studies", "studying"], "answer": 1, "fr": "Habitude (every evening) → présent simple." },
+      { "q": "At the moment, we ___ a report on water quality.", "options": ["write", "writes", "are writing", "wrote"], "answer": 2, "fr": "« At the moment » → présent continu." },
+      { "q": "Oil ___ lighter than water.", "options": ["is being", "are", "is", "be"], "answer": 2, "fr": "Vérité générale → présent simple." }
+    ]
+  },
+  {
+    "id": "g02", "level": "A2", "title": "Past simple (regular and irregular verbs)", "titleFr": "Le prétérit (verbes réguliers et irréguliers)",
+    "explanationFr": "Le prétérit exprime une action terminée dans le passé, souvent avec un repère temporel (yesterday, last year, in 2020). Verbes réguliers : + -ed (worked, studied). Verbes irréguliers à apprendre par cœur : go → went, find → found, take → took, begin → began. Négation et question avec did + base verbale : I did not (didn't) go / Did you go?",
+    "examples": ["We collected twenty samples last week.", "The mine closed in 2015.", "Did you find gold in the river?"],
+    "exercises": [
+      { "q": "Last year, my team ___ the aquifer near Bouaké.", "options": ["study", "studied", "studies", "has study"], "answer": 1, "fr": "Repère passé terminé (last year) → prétérit : studied." },
+      { "q": "The miners ___ a large gold nugget yesterday.", "options": ["find", "finded", "found", "founded"], "answer": 2, "fr": "find → found (irrégulier). « founded » = fondé." },
+      { "q": "We ___ go to the field because of the rain.", "options": ["didn't", "don't went", "not", "weren't"], "answer": 0, "fr": "Négation au prétérit : didn't + base verbale." },
+      { "q": "___ you take photos of the outcrop?", "options": ["Do", "Did", "Was", "Were"], "answer": 1, "fr": "Question au prétérit : Did + sujet + base verbale." },
+      { "q": "The drilling ___ at 6 a.m. and ended at noon.", "options": ["begun", "begins", "began", "beginned"], "answer": 2, "fr": "begin → began → begun. Prétérit = began." },
+      { "q": "In 2019, the government ___ a new mining code.", "options": ["adopts", "adopted", "has adopted", "adopting"], "answer": 1, "fr": "Date précise passée → prétérit." }
+    ]
+  },
+  {
+    "id": "g03", "level": "A2", "title": "Countable and uncountable nouns, quantifiers", "titleFr": "Noms dénombrables/indénombrables et quantifieurs",
+    "explanationFr": "Les noms indénombrables (water, information, research, equipment, advice, oil) n'ont pas de pluriel et ne prennent pas « a/an ». On utilise much, a little, a lot of. Les dénombrables (sample, rock, well) prennent many, a few, a lot of. Attention : « research », « information » et « equipment » sont indénombrables en anglais, contrairement au français.",
+    "examples": ["We need more information about the site.", "How many wells are there in the village?", "There is too much pollution in the lagoon."],
+    "exercises": [
+      { "q": "How ___ water does a family use per day?", "options": ["many", "much", "few", "a few"], "answer": 1, "fr": "water est indénombrable → much." },
+      { "q": "She gave me some useful ___.", "options": ["advices", "an advice", "advice", "advises"], "answer": 2, "fr": "advice est indénombrable : pas de -s ni de « an »." },
+      { "q": "We took ___ samples from the borehole.", "options": ["a few", "a little", "much", "an"], "answer": 0, "fr": "samples est dénombrable pluriel → a few." },
+      { "q": "I am doing ___ on soil erosion.", "options": ["a research", "researches", "research", "the researches"], "answer": 2, "fr": "research est indénombrable." },
+      { "q": "There isn't ___ equipment in the laboratory.", "options": ["many", "much", "a few", "several"], "answer": 1, "fr": "equipment est indénombrable → much (phrase négative)." },
+      { "q": "There are ___ gold mines in this region.", "options": ["much", "a little", "several", "an"], "answer": 2, "fr": "mines est dénombrable pluriel → several." }
+    ]
+  },
+  {
+    "id": "g04", "level": "A2", "title": "Comparatives and superlatives", "titleFr": "Comparatifs et superlatifs",
+    "explanationFr": "Adjectifs courts : -er / the -est (deep → deeper → the deepest). Adjectifs longs : more / the most (important → more important → the most important). Irréguliers : good → better → the best ; bad → worse → the worst ; far → farther/further. Comparaison d'égalité : as … as.",
+    "examples": ["Granite is harder than limestone.", "The Bandama is the longest river in Côte d'Ivoire.", "Groundwater is often cleaner than surface water."],
+    "exercises": [
+      { "q": "This well is ___ than the old one.", "options": ["deep", "deeper", "more deep", "deepest"], "answer": 1, "fr": "Adjectif court → deeper than." },
+      { "q": "Water management is ___ than ever.", "options": ["importanter", "more important", "most important", "the more important"], "answer": 1, "fr": "Adjectif long → more important than." },
+      { "q": "This is the ___ result of the whole study.", "options": ["better", "goodest", "best", "most good"], "answer": 2, "fr": "good → better → the best." },
+      { "q": "The pollution is ___ this year than last year.", "options": ["bad", "worse", "worst", "more bad"], "answer": 1, "fr": "bad → worse (comparatif)." },
+      { "q": "The north is not as ___ as the coast in July.", "options": ["hot", "hotter", "hottest", "more hot"], "answer": 0, "fr": "as + adjectif simple + as." },
+      { "q": "Diamond is the ___ natural mineral.", "options": ["harder", "most hard", "hardest", "more harder"], "answer": 2, "fr": "Superlatif d'un adjectif court : the hardest." }
+    ]
+  },
+  {
+    "id": "g05", "level": "A2", "title": "Future: will, be going to, present continuous", "titleFr": "Le futur : will, be going to, présent continu",
+    "explanationFr": "« will » : prédiction, décision prise sur le moment, promesse (I'll help you). « be going to » : intention déjà décidée ou prédiction basée sur une preuve visible (Look at the clouds – it's going to rain). Présent continu : rendez-vous organisé (I am meeting my supervisor tomorrow).",
+    "examples": ["I am going to apply for the process engineer job.", "Sea levels will probably rise.", "We are visiting the mine next Monday."],
+    "exercises": [
+      { "q": "I have decided: I ___ apply for a job in a mining company.", "options": ["will", "am going to", "go", "going"], "answer": 1, "fr": "Intention déjà décidée → be going to." },
+      { "q": "The phone is ringing. — I ___ answer it.", "options": ["'ll", "am going to", "answer", "am answering"], "answer": 0, "fr": "Décision prise sur le moment → will." },
+      { "q": "Scientists think temperatures ___ rise by 2 °C.", "options": ["are rising", "will", "rise", "rose"], "answer": 1, "fr": "Prédiction générale → will." },
+      { "q": "Look at those black clouds! It ___ rain.", "options": ["will", "is going to", "rains", "rained"], "answer": 1, "fr": "Prédiction basée sur une preuve visible → be going to." },
+      { "q": "We ___ our supervisor at 10 a.m. tomorrow (it is in the agenda).", "options": ["meet", "are meeting", "will meeting", "met"], "answer": 1, "fr": "Rendez-vous organisé → présent continu." },
+      { "q": "Don't worry, I ___ send you the report tonight.", "options": ["will", "am", "going", "sending"], "answer": 0, "fr": "Promesse → will." }
+    ]
+  },
+  {
+    "id": "g06", "level": "A2", "title": "Present perfect vs past simple", "titleFr": "Present perfect ou prétérit",
+    "explanationFr": "Le present perfect (have/has + participe passé) relie le passé au présent : expérience (I have visited a mine), action récente avec un résultat présent, durée jusqu'à maintenant avec for/since. Le prétérit s'utilise quand le moment est terminé et précisé (yesterday, in 2020, ago). Mots-clés du present perfect : ever, never, already, yet, just, for, since.",
+    "examples": ["I have studied geology since 2023.", "Have you ever been to a refinery?", "I visited the Ity mine in 2024."],
+    "exercises": [
+      { "q": "I ___ English for two years.", "options": ["study", "studied", "have studied", "am study"], "answer": 2, "fr": "Durée jusqu'à maintenant (for) → present perfect." },
+      { "q": "___ you ever ___ a volcano?", "options": ["Did / see", "Have / seen", "Have / saw", "Do / seen"], "answer": 1, "fr": "Expérience avec ever → present perfect : have + seen." },
+      { "q": "She ___ her thesis two months ago.", "options": ["has finished", "finished", "finishes", "has finish"], "answer": 1, "fr": "« ago » → prétérit." },
+      { "q": "We haven't received the results ___.", "options": ["already", "yet", "since", "ago"], "answer": 1, "fr": "yet dans une phrase négative au present perfect." },
+      { "q": "The company has worked here ___ 2010.", "options": ["for", "since", "ago", "during"], "answer": 1, "fr": "since + point de départ (2010)." },
+      { "q": "I ___ my keys. I can't open the lab.", "options": ["lost", "have lost", "lose", "was losing"], "answer": 1, "fr": "Résultat présent (je ne peux pas ouvrir) → present perfect." }
+    ]
+  },
+  {
+    "id": "g07", "level": "A2", "title": "Modal verbs: can, must, have to, should", "titleFr": "Les modaux : can, must, have to, should",
+    "explanationFr": "can : capacité/possibilité. must : obligation forte (souvent personnelle ou règlement écrit). have to : obligation venant de l'extérieur. mustn't : interdiction. don't have to : absence d'obligation (ce n'est pas nécessaire). should : conseil. Après un modal : base verbale sans « to » (You should rest, pas « should to rest »).",
+    "examples": ["Visitors must wear a helmet in the mine.", "You should drink only treated water.", "I can read English but I can't speak fluently yet."],
+    "exercises": [
+      { "q": "You ___ wear safety boots in the quarry. It's the rule.", "options": ["must", "can", "should to", "don't have to"], "answer": 0, "fr": "Règle de sécurité → must." },
+      { "q": "You ___ smoke near the fuel tanks! It's dangerous.", "options": ["don't have to", "mustn't", "can", "should"], "answer": 1, "fr": "Interdiction → mustn't." },
+      { "q": "Employees ___ pay for their safety boots; the company provides them.", "options": ["mustn't", "don't have to", "must", "should"], "answer": 1, "fr": "Absence d'obligation → don't have to." },
+      { "q": "I think you ___ practise speaking every day.", "options": ["should", "should to", "musts", "can to"], "answer": 0, "fr": "Conseil → should + base verbale." },
+      { "q": "___ you swim? — Yes, I can.", "options": ["Must", "Can", "Should", "Do"], "answer": 1, "fr": "Capacité → can." },
+      { "q": "On site, you ___ show your badge if security asks.", "options": ["have to", "has to", "don't have to", "can't"], "answer": 0, "fr": "Obligation extérieure (loi) → have to." }
+    ]
+  },
+  {
+    "id": "g08", "level": "A2", "title": "Prepositions of time and place", "titleFr": "Prépositions de temps et de lieu",
+    "explanationFr": "Temps : at + heure (at 8 a.m.), on + jour/date (on Monday, on 30 May), in + mois/année/saison (in May, in 2027). Lieu : in + espace fermé ou ville/pays (in Abidjan, in the lab), on + surface (on the map), at + point précis (at the station, at university). Pour la durée : for (for two hours), during (during the rainy season).",
+    "examples": ["The deadline is on 30 May.", "I study at university in Abidjan.", "It rains a lot in June."],
+    "exercises": [
+      { "q": "The interview is ___ 9 a.m.", "options": ["in", "on", "at", "for"], "answer": 2, "fr": "Heure précise → at." },
+      { "q": "I was born ___ 2004.", "options": ["on", "in", "at", "since"], "answer": 1, "fr": "Année → in." },
+      { "q": "We have a field trip ___ Friday.", "options": ["in", "at", "on", "during"], "answer": 2, "fr": "Jour → on." },
+      { "q": "The samples are ___ the laboratory.", "options": ["in", "on", "at", "to"], "answer": 0, "fr": "Espace fermé → in." },
+      { "q": "Many wells dry up ___ the dry season.", "options": ["for", "during", "since", "on"], "answer": 1, "fr": "Pendant une période nommée → during." },
+      { "q": "Look at the location ___ the map.", "options": ["in", "at", "on", "by"], "answer": 2, "fr": "Sur une surface → on the map." }
+    ]
+  },
+  {
+    "id": "g09", "level": "B1", "title": "Review: tenses in context", "titleFr": "Révision : les temps en contexte",
+    "explanationFr": "Semaine de consolidation de la phase 1. Choisissez le temps selon le repère : habitude → présent simple ; action en cours → présent continu ; passé terminé et daté → prétérit ; lien passé-présent → present perfect ; intention → be going to ; prédiction → will.",
+    "examples": ["I have lived in Abidjan since 2020, but I grew up in Korhogo.", "Next year, I am going to work on a new project."],
+    "exercises": [
+      { "q": "I ___ in Korhogo until I was 18.", "options": ["have lived", "lived", "live", "am living"], "answer": 1, "fr": "Période terminée → prétérit." },
+      { "q": "Since 2023, I ___ three field reports.", "options": ["wrote", "write", "have written", "am writing"], "answer": 2, "fr": "since → present perfect." },
+      { "q": "Usually, the lab ___ at 5 p.m.", "options": ["closes", "is closing", "closed", "will close"], "answer": 0, "fr": "Habitude → présent simple." },
+      { "q": "Be quiet, please. I ___ to the listening exercise.", "options": ["listen", "am listening", "listened", "have listened"], "answer": 1, "fr": "Action en cours → présent continu." },
+      { "q": "In the future, I think Kenya ___ more geothermal energy.", "options": ["uses", "used", "will use", "has used"], "answer": 2, "fr": "Prédiction → will." },
+      { "q": "My plan is clear: I ___ take the IELTS in April.", "options": ["will", "am going to", "go", "went"], "answer": 1, "fr": "Intention décidée → be going to." }
+    ]
+  },
+  {
+    "id": "g10", "level": "B1", "title": "The passive voice", "titleFr": "La voix passive",
+    "explanationFr": "Passif = be (au temps voulu) + participe passé. Très fréquent en anglais scientifique pour décrire des méthodes : « The samples were analysed » au lieu de « We analysed the samples ». L'agent est introduit par « by » s'il est utile. Présent : is/are done ; prétérit : was/were done ; present perfect : has/have been done ; futur : will be done.",
+    "examples": ["Water samples were collected from 15 wells.", "Gold is extracted using mercury in many artisanal sites.", "The results will be presented at the conference."],
+    "exercises": [
+      { "q": "The samples ___ in the laboratory last week.", "options": ["analysed", "were analysed", "are analysing", "have analysed"], "answer": 1, "fr": "Passif au prétérit : were + participe passé." },
+      { "q": "Cocoa ___ in many regions of Côte d'Ivoire.", "options": ["grows", "is grown", "is growing by", "grown"], "answer": 1, "fr": "Passif au présent : is + grown." },
+      { "q": "A new dam ___ next year.", "options": ["will build", "will be built", "is build", "builds"], "answer": 1, "fr": "Passif au futur : will be + participe." },
+      { "q": "The data ___ already ___ by the team.", "options": ["has / collected", "have / been collected", "was / collect", "is / collecting"], "answer": 1, "fr": "Present perfect passif : have been + participe (data souvent traité comme pluriel)." },
+      { "q": "Penicillin was discovered ___ Alexander Fleming.", "options": ["from", "of", "by", "with"], "answer": 2, "fr": "L'agent du passif est introduit par by." },
+      { "q": "Choose the best sentence for a methodology section:", "options": ["We was measured the pH.", "The pH was measured with a portable meter.", "The pH measured with a meter.", "The pH is measure."], "answer": 1, "fr": "Passif correct : was measured." }
+    ]
+  },
+  {
+    "id": "g11", "level": "B1", "title": "Relative clauses: who, which, that, where, whose", "titleFr": "Les propositions relatives",
+    "explanationFr": "who : personnes. which : choses (et après une virgule). that : personnes ou choses (relatives déterminatives, sans virgule). where : lieu. whose : possession (dont le/la). Relative non déterminative (entre virgules) : information en plus, « that » interdit.",
+    "examples": ["The manager who supervises my project works in Accra.", "The aquifer, which supplies the city, is polluted.", "This is the village where I did my internship."],
+    "exercises": [
+      { "q": "The engineer ___ designed the dam is Ghanaian.", "options": ["which", "who", "where", "whose"], "answer": 1, "fr": "Personne → who." },
+      { "q": "The Ity mine, ___ produces gold, is in the west.", "options": ["that", "which", "who", "where"], "answer": 1, "fr": "Relative entre virgules pour une chose → which (that interdit)." },
+      { "q": "Tsukuba is the city ___ many research institutes are located.", "options": ["which", "where", "who", "that"], "answer": 1, "fr": "Lieu → where." },
+      { "q": "The farmer ___ well is polluted asked for help.", "options": ["who", "which", "whose", "that his"], "answer": 2, "fr": "Possession → whose." },
+      { "q": "This is the method ___ we used in our study.", "options": ["that", "who", "where", "whose"], "answer": 0, "fr": "Chose, relative déterminative → that (ou which)." },
+      { "q": "Candidates ___ want this job must pass an interview.", "options": ["which", "who", "whose", "where"], "answer": 1, "fr": "Personnes → who." }
+    ]
+  },
+  {
+    "id": "g12", "level": "B1", "title": "Conditionals: zero, first, second", "titleFr": "Les conditionnels 0, 1 et 2",
+    "explanationFr": "Type 0 (vérité générale) : If + présent, présent (If you heat ice, it melts). Type 1 (situation réelle future) : If + présent, will + base (If I pass IELTS, I will apply). Type 2 (situation imaginaire/peu probable) : If + prétérit, would + base (If I were the minister, I would ban mercury). Jamais « will » ou « would » après « if ».",
+    "examples": ["If it rains heavily, the river floods.", "If I get the job, I will move to the mine site.", "If we had more funding, we would install more sensors."],
+    "exercises": [
+      { "q": "If you heat water to 100 °C, it ___.", "options": ["boils", "will boiled", "would boil", "boiling"], "answer": 0, "fr": "Vérité générale → type 0 : présent." },
+      { "q": "If I ___ IELTS 6.0, I will apply to Kyoto University.", "options": ["will get", "get", "got", "would get"], "answer": 1, "fr": "Type 1 : If + présent." },
+      { "q": "If I were the minister, I ___ mercury in gold mining.", "options": ["will ban", "ban", "would ban", "banned"], "answer": 2, "fr": "Type 2 : would + base verbale." },
+      { "q": "If we ___ more money, we would buy a new spectrometer.", "options": ["have", "had", "will have", "would have"], "answer": 1, "fr": "Type 2 : If + prétérit." },
+      { "q": "What will happen if the dam ___?", "options": ["breaks", "will break", "would break", "broke"], "answer": 0, "fr": "Type 1 : pas de will après if." },
+      { "q": "Unless we protect forests, biodiversity ___ decrease.", "options": ["would", "will", "is", "does"], "answer": 1, "fr": "unless = if not → type 1 : will." }
+    ]
+  },
+  {
+    "id": "g13", "level": "B1", "title": "Linking words: contrast, cause, result", "titleFr": "Connecteurs : opposition, cause, conséquence",
+    "explanationFr": "Opposition : however (en début de phrase, suivi d'une virgule), although + sujet + verbe, despite / in spite of + nom ou -ing, whereas. Cause : because + phrase, because of / due to + nom. Conséquence : therefore, as a result, consequently, so. Ces connecteurs sont essentiels pour l'IELTS Writing (critère « Coherence and Cohesion »).",
+    "examples": ["Although the region is rich in gold, many people are poor.", "Despite the rain, we completed the survey.", "The water was contaminated; therefore, the well was closed."],
+    "exercises": [
+      { "q": "___ the heavy rain, the team continued working.", "options": ["Although", "Despite", "However", "Because"], "answer": 1, "fr": "Despite + nom (the heavy rain)." },
+      { "q": "___ mining creates jobs, it also damages the environment.", "options": ["Despite", "Although", "Therefore", "Due to"], "answer": 1, "fr": "Although + sujet + verbe." },
+      { "q": "The well was polluted. ___, the villagers stopped using it.", "options": ["As a result", "Although", "Despite", "Whereas"], "answer": 0, "fr": "Conséquence → As a result." },
+      { "q": "The road was closed ___ the flood.", "options": ["because", "due to", "although", "however"], "answer": 1, "fr": "due to + nom." },
+      { "q": "Our country has rich mineral resources. ___, it imports most of its fuel.", "options": ["Therefore", "However", "Because", "So that"], "answer": 1, "fr": "Opposition entre deux phrases → However." },
+      { "q": "The north is dry, ___ the south receives a lot of rain.", "options": ["whereas", "despite", "because of", "therefore"], "answer": 0, "fr": "Contraste entre deux propositions → whereas." }
+    ]
+  },
+  {
+    "id": "g14", "level": "B1", "title": "Gerunds and infinitives", "titleFr": "Gérondif (-ing) ou infinitif (to)",
+    "explanationFr": "Après certains verbes on met -ing : enjoy, avoid, finish, consider, suggest, keep. Après d'autres, to + base : want, decide, plan, hope, aim, need, agree. Après une préposition : toujours -ing (interested in studying, before leaving). « I look forward to hearing from you » : to est ici une préposition → -ing.",
+    "examples": ["I want to work in hydrogeology.", "I enjoy working in the field.", "I look forward to hearing from you."],
+    "exercises": [
+      { "q": "I hope ___ a promotion next year.", "options": ["doing", "to do", "do", "to doing"], "answer": 1, "fr": "hope + to + base." },
+      { "q": "We should avoid ___ mercury.", "options": ["to use", "using", "use", "used"], "answer": 1, "fr": "avoid + -ing." },
+      { "q": "I am interested in ___ groundwater pollution.", "options": ["study", "to study", "studying", "studied"], "answer": 2, "fr": "Après une préposition (in) → -ing." },
+      { "q": "My research aims ___ the impact of mining on rivers.", "options": ["to assess", "assessing", "assess", "at assess"], "answer": 0, "fr": "aim + to + base (ou aim at + -ing)." },
+      { "q": "I look forward to ___ from you.", "options": ["hear", "hearing", "heard", "to hear"], "answer": 1, "fr": "look forward to + -ing." },
+      { "q": "They finished ___ the report at midnight.", "options": ["to write", "writing", "write", "wrote"], "answer": 1, "fr": "finish + -ing." }
+    ]
+  },
+  {
+    "id": "g15", "level": "B1", "title": "Articles: a, an, the, zero article", "titleFr": "Les articles : a, an, the ou rien",
+    "explanationFr": "a/an : première mention, un parmi d'autres (a well). the : chose déjà connue, unique ou précisée (the well we visited, the Earth). Pas d'article pour les généralités au pluriel ou indénombrables (Water is essential ; Mines create jobs), pour la plupart des pays (Ghana, Côte d'Ivoire) mais « the United States », « the Netherlands ». Erreur typique des francophones : « The water is essential for life » ✗.",
+    "examples": ["Water is essential for life.", "I visited a mine. The mine employs 500 people.", "I want to work in Ghana."],
+    "exercises": [
+      { "q": "___ water is a precious resource.", "options": ["The", "A", "An", "(no article)"], "answer": 3, "fr": "Généralité avec un indénombrable → pas d'article." },
+      { "q": "We drilled ___ new borehole yesterday.", "options": ["a", "an", "the", "(no article)"], "answer": 0, "fr": "Première mention, un parmi d'autres → a." },
+      { "q": "___ Sun is a star.", "options": ["A", "The", "An", "(no article)"], "answer": 1, "fr": "Chose unique → the." },
+      { "q": "I want to work in ___ Ghana.", "options": ["the", "a", "an", "(no article)"], "answer": 3, "fr": "Nom de pays simple → pas d'article." },
+      { "q": "It takes ___ hour to get to the site.", "options": ["a", "an", "the", "(no article)"], "answer": 1, "fr": "« hour » commence par un son voyelle → an." },
+      { "q": "___ environmental problems are increasing in West Africa.", "options": ["The", "An", "A", "(no article)"], "answer": 3, "fr": "Généralité au pluriel → pas d'article." }
+    ]
+  },
+  {
+    "id": "g16", "level": "B1", "title": "Reported speech", "titleFr": "Le discours indirect",
+    "explanationFr": "Pour rapporter des paroles avec un verbe au passé (said, told, explained), on recule généralement le temps : présent → prétérit, will → would, present perfect → past perfect. say something / tell someone something. Questions rapportées : ordre sujet + verbe (She asked where I lived, pas « where did I live »).",
+    "examples": ["The professor said that the results were promising.", "She told me she would send the data.", "He asked me why I wanted to work for the company."],
+    "exercises": [
+      { "q": "He said, \"I am tired.\" → He said that he ___ tired.", "options": ["is", "was", "were", "has been"], "answer": 1, "fr": "Présent → prétérit." },
+      { "q": "She ___ me that the deadline was in May.", "options": ["said", "told", "says to", "spoke"], "answer": 1, "fr": "tell + personne : told me." },
+      { "q": "\"We will finish soon.\" → They said they ___ finish soon.", "options": ["will", "would", "can", "are"], "answer": 1, "fr": "will → would." },
+      { "q": "\"Where do you live?\" → She asked me where ___.", "options": ["do I live", "I lived", "did I live", "I live?"], "answer": 1, "fr": "Question indirecte : sujet + verbe, temps reculé." },
+      { "q": "The interviewer asked ___ I had any questions.", "options": ["that", "if", "what", "do"], "answer": 1, "fr": "Question fermée rapportée → if/whether." },
+      { "q": "\"I have finished the map.\" → He said he ___ the map.", "options": ["has finished", "had finished", "finished have", "finishes"], "answer": 1, "fr": "Present perfect → past perfect." }
+    ]
+  },
+  {
+    "id": "g17", "level": "B1", "title": "Describing trends and data", "titleFr": "Décrire des tendances et des données",
+    "explanationFr": "Pour l'IELTS Writing Task 1 : verbes (increase, rise, grow, decrease, fall, drop, decline, fluctuate, remain stable, peak at, reach) et noms (an increase, a rise, a fall, a drop). Adjectifs/adverbes : a sharp rise / rose sharply, a slight fall / fell slightly, a steady increase / increased steadily, a dramatic / dramatically. Prépositions : rose by 10 % (de combien), rose to 50 % (jusqu'à quel niveau), from 20 to 30.",
+    "examples": ["Water consumption rose sharply from 2010 to 2020.", "There was a slight decrease in rainfall.", "Gold production peaked at 40 tonnes in 2022."],
+    "exercises": [
+      { "q": "The temperature rose ___ 2 °C (the change was 2 °C).", "options": ["to", "by", "at", "of"], "answer": 1, "fr": "by = de combien (différence)." },
+      { "q": "There was a ___ increase in production in 2021.", "options": ["sharply", "sharp", "sharpen", "sharpness"], "answer": 1, "fr": "Nom (increase) → adjectif (sharp)." },
+      { "q": "Production increased ___ between 2015 and 2020.", "options": ["steady", "steadily", "steadiness", "stead"], "answer": 1, "fr": "Verbe (increased) → adverbe (steadily)." },
+      { "q": "Prices went up and down: they ___.", "options": ["fluctuated", "peaked", "remained stable", "declined"], "answer": 0, "fr": "Monter et descendre → fluctuate." },
+      { "q": "Rainfall reached its highest point in August: it ___ in August.", "options": ["dropped", "peaked", "levelled off", "fell"], "answer": 1, "fr": "Point le plus haut → peak." },
+      { "q": "The number of students rose ___ 1,000 to 1,500.", "options": ["between", "from", "by", "since"], "answer": 1, "fr": "from … to …" }
+    ]
+  },
+  {
+    "id": "g18", "level": "B1+", "title": "Past perfect and narrative tenses", "titleFr": "Le plus-que-parfait et les temps du récit",
+    "explanationFr": "Le past perfect (had + participe passé) exprime une action antérieure à une autre action passée : When we arrived, the river had already flooded the village. Le past continuous (was/were + -ing) décrit une action en cours interrompue : We were sampling when it started to rain. Utile pour raconter votre parcours dans l'entretien.",
+    "examples": ["By 2025, I had completed my internship.", "I was working in the lab when the power went off.", "Before I started university, I had never seen a mine."],
+    "exercises": [
+      { "q": "When we arrived, the truck ___ already ___.", "options": ["has / left", "had / left", "was / leaving", "did / leave"], "answer": 1, "fr": "Action antérieure à une autre action passée → past perfect." },
+      { "q": "I ___ the samples when the alarm rang.", "options": ["labelled", "was labelling", "had labelled", "label"], "answer": 1, "fr": "Action en cours interrompue → past continuous." },
+      { "q": "Before 2024, I ___ never ___ an aquifer test.", "options": ["have / done", "had / done", "was / doing", "did / do"], "answer": 1, "fr": "Antériorité dans le passé → had done." },
+      { "q": "She was tired because she ___ all night.", "options": ["has worked", "had worked", "works", "is working"], "answer": 1, "fr": "Cause antérieure → past perfect." },
+      { "q": "While I ___ in Man, I discovered artisanal gold mining.", "options": ["was living", "had lived", "am living", "live"], "answer": 0, "fr": "Contexte en cours → past continuous." },
+      { "q": "By the time the inspectors came, the company ___ the waste.", "options": ["removes", "had removed", "was remove", "has removed"], "answer": 1, "fr": "By the time + passé → past perfect." }
+    ]
+  },
+  {
+    "id": "g19", "level": "B1+", "title": "Hedging and cautious language", "titleFr": "La prudence scientifique (hedging)",
+    "explanationFr": "En écriture académique, on évite les affirmations trop fortes. On utilise : may, might, could ; it appears that, it seems that ; tend to ; likely / unlikely ; suggest, indicate ; approximately, to some extent. Comparez « Mining causes cancer » (trop fort) et « Mercury exposure may increase health risks ».",
+    "examples": ["The results suggest that the aquifer is vulnerable.", "This may be due to agricultural runoff.", "Rainfall is likely to decrease in the north."],
+    "exercises": [
+      { "q": "Choose the most academic (cautious) sentence:", "options": ["Mining destroys all rivers.", "Mining may contribute to river pollution.", "Mining is very bad for rivers.", "Rivers are always polluted by mining."], "answer": 1, "fr": "may contribute = prudence scientifique." },
+      { "q": "The data ___ that nitrate levels are increasing.", "options": ["prove definitely", "suggest", "shows always", "is sure"], "answer": 1, "fr": "suggest = verbe prudent." },
+      { "q": "Temperatures are ___ to rise in the coming decades.", "options": ["likely", "like", "sure always", "probable to"], "answer": 0, "fr": "be likely to + base." },
+      { "q": "___ appears that the well water is safe.", "options": ["This", "It", "There", "That"], "answer": 1, "fr": "Structure impersonnelle : It appears that…" },
+      { "q": "Farmers ___ to use more fertiliser in the rainy season.", "options": ["tend", "tends", "are tend", "tending"], "answer": 0, "fr": "tend to + base." },
+      { "q": "The difference ___ be explained by the geology of the area.", "options": ["could", "musts", "is", "will surely"], "answer": 0, "fr": "could = hypothèse prudente." }
+    ]
+  },
+  {
+    "id": "g20", "level": "B1+", "title": "Third conditional and mixed conditionals", "titleFr": "Le conditionnel 3 et les conditionnels mixtes",
+    "explanationFr": "Type 3 (passé imaginaire, regret) : If + past perfect, would have + participe passé (If they had treated the waste, the river would not have been polluted). Mixte : If + past perfect, would + base (conséquence présente d'un passé imaginaire) : If I had studied English earlier, I would be B2 now.",
+    "examples": ["If the company had respected the law, the fish would not have died.", "If I had started earlier, I would be more fluent now."],
+    "exercises": [
+      { "q": "If they had built a dyke, the flood ___ the village.", "options": ["wouldn't destroy", "wouldn't have destroyed", "didn't destroy", "won't destroy"], "answer": 1, "fr": "Type 3 : would have + participe." },
+      { "q": "If I ___ the bus, I would have arrived on time.", "options": ["didn't miss", "hadn't missed", "haven't missed", "wouldn't miss"], "answer": 1, "fr": "Type 3 : If + past perfect." },
+      { "q": "If I had learned English as a child, I ___ it fluently now.", "options": ["would speak", "would have spoken", "will speak", "spoke"], "answer": 0, "fr": "Mixte : conséquence présente → would + base." },
+      { "q": "The test ___ if we had calibrated the machine.", "options": ["would have worked", "would work", "worked", "had worked"], "answer": 0, "fr": "Type 3." },
+      { "q": "If she had applied in 2025, she ___ a manager now.", "options": ["would be", "would have been", "is", "will be"], "answer": 0, "fr": "Mixte : now → would be." },
+      { "q": "Which sentence is correct?", "options": ["If I would have known, I would come.", "If I had known, I would have come.", "If I knew, I would have come yesterday.", "If I have known, I came."], "answer": 1, "fr": "Pas de would dans la proposition en if." }
+    ]
+  },
+  {
+    "id": "g21", "level": "B2", "title": "Nominalisation and academic style", "titleFr": "La nominalisation et le style académique",
+    "explanationFr": "Le style académique transforme souvent les verbes en noms pour être plus concis et objectif : « Water quality declined because people used more pesticides » → « The decline in water quality was due to increased pesticide use ». Suffixes courants : -tion (pollute → pollution), -ment (develop → development), -ance/-ence, -ity, -sis (analyse → analysis).",
+    "examples": ["The extraction of gold requires large amounts of water.", "An increase in temperature leads to higher evaporation.", "The analysis of the samples took two weeks."],
+    "exercises": [
+      { "q": "Nominalise: \"We analysed the samples.\" → The ___ of the samples …", "options": ["analyse", "analysis", "analysing", "analytic"], "answer": 1, "fr": "analyse → analysis." },
+      { "q": "Gold ___ is a major source of income in the region.", "options": ["extract", "extraction", "extracting is", "extracted"], "answer": 1, "fr": "extract → extraction." },
+      { "q": "The ___ of the city has increased water demand.", "options": ["grow", "grown", "growth", "growing up"], "answer": 2, "fr": "grow → growth." },
+      { "q": "There has been a significant ___ in deforestation.", "options": ["reduce", "reduction", "reduced", "reductive"], "answer": 1, "fr": "reduce → reduction." },
+      { "q": "Which sentence is the most academic?", "options": ["People cut lots of trees so it's bad.", "Deforestation has negative consequences for soil stability.", "Cutting trees is really bad, I think.", "Trees are cut a lot and it is bad."], "answer": 1, "fr": "Nominalisation + vocabulaire précis." },
+      { "q": "The ___ of the project depends on funding.", "options": ["succeed", "success", "successful", "successfully"], "answer": 1, "fr": "succeed → success." }
+    ]
+  },
+  {
+    "id": "g22", "level": "B2", "title": "Advanced linking: addition, concession, purpose", "titleFr": "Connecteurs avancés : addition, concession, but",
+    "explanationFr": "Addition : moreover, furthermore, in addition, not only … but also. Concession : nevertheless, even though, while, admittedly. But : in order to + base, so as to, so that + sujet + modal. Illustration : for instance, such as, namely. Conclusion : overall, in conclusion, to sum up. Attention à la ponctuation : « Moreover, … » en début de phrase.",
+    "examples": ["Not only does mining pollute rivers, but it also destroys farmland.", "In order to reduce costs, the team used open-source software.", "Even though the results are preliminary, they are encouraging."],
+    "exercises": [
+      { "q": "___ to reduce pollution, the government introduced new laws.", "options": ["So that", "In order", "Because", "Moreover"], "answer": 1, "fr": "In order to + base = afin de." },
+      { "q": "Mining creates jobs. ___, it generates tax revenue.", "options": ["Nevertheless", "Furthermore", "Although", "Whereas"], "answer": 1, "fr": "Addition → Furthermore." },
+      { "q": "Not only ___ the river polluted, but the soil is also contaminated.", "options": ["is", "it is", "does", "has"], "answer": 0, "fr": "Not only + inversion : Not only is the river…" },
+      { "q": "The project was expensive. ___, it was a success.", "options": ["Moreover", "Nevertheless", "Therefore", "For instance"], "answer": 1, "fr": "Concession → Nevertheless." },
+      { "q": "We installed sensors ___ we could monitor water levels in real time.", "options": ["in order to", "so that", "because of", "despite"], "answer": 1, "fr": "so that + sujet + could." },
+      { "q": "Heavy metals, ___ lead and mercury, are dangerous.", "options": ["such as", "as such", "like as", "namely as"], "answer": 0, "fr": "such as = tels que." }
+    ]
+  },
+  {
+    "id": "g23", "level": "B2", "title": "Complex sentences and participle clauses", "titleFr": "Phrases complexes et propositions participiales",
+    "explanationFr": "Les propositions participiales rendent le texte plus fluide : « Located in the west, the mine produces 5 tonnes of gold » (= The mine, which is located…). Participe présent (-ing) pour une action simultanée ou active : « Using GIS, we mapped the area ». Participe passé pour le sens passif : « Collected in 2025, the samples were analysed in Johannesburg ». Le sujet doit être le même dans les deux parties.",
+    "examples": ["Using satellite images, we identified illegal mining sites.", "Built in 1972, the Kossou dam created a large lake.", "Having finished the survey, the team returned to Abidjan."],
+    "exercises": [
+      { "q": "___ remote sensing, researchers can detect deforestation.", "options": ["Use", "Using", "Used", "To using"], "answer": 1, "fr": "Sens actif → Using." },
+      { "q": "___ in 1972, the dam is now old.", "options": ["Building", "Built", "Build", "Having build"], "answer": 1, "fr": "Sens passif (le barrage a été construit) → Built." },
+      { "q": "___ the data, we wrote the report.", "options": ["Having analysed", "Analysed", "Have analysed", "To analysed"], "answer": 0, "fr": "Action antérieure → Having + participe passé." },
+      { "q": "The river, ___ through three countries, is important for trade.", "options": ["flowed", "flowing", "flows", "to flow"], "answer": 1, "fr": "Équivalent de « which flows » → flowing." },
+      { "q": "Which sentence is correct?", "options": ["Walking to the lab, the rain started.", "Walking to the lab, I got wet.", "Walked to the lab, I got wet.", "Walk to the lab, I got wet."], "answer": 1, "fr": "Le sujet de la participiale doit être le même (I)." },
+      { "q": "Samples ___ from the river showed high mercury levels.", "options": ["taking", "taken", "took", "take"], "answer": 1, "fr": "Sens passif → taken." }
+    ]
+  },
+  {
+    "id": "g24", "level": "B2", "title": "Expressing opinion and argument (IELTS Task 2)", "titleFr": "Exprimer et défendre une opinion (IELTS Task 2)",
+    "explanationFr": "Structures utiles : In my view / From my perspective / I firmly believe that… ; It could be argued that… ; Opponents claim that… ; On the one hand… On the other hand… ; This is because… ; A clear example of this is… ; Overall, I would argue that… Évitez « I think » répété et les formes contractées (don't → do not) dans un essai.",
+    "examples": ["It could be argued that economic growth should come first.", "On the other hand, environmental damage is often irreversible.", "Overall, I firmly believe that governments must regulate mining."],
+    "exercises": [
+      { "q": "Which is the best way to introduce your opinion in an essay?", "options": ["I think so.", "In my view,", "For me personally I think", "My opinion it is"], "answer": 1, "fr": "In my view, = formel et correct." },
+      { "q": "To present the other side: ___, some people believe tourism helps conservation.", "options": ["On the other hand", "In other hand", "By the other hand", "At the other hand"], "answer": 0, "fr": "On the other hand (expression figée)." },
+      { "q": "It ___ argued that public transport reduces pollution.", "options": ["can be", "can", "is can", "could being"], "answer": 0, "fr": "It can/could be argued that…" },
+      { "q": "Choose the formal version:", "options": ["Governments don't care.", "Governments do not always prioritise the environment.", "Governments are not caring a lot.", "Gov don't prioritise it."], "answer": 1, "fr": "Pas de contraction, vocabulaire précis." },
+      { "q": "___ example of this is the mine's water recycling system.", "options": ["A clear", "An clear", "Clear", "The clearly"], "answer": 0, "fr": "A clear example of this is…" },
+      { "q": "Best conclusion opener:", "options": ["To conclude,", "At the end,", "Finally to finish,", "In the end of all,"], "answer": 0, "fr": "To conclude, / In conclusion," }
+    ]
+  },
+  {
+    "id": "g25", "level": "B2", "title": "Common errors of French speakers", "titleFr": "Erreurs fréquentes des francophones",
+    "explanationFr": "Faux amis : actually (= en fait, pas « actuellement » → currently), eventually (= finalement), formation (≠ training), experience/experiment (expérience vécue / expérience scientifique), sensible (= raisonnable ; sensible = sensitive). Structures : « I am agree » ✗ → I agree ; « since three years » ✗ → for three years ; « make a research » ✗ → do/conduct research ; « depend of » ✗ → depend on.",
+    "examples": ["I currently live in Abidjan.", "We conducted an experiment on soil permeability.", "I agree with this statement."],
+    "exercises": [
+      { "q": "\"Actuellement, j'étudie la géologie.\" →", "options": ["Actually, I study geology.", "Currently, I study geology.", "Actual, I study geology.", "Now actually I study geology."], "answer": 1, "fr": "actuellement = currently." },
+      { "q": "I ___ with the professor's opinion.", "options": ["am agree", "agree", "am agreeing to", "agreed with to"], "answer": 1, "fr": "agree est un verbe : I agree." },
+      { "q": "I have studied English ___ three years.", "options": ["since", "for", "during", "from"], "answer": 1, "fr": "Durée → for (since = point de départ)." },
+      { "q": "We ___ an experiment in the laboratory.", "options": ["made", "did a research", "conducted", "realised"], "answer": 2, "fr": "conduct/carry out an experiment ; « realise » = se rendre compte." },
+      { "q": "The result depends ___ the rainfall.", "options": ["of", "on", "from", "to"], "answer": 1, "fr": "depend on." },
+      { "q": "I received professional ___ in GIS.", "options": ["formation", "training", "formations", "educations"], "answer": 1, "fr": "formation professionnelle = training." }
+    ]
+  },
+  {
+    "id": "g26", "level": "B2", "title": "IELTS review: grammar range and accuracy", "titleFr": "Révision IELTS : variété et précision grammaticales",
+    "explanationFr": "Pour viser 6.0 en « Grammatical Range and Accuracy », il faut montrer un mélange de phrases simples et complexes (relatives, conditionnels, passif, participiales) avec peu d'erreurs. Relisez toujours : accord sujet-verbe (The number of wells HAS…), articles, pluriels, temps.",
+    "examples": ["The number of students who study abroad has increased considerably.", "If water resources are not managed carefully, conflicts may arise."],
+    "exercises": [
+      { "q": "The number of mines ___ doubled since 2010.", "options": ["have", "has", "are", "is"], "answer": 1, "fr": "The number of … → singulier (has)." },
+      { "q": "A number of students ___ applied this year.", "options": ["has", "have", "is", "was"], "answer": 1, "fr": "A number of … = plusieurs → pluriel (have)." },
+      { "q": "Each of the samples ___ labelled.", "options": ["were", "was", "are", "have been"], "answer": 1, "fr": "Each → singulier." },
+      { "q": "The data collected in 2025 ___ that pollution increased.", "options": ["show", "showing", "to show", "shown"], "answer": 0, "fr": "data (pluriel en anglais académique) → show." },
+      { "q": "Neither the river nor the wells ___ safe.", "options": ["is", "are", "was being", "be"], "answer": 1, "fr": "Neither … nor : accord avec le sujet le plus proche (wells → are)." },
+      { "q": "Choose the sentence without errors:", "options": ["The informations are useful.", "Many research has been done.", "Much research has been done on this topic.", "A research were done."], "answer": 2, "fr": "research indénombrable → much research has." }
+    ]
+  },
+  {
+    "id": "g27", "level": "B2", "title": "Inversion and emphasis", "titleFr": "Inversion et mise en relief",
+    "explanationFr": "Pour insister (niveau B2+) : inversion après des adverbes négatifs en début de phrase : Never have I seen…, Rarely does…, Not only does… but also. Phrases clivées : What I find most interesting is…, It is … that… (It is the lack of data that limits research). Très utile à l'oral pour l'entretien.",
+    "examples": ["What motivates me most is the impact of research on communities.", "It is water scarcity that worries farmers the most.", "Rarely do villages have access to water testing."],
+    "exercises": [
+      { "q": "___ I find fascinating is the mine's approach to accident prevention.", "options": ["That", "What", "Which", "It"], "answer": 1, "fr": "Phrase clivée : What I find… is…" },
+      { "q": "Rarely ___ rural communities have access to clean water data.", "options": ["do", "are", "does", "have"], "answer": 0, "fr": "Inversion après Rarely : do + sujet + base." },
+      { "q": "It is the lack of funding ___ slows down the project.", "options": ["what", "that", "which it", "who"], "answer": 1, "fr": "It is … that…" },
+      { "q": "Never ___ such a large open-pit mine.", "options": ["I have seen", "have I seen", "I saw", "seen I have"], "answer": 1, "fr": "Inversion : Never have I seen." },
+      { "q": "Not only ___ the project protect rivers, but it also creates jobs.", "options": ["does", "do", "is", "it"], "answer": 0, "fr": "Not only does + sujet + base." },
+      { "q": "What I want ___ to contribute to my country's development.", "options": ["is", "are", "it is", "that"], "answer": 0, "fr": "What I want is to…" }
+    ]
+  },
+  {
+    "id": "g28", "level": "B2", "title": "Writing a research plan: tenses and structures", "titleFr": "Rédiger un projet de recherche : temps et structures",
+    "explanationFr": "Dans un projet de recherche : le présent pour le contexte et les faits établis (Artisanal mining is widespread…) ; le present perfect pour l'état de la recherche (Several studies have shown…) ; le futur (will) ou « This study aims to / I intend to / I plan to » pour ce que vous ferez ; le passif pour la méthodologie (Samples will be collected…). Formulez des objectifs avec des verbes d'action : assess, evaluate, identify, map, model, compare.",
+    "examples": ["Previous studies have shown that mercury is widely used.", "This study aims to assess groundwater vulnerability in the Bagoué region.", "Water samples will be collected from 30 wells."],
+    "exercises": [
+      { "q": "Several studies ___ that mercury contaminates fish.", "options": ["show yesterday", "have shown", "will show", "are showing"], "answer": 1, "fr": "État de la recherche → present perfect." },
+      { "q": "This research ___ to map flood risk in Abidjan.", "options": ["aims", "aim", "is aim", "aiming"], "answer": 0, "fr": "This research aims to…" },
+      { "q": "Samples ___ every month during one year.", "options": ["will collect", "will be collected", "collected will", "are collect"], "answer": 1, "fr": "Méthodologie future au passif." },
+      { "q": "Best objective verb: The first objective is to ___ the spatial distribution of nitrate.", "options": ["do", "make", "map", "put"], "answer": 2, "fr": "Verbe d'action précis : map, assess, identify…" },
+      { "q": "I ___ to apply GIS and remote sensing techniques.", "options": ["intend", "am intend", "intending", "intent"], "answer": 0, "fr": "I intend to + base." },
+      { "q": "Côte d'Ivoire ___ the largest cocoa producer in the world.", "options": ["is", "has been being", "will", "was being"], "answer": 0, "fr": "Fait établi → présent simple." }
+    ]
+  },
+  {
+    "id": "g29", "level": "B2", "title": "Interview English: talking about yourself and plans", "titleFr": "Anglais de l'entretien : parler de soi et de ses projets",
+    "explanationFr": "Pour l'entretien d'embauche : présent simple pour votre situation (I am a process engineer…), present perfect pour vos expériences (I have worked on…), prétérit pour des événements précis (In 2025, I did an internship…), futur et « would like to » pour vos projets (In five years, I would like to lead…). Phrases pour gagner du temps : That's an interesting question. Let me think for a moment.",
+    "examples": ["I have always been interested in water resources.", "During my internship, I realised that…", "After graduating, I would like to work for the Ministry of Environment."],
+    "exercises": [
+      { "q": "I ___ always ___ interested in geology.", "options": ["am / be", "have / been", "was / being", "did / be"], "answer": 1, "fr": "Lien passé-présent → have always been." },
+      { "q": "In 2025, I ___ an internship at SODEMI.", "options": ["have done", "did", "do", "am doing"], "answer": 1, "fr": "Date précise → prétérit." },
+      { "q": "After my Master's, I ___ like to return to Côte d'Ivoire.", "options": ["will", "would", "am", "want"], "answer": 1, "fr": "Projet poli → would like to." },
+      { "q": "Polite way to gain time:", "options": ["Wait.", "That's an interesting question. Let me think.", "I don't know.", "What?"], "answer": 1, "fr": "Phrase naturelle pour réfléchir." },
+      { "q": "If you don't understand, say:", "options": ["Repeat!", "Could you rephrase the question, please?", "What you say?", "I not understand."], "answer": 1, "fr": "Demande de reformulation polie." },
+      { "q": "I chose this company ___ its expertise in environmental technology.", "options": ["because", "because of", "although", "so"], "answer": 1, "fr": "because of + nom." }
+    ]
+  },
+  {
+    "id": "g30", "level": "B2", "title": "Formal emails and letters", "titleFr": "E-mails et lettres formels",
+    "explanationFr": "Pour écrire à un recruteur ou à un client : Dear Mr./Ms. + nom de famille ; présentez-vous en une phrase ; expliquez pourquoi vous écrivez (I am writing to apply for…) ; mentionnez le poste ou le projet précis ; demandez poliment (I would be grateful if you could…) ; terminez par « I look forward to hearing from you. Yours sincerely, ».",
+    "examples": ["Dear Professor Tanaka,", "I am writing to express my interest in joining your laboratory.", "I would be grateful if you could consider me as a prospective student."],
+    "exercises": [
+      { "q": "Best opening for an email to a professor:", "options": ["Hi Tanaka!", "Dear Professor Tanaka,", "Hello Mr Professor,", "Yo Professor,"], "answer": 1, "fr": "Dear Professor + nom de famille." },
+      { "q": "I am writing ___ my interest in your laboratory.", "options": ["for express", "to express", "expressing for", "to expressing"], "answer": 1, "fr": "I am writing to + base." },
+      { "q": "I would be grateful if you ___ consider my application.", "options": ["can", "could", "will", "would can"], "answer": 1, "fr": "I would be grateful if you could…" },
+      { "q": "Best closing:", "options": ["Bye!", "See you!", "Yours sincerely,", "Kisses,"], "answer": 2, "fr": "Formule formelle : Yours sincerely, / Best regards," },
+      { "q": "I read your article ___ groundwater recharge with great interest.", "options": ["about", "on", "both are possible", "of"], "answer": 2, "fr": "an article on/about something." },
+      { "q": "I look forward to ___ from you.", "options": ["hear", "hearing", "heard", "be hearing"], "answer": 1, "fr": "look forward to + -ing." }
+    ]
+  },
+  {
+    "id": "g31", "level": "B2", "title": "Final review", "titleFr": "Révision finale",
+    "explanationFr": "Dernière semaine : révisez les points qui vous ont posé problème (consultez vos erreurs dans l'atelier d'écriture), relisez votre projet de recherche, et répétez vos réponses d'entretien à voix haute.",
+    "examples": ["Having completed my Bachelor's degree, I intend to pursue research that will benefit my country."],
+    "exercises": [
+      { "q": "Having ___ my degree, I will start my research.", "options": ["complete", "completed", "completing", "to complete"], "answer": 1, "fr": "Having + participe passé." },
+      { "q": "If I ___ selected, I will work hard to succeed.", "options": ["am", "will be", "would be", "was being"], "answer": 0, "fr": "Type 1 : If + présent (passif : am selected)." },
+      { "q": "The impacts of mining ___ been widely studied.", "options": ["has", "have", "is", "are"], "answer": 1, "fr": "The impacts (pluriel) → have." },
+      { "q": "___ the lack of data, this study is important.", "options": ["Because", "Given", "Although", "However"], "answer": 1, "fr": "Given + nom = étant donné." },
+      { "q": "I am interested ___ how climate change affects aquifers.", "options": ["on", "in", "by", "for"], "answer": 1, "fr": "interested in." },
+      { "q": "Results ___ be interpreted with caution.", "options": ["should", "should to", "must to", "are"], "answer": 0, "fr": "Modal + base verbale." }
+    ]
+  }
+]

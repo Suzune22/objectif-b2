@@ -1,0 +1,1004 @@
+[
+ {
+  "id": "r01",
+  "phase": 1,
+  "level": "A2",
+  "title": "A day in the field",
+  "text": "Last Tuesday, our geology class went on a field trip near Yamoussoukro. We left the university at 6 a.m. and arrived at the first outcrop at 9. The professor showed us a large granite block. We used our hand lenses to look at the crystals: white feldspar, grey quartz and black mica. Then we measured the direction of some fractures with a compass. At noon, we ate rice and fish under a big tree. In the afternoon, it was very hot, but we continued. We collected ten samples and wrote everything in our field notebooks. We returned to campus at 7 p.m., tired but happy.",
+  "fr": "Mardi dernier, notre classe de géologie est partie en sortie de terrain près de Yamoussoukro. Nous avons quitté l'université à 6 h et sommes arrivés au premier affleurement à 9 h. Le professeur nous a montré un gros bloc de granite. Nous avons utilisé nos loupes pour observer les cristaux : feldspath blanc, quartz gris et mica noir. Ensuite, nous avons mesuré la direction de quelques fractures avec une boussole. À midi, nous avons mangé du riz et du poisson sous un grand arbre. L'après-midi, il faisait très chaud, mais nous avons continué. Nous avons collecté dix échantillons et tout noté dans nos carnets de terrain. Nous sommes rentrés au campus à 19 h, fatigués mais contents.",
+  "questions": [
+   {
+    "q": "What rock did the professor show?",
+    "options": [
+     "Basalt",
+     "Granite",
+     "Limestone",
+     "Sandstone"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What colour was the mica?",
+    "options": [
+     "White",
+     "Grey",
+     "Black",
+     "Red"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How many samples did they collect?",
+    "options": [
+     "Five",
+     "Seven",
+     "Ten",
+     "Twelve"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "r02",
+  "phase": 1,
+  "level": "A2",
+  "title": "Electricity in my village",
+  "text": "My village is in the centre of the country. Ten years ago, there was no electricity. In the evening, we used kerosene lamps, and the smoke was bad for our eyes. Children studied with candles. Then, in 2018, the government connected the village to the national grid. Now most houses have lights, a television and a fridge. Some people opened small shops and a welding workshop. But there are still problems: the power often goes off in the rainy season, and some families cannot pay the electricity bill. A few families now use small solar kits as a backup.",
+  "fr": "Mon village se trouve au centre du pays. Il y a dix ans, il n'y avait pas d'électricité. Le soir, nous utilisions des lampes à pétrole, et la fumée était mauvaise pour les yeux. Les enfants étudiaient à la bougie. Puis, en 2018, l'État a raccordé le village au réseau national. Aujourd'hui, la plupart des maisons ont la lumière, une télévision et un réfrigérateur. Certaines personnes ont ouvert de petites boutiques et un atelier de soudure. Mais il reste des problèmes : le courant est souvent coupé pendant la saison des pluies, et certaines familles ne peuvent pas payer la facture. Quelques familles utilisent maintenant de petits kits solaires en secours.",
+  "questions": [
+   {
+    "q": "What did people use before electricity?",
+    "options": [
+     "Solar kits",
+     "Kerosene lamps",
+     "Generators",
+     "Gas lamps"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When was the village connected to the grid?",
+    "options": [
+     "2008",
+     "2018",
+     "2010",
+     "2023"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a problem today?",
+    "options": [
+     "There are no shops",
+     "Power cuts in the rainy season",
+     "There is too much electricity",
+     "Nobody has a fridge"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "r03",
+  "phase": 1,
+  "level": "A2",
+  "title": "Our mine in numbers",
+  "text": "Our gold mine is in the west of the country. It started production in 2015 and it employs about 1,200 people. Ninety percent of the workers come from the region. The mine has one large open pit, which is 250 metres deep, and a processing plant. Every day, the trucks move about 60,000 tonnes of rock, but only 8,000 tonnes are ore. The plant produces about 5,000 ounces of gold per month. The mine uses a lot of energy: half of its electricity comes from the national grid and half from a new solar farm. The mine will close in about twelve years.",
+  "fr": "Notre mine d'or se trouve dans l'ouest du pays. Elle a commencé la production en 2015 et emploie environ 1 200 personnes. Quatre-vingt-dix pour cent des employés viennent de la région. La mine comprend une grande fosse à ciel ouvert, profonde de 250 mètres, et une usine de traitement. Chaque jour, les camions déplacent environ 60 000 tonnes de roche, mais seulement 8 000 tonnes sont du minerai. L'usine produit environ 5 000 onces d'or par mois. La mine consomme beaucoup d'énergie : la moitié de son électricité vient du réseau national et l'autre moitié d'une nouvelle centrale solaire. La mine fermera dans une douzaine d'années.",
+  "questions": [
+   {
+    "q": "How many people work at the mine?",
+    "options": [
+     "About 120",
+     "About 1,200",
+     "About 12,000",
+     "About 60,000"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How much ore is moved every day?",
+    "options": [
+     "60,000 tonnes",
+     "8,000 tonnes",
+     "5,000 tonnes",
+     "250 tonnes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where does half of the electricity come from?",
+    "options": [
+     "A coal plant",
+     "A solar farm",
+     "A dam",
+     "Diesel generators"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "r04",
+  "phase": 1,
+  "level": "A2",
+  "title": "Why I study English",
+  "text": "Three years ago, I could only say a few words in English. At school, we studied grammar rules but we never practised speaking. When I started university, I realised that most scientific articles are written in English. I also discovered that international mining and energy companies almost always require a good level of English. So I made a decision: I study one hour every day. I learn new words with flashcards, I listen to short podcasts, and I write a short paragraph every evening. Sometimes it is difficult, and I make many mistakes, but my progress is real. Now I can read simple articles in my field.",
+  "fr": "Il y a trois ans, je ne savais dire que quelques mots en anglais. À l'école, nous étudiions les règles de grammaire mais nous ne pratiquions jamais l'oral. Quand je suis entré à l'université, j'ai compris que la plupart des articles scientifiques sont écrits en anglais. J'ai aussi découvert que les entreprises minières et énergétiques internationales exigent presque toujours un bon niveau d'anglais. J'ai donc pris une décision : j'étudie une heure par jour. J'apprends de nouveaux mots avec des cartes mémoire, j'écoute de courts podcasts et j'écris un petit paragraphe chaque soir. Parfois c'est difficile, et je fais beaucoup d'erreurs, mais mes progrès sont réels. Maintenant, je peux lire des articles simples dans mon domaine.",
+  "questions": [
+   {
+    "q": "What was the problem with English at school?",
+    "options": [
+     "No grammar",
+     "No speaking practice",
+     "No teacher",
+     "Too much speaking"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is English important for the writer?",
+    "options": [
+     "For music",
+     "For scientific articles and international jobs",
+     "For football",
+     "For tourism only"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the writer do every evening?",
+    "options": [
+     "Watches films",
+     "Writes a short paragraph",
+     "Reads a novel",
+     "Calls a friend"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "r05",
+  "phase": 1,
+  "level": "A2",
+  "title": "A day at the refinery",
+  "text": "Aminata is a process operator at an oil refinery near the coast. She works twelve-hour shifts: four days, then four nights, then four days off. Her shift starts with a handover meeting, where the night team explains what happened. Then she checks the pressures, temperatures and flows on the screens in the control room. Twice a day, she walks around the units to look for leaks and listen to the pumps. If an alarm sounds, she must react quickly and calmly. She wears a helmet, safety glasses, gloves and a gas detector at all times. She likes her job because every day is different.",
+  "fr": "Aminata est opératrice procédés dans une raffinerie de pétrole près de la côte. Elle travaille en postes de douze heures : quatre jours, puis quatre nuits, puis quatre jours de repos. Son poste commence par une réunion de relève, où l'équipe de nuit explique ce qui s'est passé. Ensuite, elle vérifie les pressions, les températures et les débits sur les écrans de la salle de contrôle. Deux fois par jour, elle fait le tour des unités pour chercher des fuites et écouter les pompes. Si une alarme sonne, elle doit réagir vite et calmement. Elle porte en permanence un casque, des lunettes, des gants et un détecteur de gaz. Elle aime son métier parce que chaque jour est différent.",
+  "questions": [
+   {
+    "q": "How long are Aminata's shifts?",
+    "options": [
+     "Eight hours",
+     "Twelve hours",
+     "Four hours",
+     "Twenty-four hours"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happens at the start of her shift?",
+    "options": [
+     "A handover meeting",
+     "A medical test",
+     "Lunch",
+     "A training course"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does she look for during her walks?",
+    "options": [
+     "Customers",
+     "Leaks",
+     "Trucks",
+     "Birds"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "r06",
+  "phase": 1,
+  "level": "A2",
+  "title": "Waste management on a mine site",
+  "text": "A modern mine produces many kinds of waste, and each type must be handled correctly. Domestic waste from the camp, such as food and paper, is collected every day. Used oil from trucks is stored in closed drums and sent to a recycling company. Old tyres are very large and difficult to recycle, so some mines use them to build walls or erosion barriers. Scrap metal is sold to local dealers. Chemical containers must be rinsed three times before they are crushed. New workers are often surprised by these rules at first, but they quickly understand that a clean site is also a safer site.",
+  "fr": "Une mine moderne produit de nombreux types de déchets, et chacun doit être traité correctement. Les déchets ménagers de la base-vie, comme la nourriture et le papier, sont collectés chaque jour. L'huile usagée des camions est stockée dans des fûts fermés et envoyée à une entreprise de recyclage. Les vieux pneus sont très grands et difficiles à recycler : certaines mines s'en servent pour construire des murs ou des barrières anti-érosion. La ferraille est vendue à des ferrailleurs locaux. Les emballages de produits chimiques doivent être rincés trois fois avant d'être écrasés. Les nouveaux employés sont souvent surpris par ces règles au début, mais ils comprennent vite qu'un site propre est aussi un site plus sûr.",
+  "questions": [
+   {
+    "q": "How is used oil stored?",
+    "options": [
+     "In open pits",
+     "In closed drums",
+     "In the river",
+     "In tyres"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What must you do before crushing chemical containers?",
+    "options": [
+     "Burn them",
+     "Rinse them three times",
+     "Paint them",
+     "Sell them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What can old tyres be used for?",
+    "options": [
+     "Fuel for trucks",
+     "Walls or erosion barriers",
+     "Drinking water tanks",
+     "Nothing"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "r07",
+  "phase": 2,
+  "level": "B1",
+  "title": "Ore reserves and grade",
+  "text": "Before a mine is built, geologists must estimate how much metal the deposit contains. First, they drill many holes and send the rock samples to a laboratory, which measures the grade, that is, the amount of metal per tonne of rock. For gold, the grade is usually given in grams per tonne. Using these results, geologists build a three-dimensional block model of the deposit. Engineers then decide which blocks can be mined at a profit, depending on the gold price, the mining cost and the recovery in the plant. The part of the deposit that is economic to mine is called the ore reserve. If the gold price rises, the reserve can become larger, because lower-grade rock becomes profitable.",
+  "fr": "Avant de construire une mine, les géologues doivent estimer la quantité de métal que contient le gisement. D'abord, ils forent de nombreux trous et envoient les échantillons au laboratoire, qui mesure la teneur, c'est-à-dire la quantité de métal par tonne de roche. Pour l'or, la teneur s'exprime généralement en grammes par tonne. À partir de ces résultats, les géologues construisent un modèle de blocs en trois dimensions du gisement. Les ingénieurs décident ensuite quels blocs peuvent être exploités avec profit, selon le prix de l'or, le coût d'extraction et la récupération à l'usine. La partie du gisement qu'il est rentable d'exploiter s'appelle la réserve. Si le prix de l'or augmente, la réserve peut grandir, car une roche de plus faible teneur devient rentable.",
+  "questions": [
+   {
+    "q": "What is the grade?",
+    "options": [
+     "The price of gold",
+     "The amount of metal per tonne of rock",
+     "The depth of the pit",
+     "The number of drill holes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do geologists build with the results?",
+    "options": [
+     "A road",
+     "A block model",
+     "A refinery",
+     "A dam"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why can the reserve grow when the gold price rises?",
+    "options": [
+     "The rock becomes harder",
+     "Lower-grade rock becomes profitable",
+     "The mine becomes deeper",
+     "The laboratory works faster"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "r08",
+  "phase": 2,
+  "level": "B1",
+  "title": "The West African Craton",
+  "text": "Most of Côte d'Ivoire lies on the West African Craton, one of the oldest and most stable parts of the African continent. The western part of the country, known as the Man Shield, contains Archean rocks older than 2.5 billion years. The central and eastern parts are made of Birimian rocks, about 2.1 billion years old, which include volcanic and sedimentary rocks transformed by metamorphism. These Birimian formations are organised into long belts, often called greenstone belts, separated by large granite intrusions. They were deformed during a mountain-building event known as the Eburnean orogeny. The Birimian belts are economically very important because they host most of the gold deposits of West Africa.",
+  "fr": "La majeure partie de la Côte d'Ivoire repose sur le craton ouest-africain, l'une des parties les plus anciennes et les plus stables du continent africain. La partie ouest du pays, appelée dorsale de Man, contient des roches archéennes de plus de 2,5 milliards d'années. Les parties centrale et orientale sont constituées de roches birimiennes, âgées d'environ 2,1 milliards d'années, qui comprennent des roches volcaniques et sédimentaires transformées par le métamorphisme. Ces formations birimiennes sont organisées en longues ceintures, souvent appelées ceintures de roches vertes, séparées par de grandes intrusions granitiques. Elles ont été déformées lors d'un événement orogénique connu sous le nom d'orogenèse éburnéenne. Les ceintures birimiennes sont économiquement très importantes car elles abritent la plupart des gisements d'or d'Afrique de l'Ouest.",
+  "questions": [
+   {
+    "q": "How old are the rocks of the Man Shield?",
+    "options": [
+     "Less than 1 billion years",
+     "About 2.1 billion years",
+     "Older than 2.5 billion years",
+     "About 500 million years"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What separates the greenstone belts?",
+    "options": [
+     "Rivers",
+     "Granite intrusions",
+     "Oceans",
+     "Sandstone"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why are Birimian belts economically important?",
+    "options": [
+     "They contain oil",
+     "They host most gold deposits",
+     "They are good for farming",
+     "They contain coal"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "r09",
+  "phase": 2,
+  "level": "B1",
+  "title": "How a hydroelectric dam works",
+  "text": "A hydroelectric dam turns the energy of moving water into electricity. The dam blocks a river and creates a reservoir. Water from the reservoir flows down through a large pipe, called a penstock, and turns the blades of a turbine. The turbine is connected to a generator, which produces electricity. The higher the water falls, and the more water flows, the more electricity the plant produces. After the turbine, the water returns to the river. Hydropower is renewable and cheap to run, and it can start quickly when demand increases. However, large dams are expensive to build, they flood land and villages, and their output falls during droughts.",
+  "fr": "Un barrage hydroélectrique transforme l'énergie de l'eau en mouvement en électricité. Le barrage bloque une rivière et crée une retenue. L'eau de la retenue descend dans une grosse conduite, appelée conduite forcée, et fait tourner les pales d'une turbine. La turbine est reliée à un alternateur, qui produit l'électricité. Plus l'eau tombe de haut, et plus le débit est fort, plus la centrale produit d'électricité. Après la turbine, l'eau retourne à la rivière. L'hydroélectricité est renouvelable et peu coûteuse à exploiter, et elle peut démarrer vite quand la demande augmente. En revanche, les grands barrages coûtent cher à construire, ils inondent des terres et des villages, et leur production baisse pendant les sécheresses.",
+  "questions": [
+   {
+    "q": "What is a penstock?",
+    "options": [
+     "A type of turbine",
+     "A large pipe that carries water",
+     "A reservoir",
+     "A power line"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What produces the electricity?",
+    "options": [
+     "The reservoir",
+     "The generator",
+     "The river",
+     "The penstock"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a disadvantage of large dams?",
+    "options": [
+     "They cannot start quickly",
+     "They flood land and villages",
+     "They are expensive to run",
+     "They use coal"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "r10",
+  "phase": 2,
+  "level": "B1",
+  "title": "How a technical report is organised",
+  "text": "Most technical reports in mining and energy companies follow a similar structure. The report starts with a title page and an executive summary, which gives the main findings and recommendations in less than one page, because many managers read only this part. The introduction explains the background and the objectives. The method section describes how the data were collected, for example measurements, inspections or interviews. The results section presents the facts, often with tables and graphs, without personal opinions. The discussion explains what the results mean and compares them with targets or standards. Finally, the conclusion and recommendations say clearly what should be done, by whom and when.",
+  "fr": "La plupart des rapports techniques des entreprises minières et énergétiques suivent une structure semblable. Le rapport commence par une page de titre et une synthèse (executive summary), qui donne les principaux constats et recommandations en moins d'une page, car beaucoup de responsables ne lisent que cette partie. L'introduction présente le contexte et les objectifs. La partie méthode décrit comment les données ont été recueillies, par exemple des mesures, des inspections ou des entretiens. La partie résultats présente les faits, souvent avec des tableaux et des graphiques, sans opinion personnelle. La discussion explique ce que signifient les résultats et les compare aux objectifs ou aux normes. Enfin, la conclusion et les recommandations disent clairement ce qu'il faut faire, par qui et quand.",
+  "questions": [
+   {
+    "q": "Why is the executive summary important?",
+    "options": [
+     "It is the longest part",
+     "Many managers read only this part",
+     "It contains the references",
+     "It is written last"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What should the results section contain?",
+    "options": [
+     "Personal opinions",
+     "Facts, tables and graphs",
+     "Recommendations only",
+     "Jokes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do the recommendations say?",
+    "options": [
+     "What should be done, by whom and when",
+     "The history of the company",
+     "The author's hobbies",
+     "Nothing"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "r11",
+  "phase": 2,
+  "level": "B1",
+  "title": "Minamata: a lesson about mercury",
+  "text": "In the 1950s, people in the small fishing town of Minamata, in southern Japan, began to suffer from a strange illness. Patients had difficulty walking and speaking, and some died. Cats in the town also behaved strangely. Scientists eventually discovered that a chemical factory had been releasing methylmercury into Minamata Bay for years. The mercury accumulated in fish and shellfish, which were the main food of local families. It took many years for the government to officially recognise the cause, and thousands of people were affected. Today, Minamata is a symbol of the dangers of industrial pollution, and the international treaty on mercury, signed in 2013, carries its name.",
+  "fr": "Dans les années 1950, les habitants de la petite ville de pêcheurs de Minamata, dans le sud du Japon, ont commencé à souffrir d'une étrange maladie. Les patients avaient du mal à marcher et à parler, et certains sont morts. Les chats de la ville se comportaient aussi bizarrement. Les scientifiques ont finalement découvert qu'une usine chimique rejetait du méthylmercure dans la baie de Minamata depuis des années. Le mercure s'est accumulé dans les poissons et les coquillages, qui étaient la principale nourriture des familles locales. Il a fallu de nombreuses années au gouvernement pour reconnaître officiellement la cause, et des milliers de personnes ont été touchées. Aujourd'hui, Minamata est un symbole des dangers de la pollution industrielle, et le traité international sur le mercure, signé en 2013, porte son nom.",
+  "questions": [
+   {
+    "q": "What was the source of the pollution?",
+    "options": [
+     "A gold mine",
+     "A chemical factory",
+     "A volcano",
+     "A refinery"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did mercury reach people?",
+    "options": [
+     "Through the air",
+     "Through fish and shellfish",
+     "Through rice",
+     "Through drinking water only"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When was the mercury treaty signed?",
+    "options": [
+     "1956",
+     "1990",
+     "2013",
+     "2020"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ {
+  "id": "r12",
+  "phase": 2,
+  "level": "B1",
+  "title": "Oil and gas offshore Côte d'Ivoire",
+  "text": "For many years, Côte d'Ivoire produced only modest quantities of oil and gas from offshore fields. This changed in 2021, when the Italian company ENI, in partnership with the national company PETROCI, announced the discovery of the Baleine field, one of the largest discoveries in sub-Saharan Africa in recent years. Production started in 2023, faster than usual, using a floating production, storage and offloading vessel, or FPSO. The associated gas is sent to shore to produce electricity, which avoids flaring. The government hopes that oil revenue will finance development, but experts warn that transparent management is essential to avoid the 'resource curse' observed in other producing countries.",
+  "fr": "Pendant de nombreuses années, la Côte d'Ivoire n'a produit que des quantités modestes de pétrole et de gaz à partir de champs en mer. Cela a changé en 2021, quand la société italienne ENI, en partenariat avec la société nationale PETROCI, a annoncé la découverte du champ Baleine, l'une des plus grandes découvertes en Afrique subsaharienne ces dernières années. La production a commencé en 2023, plus vite que d'habitude, grâce à une unité flottante de production, de stockage et de déchargement (FPSO). Le gaz associé est envoyé à terre pour produire de l'électricité, ce qui évite le torchage. Le gouvernement espère que les revenus pétroliers financeront le développement, mais les experts avertissent qu'une gestion transparente est essentielle pour éviter la « malédiction des ressources » observée dans d'autres pays producteurs.",
+  "questions": [
+   {
+    "q": "When was Baleine discovered?",
+    "options": [
+     "2011",
+     "2021",
+     "2023",
+     "2030"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happens to the associated gas?",
+    "options": [
+     "It is flared",
+     "It is sent to shore for electricity",
+     "It is exported to Italy",
+     "It is released into the air"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do experts warn about?",
+    "options": [
+     "The need for transparent management",
+     "The lack of oil",
+     "The price of electricity",
+     "The weather"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "r13",
+  "phase": 3,
+  "level": "B1+",
+  "title": "IELTS Reading — Urban floods in Abidjan",
+  "text": "Abidjan experiences deadly floods almost every rainy season. In June 2018, torrential rain caused floods and landslides that killed at least eighteen people. Several factors explain this vulnerability. Rapid urbanisation has led to the construction of informal settlements on steep slopes and in natural drainage channels. Impervious surfaces such as roads and roofs prevent infiltration, so rainwater runs off quickly. In addition, drainage channels are frequently blocked by solid waste, especially plastic. The authorities have relocated some families from high-risk zones and invested in new drainage infrastructure with support from international partners. However, researchers argue that long-term solutions require integrated urban planning, better waste management and early warning systems that reach the most vulnerable residents.",
+  "fr": "Abidjan connaît des inondations meurtrières presque à chaque saison des pluies. En juin 2018, des pluies torrentielles ont provoqué des inondations et des glissements de terrain qui ont tué au moins dix-huit personnes. Plusieurs facteurs expliquent cette vulnérabilité. L'urbanisation rapide a conduit à la construction de quartiers précaires sur des pentes raides et dans des chenaux de drainage naturels. Les surfaces imperméables comme les routes et les toits empêchent l'infiltration, donc l'eau de pluie ruisselle rapidement. De plus, les canaux de drainage sont souvent bouchés par les déchets solides, surtout le plastique. Les autorités ont relogé certaines familles vivant dans les zones à haut risque et investi dans de nouvelles infrastructures de drainage avec l'appui de partenaires internationaux. Cependant, les chercheurs soutiennent que les solutions à long terme exigent une planification urbaine intégrée, une meilleure gestion des déchets et des systèmes d'alerte précoce qui atteignent les habitants les plus vulnérables.",
+  "questions": [
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: The 2018 floods killed at least eighteen people.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: Impervious surfaces increase infiltration.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: The new drainage infrastructure was funded entirely by the World Bank.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "According to researchers, long-term solutions require…",
+    "options": [
+     "only new drains",
+     "integrated planning, waste management and early warning",
+     "moving the whole city",
+     "stopping the rain"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "r14",
+  "phase": 3,
+  "level": "B1+",
+  "title": "IELTS Reading — Mercury-free gold processing",
+  "text": "Although mercury is cheap and easy to use, several mercury-free methods allow artisanal miners to recover gold effectively. The simplest is improved gravity concentration: using sluices, shaking tables or centrifuges, miners can separate heavy gold particles from lighter minerals. The concentrate can then be melted with borax, a cheap chemical that lowers the melting point of gold. In the Philippines, where the borax method was promoted by local organisations, many small-scale miners abandoned mercury and reported higher recovery rates. Nevertheless, adoption remains slow in many countries. Miners often lack access to equipment and training, and gold buyers sometimes pay more for amalgamated gold. Experts therefore recommend combining technical training with access to credit and fair markets.",
+  "fr": "Bien que le mercure soit bon marché et facile à utiliser, plusieurs méthodes sans mercure permettent aux orpailleurs de récupérer l'or efficacement. La plus simple est la concentration gravimétrique améliorée : à l'aide de sluices, de tables à secousses ou de centrifugeuses, les mineurs peuvent séparer les particules d'or lourdes des minéraux plus légers. Le concentré peut ensuite être fondu avec du borax, un produit chimique bon marché qui abaisse le point de fusion de l'or. Aux Philippines, où la méthode au borax a été promue par des organisations locales, de nombreux petits mineurs ont abandonné le mercure et rapporté de meilleurs taux de récupération. Néanmoins, l'adoption reste lente dans de nombreux pays. Les mineurs manquent souvent d'accès à l'équipement et à la formation, et les acheteurs d'or paient parfois plus pour l'or amalgamé. Les experts recommandent donc de combiner la formation technique avec l'accès au crédit et à des marchés équitables.",
+  "questions": [
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: Borax lowers the melting point of gold.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: The borax method failed in the Philippines.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: Centrifuges are more expensive than sluices.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do experts recommend?",
+    "options": [
+     "Banning gold mining",
+     "Training plus credit and fair markets",
+     "Using more mercury",
+     "Only training"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "r15",
+  "phase": 3,
+  "level": "B2",
+  "title": "IELTS Reading — Acid mine drainage",
+  "text": "Acid mine drainage is one of the most serious and long-lasting environmental problems associated with mining. It occurs when sulphide minerals, particularly pyrite, are exposed to air and water in waste rock dumps, tailings or open pits. The oxidation of these minerals produces sulphuric acid, which dissolves heavy metals such as iron, copper, zinc and arsenic. The resulting acidic water can contaminate rivers and groundwater for decades, sometimes long after the mine has closed. Prevention is far cheaper than treatment: engineers can cover reactive waste with clay or water to limit oxygen, or mix it with limestone to neutralise acidity. Where drainage has already formed, it must be collected and treated, often with lime, before it is released. Some historic sites will require water treatment for centuries.",
+  "fr": "Le drainage minier acide est l'un des problèmes environnementaux les plus graves et les plus durables liés à l'exploitation minière. Il se produit lorsque des minéraux sulfurés, en particulier la pyrite, sont exposés à l'air et à l'eau dans les verses à stériles, les résidus ou les fosses. L'oxydation de ces minéraux produit de l'acide sulfurique, qui dissout des métaux lourds comme le fer, le cuivre, le zinc et l'arsenic. L'eau acide qui en résulte peut contaminer les rivières et les nappes pendant des décennies, parfois longtemps après la fermeture de la mine. La prévention coûte bien moins cher que le traitement : les ingénieurs peuvent recouvrir les déchets réactifs d'argile ou d'eau pour limiter l'oxygène, ou les mélanger à du calcaire pour neutraliser l'acidité. Lorsque le drainage s'est déjà formé, il doit être collecté et traité, souvent à la chaux, avant d'être rejeté. Certains anciens sites nécessiteront un traitement de l'eau pendant des siècles.",
+  "questions": [
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: Acid mine drainage can continue after a mine has closed.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: Treatment is cheaper than prevention.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: Copper mines produce more acid than gold mines.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why do engineers cover reactive waste with clay or water?",
+    "options": [
+     "To hide it",
+     "To limit oxygen",
+     "To make it heavier",
+     "To grow plants"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "r16",
+  "phase": 3,
+  "level": "B2",
+  "title": "IELTS Reading — Remote sensing of illegal mining",
+  "text": "Detecting illegal mining sites on the ground is difficult, dangerous and expensive, particularly in remote forested areas. Satellite remote sensing offers an alternative. Freely available images from the European Sentinel-2 satellites, with a resolution of ten metres and a revisit time of about five days, allow researchers to identify the typical signature of artisanal mining: bare soil, small ponds and turbid rivers. Machine-learning algorithms can be trained to classify these features automatically over large regions. However, cloud cover during the rainy season limits the availability of usable images. To overcome this, some studies combine optical images with radar data, which can penetrate clouds. Field verification remains essential to confirm the results and to understand the social context of mining activities.",
+  "fr": "Détecter des sites miniers illégaux sur le terrain est difficile, dangereux et coûteux, en particulier dans les zones forestières isolées. La télédétection par satellite offre une alternative. Les images gratuites des satellites européens Sentinel-2, d'une résolution de dix mètres et d'une période de revisite d'environ cinq jours, permettent aux chercheurs d'identifier la signature typique de l'orpaillage : sol nu, petits bassins et rivières troubles. Des algorithmes d'apprentissage automatique peuvent être entraînés à classer ces éléments automatiquement sur de vastes régions. Cependant, la couverture nuageuse pendant la saison des pluies limite la disponibilité d'images exploitables. Pour y remédier, certaines études combinent les images optiques avec des données radar, qui peuvent traverser les nuages. La vérification sur le terrain reste indispensable pour confirmer les résultats et comprendre le contexte social des activités minières.",
+  "questions": [
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: Sentinel-2 images are free.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: Radar data cannot penetrate clouds.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: Machine learning is more accurate than field surveys.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is field verification still necessary?",
+    "options": [
+     "Satellites are too expensive",
+     "To confirm results and understand the social context",
+     "Because images are in black and white",
+     "Because radar is illegal"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "r17",
+  "phase": 3,
+  "level": "B2",
+  "title": "IELTS Reading — The energy transition in Africa",
+  "text": "Africa has some of the best solar resources in the world, yet the continent accounts for only a small percentage of global solar capacity. Around 600 million Africans still lack access to electricity, mostly in rural areas. For these communities, extending the national grid is often too expensive, so decentralised solutions such as solar home systems and mini-grids are increasingly seen as the most cost-effective option. At the same time, several African countries, including Côte d'Ivoire, have recently discovered significant oil and gas reserves. This creates a dilemma: should these countries exploit their hydrocarbons to finance development, as industrialised nations did in the past, or should they move directly to renewable energy? Many African leaders argue for a 'just transition' in which natural gas plays a temporary role.",
+  "fr": "L'Afrique possède certaines des meilleures ressources solaires du monde, mais le continent ne représente qu'un petit pourcentage de la capacité solaire mondiale. Environ 600 millions d'Africains n'ont toujours pas accès à l'électricité, principalement dans les zones rurales. Pour ces communautés, étendre le réseau national est souvent trop coûteux, donc les solutions décentralisées comme les kits solaires domestiques et les mini-réseaux sont de plus en plus considérées comme l'option la plus rentable. En même temps, plusieurs pays africains, dont la Côte d'Ivoire, ont récemment découvert d'importantes réserves de pétrole et de gaz. Cela crée un dilemme : ces pays doivent-ils exploiter leurs hydrocarbures pour financer leur développement, comme l'ont fait les pays industrialisés par le passé, ou passer directement aux énergies renouvelables ? De nombreux dirigeants africains plaident pour une « transition juste » dans laquelle le gaz naturel joue un rôle temporaire.",
+  "questions": [
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: Africa has a large share of global solar capacity.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: Mini-grids are often cheaper than extending the grid to rural areas.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: Côte d'Ivoire will stop producing oil by 2030.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a 'just transition' according to many African leaders?",
+    "options": [
+     "Stopping all fossil fuels immediately",
+     "A transition where gas plays a temporary role",
+     "Using only coal",
+     "Importing all energy"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "r18",
+  "phase": 3,
+  "level": "B2",
+  "title": "IELTS Reading — Solar power at remote mines",
+  "text": "Many mines are located far from national grids and have traditionally depended on diesel generators for electricity. Diesel is expensive to transport to remote sites, its price fluctuates, and it produces large quantities of carbon dioxide. Over the last decade, the cost of solar panels has fallen by around 80 per cent, and a growing number of mines have installed solar plants, often combined with battery storage. Batteries allow solar energy to be used after sunset and smooth out the variations caused by passing clouds. Most of these systems are hybrid: diesel generators remain available for the night and for periods of low sunshine. Mine operators report fuel savings of between 20 and 40 per cent. Nevertheless, some companies hesitate because the remaining life of the mine may be shorter than the payback period of the investment.",
+  "fr": "Beaucoup de mines sont situées loin des réseaux nationaux et ont toujours dépendu de groupes électrogènes diesel. Le diesel coûte cher à transporter vers les sites isolés, son prix varie et il produit de grandes quantités de dioxyde de carbone. Au cours de la dernière décennie, le coût des panneaux solaires a baissé d'environ 80 %, et de plus en plus de mines ont installé des centrales solaires, souvent associées à des batteries. Les batteries permettent d'utiliser l'énergie solaire après le coucher du soleil et de lisser les variations dues au passage des nuages. La plupart de ces systèmes sont hybrides : les groupes diesel restent disponibles la nuit et pendant les périodes peu ensoleillées. Les exploitants signalent des économies de carburant de 20 à 40 %. Néanmoins, certaines entreprises hésitent, car la durée de vie restante de la mine peut être plus courte que le délai de retour sur investissement.",
+  "questions": [
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: The cost of solar panels has fallen by about 80 per cent.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: Most systems have completely replaced diesel generators.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "TRUE, FALSE or NOT GIVEN: Gold mines save more fuel than copper mines.",
+    "options": [
+     "True",
+     "False",
+     "Not Given"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why do some companies hesitate?",
+    "options": [
+     "Solar panels are dangerous",
+     "The mine may close before the investment is repaid",
+     "Batteries do not work at night",
+     "Diesel is free"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "r19",
+  "phase": 4,
+  "level": "B2",
+  "title": "What makes a strong technical proposal?",
+  "text": "Managers read many proposals, so yours must be clear, focused and convincing. A strong proposal begins with a short background that explains why the problem matters, ideally with data from your own site. It then defines the problem precisely: what is going wrong, how often, and how much it costs. The objectives should be few, precise and measurable, often introduced with verbs such as 'reduce', 'increase' or 'replace'. The method must be realistic for the budget and the time available and should explain which data you will collect and how you will analyse them. Finally, the proposal should describe the expected results, the cost and the payback period. Avoid jargon that your managers cannot understand.",
+  "fr": "Les responsables lisent beaucoup de propositions : la vôtre doit être claire, ciblée et convaincante. Une bonne proposition commence par un court contexte qui explique pourquoi le problème est important, idéalement avec des données de votre propre site. Elle définit ensuite précisément le problème : ce qui ne va pas, à quelle fréquence et combien cela coûte. Les objectifs doivent être peu nombreux, précis et mesurables, souvent introduits par des verbes comme « réduire », « augmenter » ou « remplacer ». La méthode doit être réaliste par rapport au budget et au temps disponibles et expliquer quelles données vous collecterez et comment vous les analyserez. Enfin, la proposition doit décrire les résultats attendus, le coût et le délai de retour sur investissement. Évitez le jargon que vos responsables ne comprennent pas.",
+  "questions": [
+   {
+    "q": "What should the background ideally include?",
+    "options": [
+     "Personal stories only",
+     "Data from your own site",
+     "Jokes",
+     "Long references"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should objectives be?",
+    "options": [
+     "Many and general",
+     "Few, precise and measurable",
+     "Secret",
+     "Very long"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What should the proposal finally describe?",
+    "options": [
+     "Your hobbies",
+     "Expected results, cost and payback period",
+     "The history of the company",
+     "Nothing"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "r20",
+  "phase": 4,
+  "level": "B2",
+  "title": "Sample proposal: background",
+  "text": "Our open-pit gold mine processes about 3 million tonnes of ore per year. The processing plant is powered by a 30 MW diesel power station, which consumed 52 million litres of diesel in 2025. Energy now represents 32 per cent of the site's operating costs, compared with 21 per cent five years ago, mainly because of higher fuel prices and longer transport distances. In addition, the power station is the largest source of greenhouse gas emissions on the site, and the company has committed to reducing its emissions by 30 per cent by 2030. At the same time, the site receives strong sunshine all year round, and large areas of flat land near the plant are available. This situation creates a clear opportunity for solar energy.",
+  "fr": "Notre mine d'or à ciel ouvert traite environ 3 millions de tonnes de minerai par an. L'usine est alimentée par une centrale diesel de 30 MW, qui a consommé 52 millions de litres de diesel en 2025. L'énergie représente aujourd'hui 32 % des coûts d'exploitation du site, contre 21 % il y a cinq ans, principalement à cause de la hausse des prix du carburant et de l'allongement des distances de transport. De plus, la centrale est la principale source d'émissions de gaz à effet de serre du site, et l'entreprise s'est engagée à réduire ses émissions de 30 % d'ici 2030. En même temps, le site bénéficie d'un fort ensoleillement toute l'année, et de grandes surfaces planes sont disponibles près de l'usine. Cette situation crée une réelle opportunité pour l'énergie solaire.",
+  "questions": [
+   {
+    "q": "How much diesel did the power station use in 2025?",
+    "options": [
+     "30 million litres",
+     "52 million litres",
+     "3 million litres",
+     "21 million litres"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why has the share of energy costs increased?",
+    "options": [
+     "The mine is smaller",
+     "Higher fuel prices and longer transport",
+     "There is less sunshine",
+     "The plant uses solar power"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What makes solar energy a good opportunity?",
+    "options": [
+     "Strong sunshine and available flat land",
+     "Cheap diesel",
+     "Cold weather",
+     "A nearby river"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "r21",
+  "phase": 4,
+  "level": "B2",
+  "title": "Sample proposal: method",
+  "text": "The study will be carried out in four steps over six months. First, the electricity demand of the plant will be measured every fifteen minutes for eight weeks, using power meters installed on the main switchboards. Second, local solar irradiance data from the last ten years will be obtained from a satellite database and checked against a weather station that will be installed on site. Third, several combinations of solar capacity, battery size and diesel generation will be simulated with specialised software, in order to find the option with the lowest cost of energy. Finally, the results will be presented to management with a recommended design, a budget and a risk assessment, including the impact on plant reliability.",
+  "fr": "L'étude sera réalisée en quatre étapes sur six mois. D'abord, la demande électrique de l'usine sera mesurée toutes les quinze minutes pendant huit semaines, grâce à des compteurs installés sur les tableaux principaux. Ensuite, les données d'ensoleillement local des dix dernières années seront obtenues à partir d'une base de données satellite et vérifiées avec une station météo qui sera installée sur le site. Puis plusieurs combinaisons de puissance solaire, de taille de batterie et de production diesel seront simulées avec un logiciel spécialisé, afin de trouver l'option au coût de l'énergie le plus bas. Enfin, les résultats seront présentés à la direction avec une conception recommandée, un budget et une évaluation des risques, y compris l'impact sur la fiabilité de l'usine.",
+  "questions": [
+   {
+    "q": "How often will the demand be measured?",
+    "options": [
+     "Every hour",
+     "Every fifteen minutes",
+     "Every day",
+     "Every week"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where will the solar data come from?",
+    "options": [
+     "Only from the workers",
+     "A satellite database checked by a weather station",
+     "A newspaper",
+     "The diesel supplier"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What will be presented to management?",
+    "options": [
+     "A design, a budget and a risk assessment",
+     "Only photos",
+     "A new mine plan",
+     "Nothing"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ {
+  "id": "r22",
+  "phase": 4,
+  "level": "B2",
+  "title": "Expected results and benefits",
+  "text": "This project is expected to produce three main outputs. The first is a database of energy consumption for every major machine in the plant, which does not currently exist. The second is a map of the areas where energy is wasted, such as oversized pumps and compressed-air leaks. The third is a set of practical recommendations for the maintenance and production teams, with a cost and a payback period for each action. Technically, the study will improve our understanding of how the mill's load affects power demand. For the company, it should reduce electricity costs by about ten percent and lower carbon emissions. After the project, I intend to train the shift supervisors so that the improvements continue.",
+  "fr": "Ce projet doit produire trois résultats principaux. Le premier est une base de données de la consommation d'énergie de chaque grande machine de l'usine, qui n'existe pas aujourd'hui. Le deuxième est une carte des zones où l'énergie est gaspillée, comme les pompes surdimensionnées et les fuites d'air comprimé. Le troisième est un ensemble de recommandations pratiques pour les équipes de maintenance et de production, avec un coût et un délai de retour pour chaque action. Sur le plan technique, l'étude améliorera notre compréhension de l'effet de la charge du broyeur sur la demande d'électricité. Pour l'entreprise, elle devrait réduire la facture d'électricité d'environ dix pour cent et diminuer les émissions de carbone. Après le projet, je compte former les chefs de poste pour que les améliorations durent.",
+  "questions": [
+   {
+    "q": "How many main outputs are expected?",
+    "options": [
+     "One",
+     "Two",
+     "Three",
+     "Five"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which output does not currently exist?",
+    "options": [
+     "A geological map",
+     "A database of energy consumption",
+     "A mining code",
+     "A solar farm"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the author intend to do after the project?",
+    "options": [
+     "Leave the company",
+     "Train the shift supervisors",
+     "Buy a new mill",
+     "Become a journalist"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "r23",
+  "phase": 4,
+  "level": "B2",
+  "title": "Typical job interview questions",
+  "text": "Although each interview is different, certain questions appear frequently. Interviewers often begin with simple questions to help you relax, such as 'Please introduce yourself' or 'Tell us about your experience'. They then focus on your motivation: 'Why did you apply for this position?' and 'Why do you want to work for our company?' A large part of the interview usually concerns your technical skills and your attitude to safety: 'Describe a technical problem you solved' or 'What would you do if a colleague ignored a safety rule?' Finally, interviewers ask about the future: 'Where do you see yourself in five years?' Preparing short, structured answers to these questions is essential.",
+  "fr": "Même si chaque entretien est différent, certaines questions reviennent souvent. Les recruteurs commencent souvent par des questions simples pour vous mettre à l'aise, comme « Présentez-vous » ou « Parlez-nous de votre expérience ». Ils s'intéressent ensuite à votre motivation : « Pourquoi avez-vous postulé à ce poste ? » et « Pourquoi voulez-vous travailler pour notre entreprise ? ». Une grande partie de l'entretien porte généralement sur vos compétences techniques et votre attitude face à la sécurité : « Décrivez un problème technique que vous avez résolu » ou « Que feriez-vous si un collègue ignorait une règle de sécurité ? ». Enfin, les recruteurs parlent de l'avenir : « Où vous voyez-vous dans cinq ans ? ». Préparer des réponses courtes et structurées à ces questions est essentiel.",
+  "questions": [
+   {
+    "q": "Why do interviewers start with simple questions?",
+    "options": [
+     "To save time",
+     "To help you relax",
+     "To test your French",
+     "To finish quickly"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a large part of the interview about?",
+    "options": [
+     "Your hobbies",
+     "Technical skills and safety",
+     "The history of the company",
+     "Your family"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which question tests your attitude to safety?",
+    "options": [
+     "Please introduce yourself",
+     "What would you do if a colleague ignored a safety rule?",
+     "Why our company?",
+     "What are your hobbies?"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "r24",
+  "phase": 4,
+  "level": "B2",
+  "title": "Life as a new engineer on a mine site",
+  "text": "Many young engineers begin their career on a remote mine site, often on a rotation such as four weeks on and two weeks off. During the first weeks, they complete the site induction, learn the safety rules and follow an experienced mentor. Daily life is organised around shifts: the day starts early with a pre-start meeting where supervisors present the plan and the hazards of the day. New engineers are expected to visit the field, collect data and report regularly to their superintendent. Relationships with operators and technicians are also very important, as they know the equipment and the site better than anyone. Engineers who are proactive, punctual and respectful usually integrate quickly.",
+  "fr": "Beaucoup de jeunes ingénieurs commencent leur carrière sur un site minier isolé, souvent en rotation, par exemple quatre semaines sur site et deux semaines de repos. Pendant les premières semaines, ils suivent la formation d'accueil, apprennent les règles de sécurité et suivent un tuteur expérimenté. La vie quotidienne s'organise autour des postes : la journée commence tôt par une réunion de prise de poste où les superviseurs présentent le programme et les dangers du jour. On attend des nouveaux ingénieurs qu'ils aillent sur le terrain, collectent des données et rendent compte régulièrement à leur chef de service. Les relations avec les conducteurs et les techniciens sont aussi très importantes, car ils connaissent les équipements et le site mieux que personne. Les ingénieurs proactifs, ponctuels et respectueux s'intègrent généralement vite.",
+  "questions": [
+   {
+    "q": "What is a typical rotation?",
+    "options": [
+     "One day on, one day off",
+     "Four weeks on, two weeks off",
+     "Six months on",
+     "Always at the office"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happens at the pre-start meeting?",
+    "options": [
+     "Supervisors present the plan and hazards",
+     "Workers eat breakfast",
+     "Engineers take exams",
+     "Nothing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why are operators and technicians important?",
+    "options": [
+     "They pay the salaries",
+     "They know the equipment and the site very well",
+     "They write the reports",
+     "They are the managers"
+    ],
+    "answer": 1
+   }
+  ]
+ }
+]
