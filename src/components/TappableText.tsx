@@ -33,6 +33,7 @@ export function TappableText({ text }: { text: string }) {
           <div className="flex items-start justify-between gap-2">
             <div>
               <p className="text-lg font-bold">{word.w} <span className="chip">{word.pos}</span></p>
+              {word.ipa && <p className="ipa text-brand-700 dark:text-red-300">{word.ipa}</p>}
               <p className="text-sm text-amber-700 dark:text-amber-300">🇫🇷 {word.fr}</p>
             </div>
             <div className="flex gap-1">

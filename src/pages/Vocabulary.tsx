@@ -9,6 +9,7 @@ import { MASTERED_INTERVAL } from '../lib/srs'
 import { toISODate } from '../lib/dates'
 import { Flashcards } from '../components/Flashcards'
 import { PageTitle, ProgressBar, SpeakButton, Tabs } from '../components/ui'
+import { IpaGuide } from '../components/IpaGuide'
 
 export default function Vocabulary() {
   const [tab, setTab] = useState<'review' | 'banks'>('review')
@@ -32,6 +33,7 @@ export default function Vocabulary() {
   return (
     <div>
       <PageTitle title="Vocabulaire" subtitle={`8 banques thématiques · ${vocabBanks.reduce((a, b) => a + b.words.length, 0)} mots · répétition espacée SM-2`} />
+      <div className="mb-3"><IpaGuide /></div>
       <Tabs value={tab} onChange={setTab} items={[{ id: 'review', label: `Réviser (${due} dues)` }, { id: 'banks', label: 'Banques de mots' }]} />
       {tab === 'review' && (
         reviewThemes ? (
@@ -83,6 +85,7 @@ function BankView({ bank, onBack }: { bank: VocabBank; onBack: () => void }) {
     <div>
       <button className="btn-ghost -ml-2 mb-2 px-2" onClick={onBack}>← Banques</button>
       <PageTitle title={`${bank.icon} ${bank.titleFr}`} subtitle={`${bank.words.length} mots · touchez 🔊 pour écouter`} />
+      <div className="mb-3"><IpaGuide /></div>
       <div className="mb-3 flex gap-2">
         <input className="input" placeholder="Rechercher (anglais ou français)…" value={q} onChange={(e) => setQ(e.target.value)} />
         <button className="btn-secondary shrink-0" onClick={() => setShowFr(!showFr)} aria-pressed={showFr}>🇫🇷 {showFr ? 'Masquer' : 'Afficher'}</button>
@@ -93,7 +96,7 @@ function BankView({ bank, onBack }: { bank: VocabBank; onBack: () => void }) {
             <div className="flex items-start gap-2">
               <SpeakButton text={w.w} small />
               <div className="min-w-0 flex-1">
-                <p className="font-semibold">{w.w} <span className="chip">{w.pos}</span> {knownSet.has(w.id) && <span className="text-xs text-emerald-600">✓ en révision</span>}</p>
+                <p className="font-semibold">{w.w} {w.ipa && <span className="ipa font-normal text-brand-700 dark:text-red-300">{w.ipa}</span>} <span className="chip">{w.pos}</span> {knownSet.has(w.id) && <span className="text-xs text-emerald-600">✓ en révision</span>}</p>
                 <p className="en text-sm">{w.def}</p>
                 <p className="en text-sm italic text-slate-500 dark:text-slate-400">“{w.ex}”</p>
                 {showFr && <p className="text-sm text-amber-700 dark:text-amber-300">🇫🇷 {w.fr}</p>}

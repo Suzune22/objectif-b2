@@ -1,5 +1,8 @@
 // Convertit scripts/vocab-src/*.txt (mot|nature|définition|exemple|traduction) en src/data/vocab/*.json
-import { readFileSync, writeFileSync, readdirSync } from 'node:fs'
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs'
+
+// Phonétique (API, anglais britannique) générée par scripts/phonetics/build-ipa.py.
+const IPA = existsSync('scripts/vocab-src/ipa.json') ? JSON.parse(readFileSync('scripts/vocab-src/ipa.json', 'utf8')) : {}
 
 const META = {
   general: { title: 'Essential English', titleFr: 'Anglais général essentiel', icon: '📘' },
@@ -27,7 +30,7 @@ for (const file of readdirSync('scripts/vocab-src').filter((f) => f.endsWith('.t
     if (seen.has(`${w}|${pos}`)) { console.warn(`${file}:${i + 1} doublon ignoré → ${w}`); return }
     if (words.some((x) => x.id === id)) id += `-${slug(pos)}`
     seen.add(`${w}|${pos}`)
-    words.push({ id, w, pos, def, ex, fr })
+    words.push({ id, w, ...(IPA[w] ? { ipa: IPA[w] } : {}), pos, def, ex, fr })
   })
   const meta = META[theme]
   if (!meta) { console.error(`Thème inconnu : ${theme}`); ok = false; continue }

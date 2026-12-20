@@ -48,3 +48,6 @@ body::before {
 @utility h2 { @apply text-lg font-semibold; }
 @utility en { @apply leading-relaxed; }
 @utility gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+/* Phonétique : police qui affiche correctement tous les symboles de l'API. */
+.ipa { font-family: 'Segoe UI', 'Noto Sans', 'DejaVu Sans', 'Lucida Grande', 'Arial Unicode MS', system-ui, sans-serif; letter-spacing: 0.01em; }

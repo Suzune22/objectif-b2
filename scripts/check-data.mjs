@@ -22,6 +22,7 @@ for (const t of themes) {
   unique(b.words.map((w) => w.id), `vocab ${t}`)
   b.words.forEach((w) => check(w.w && w.def && w.ex && w.fr, `vocab ${t}: champ vide ${w.id}`))
   words += b.words.length
+  for (const w of b.words) check(typeof w.ipa === "string" && /^\/.+\/$/.test(w.ipa), `vocab ${t}: phonétique manquante pour « ${w.w} »`)
 }
 
 const plan = load('plan.json')

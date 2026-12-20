@@ -153,6 +153,12 @@ La clé est stockée uniquement dans le navigateur de votre appareil et n'est en
 
 ---
 
+### Phonétique
+
+Chaque mot du vocabulaire (2 425) a sa phonétique en API, prononciation britannique : sur les cartes, dans les listes et quand on touche un mot dans un texte. Un guide « Comment lire la phonétique » (page Vocabulaire) explique chaque symbole pour un francophone, avec un exemple à écouter.
+
+Sources : [Britfone](https://github.com/JoseLlarena/Britfone) (anglais britannique), [CMU Pronouncing Dictionary](https://github.com/cmusphinx/cmudict) (converti en britannique) et transcriptions manuelles pour les termes techniques et noms propres (`scripts/phonetics/manual.json`). Pour régénérer : `python3 scripts/phonetics/build-ipa.py <dossier des dictionnaires>` puis `npm run data:build`.
+
 ## 5. Architecture
 
 **Stack** : React 19 + Vite + TypeScript, Tailwind CSS 4, Dexie (IndexedDB, avec repli en mémoire via fake-indexeddb), vite-plugin-pwa (Workbox), Web Speech API, SDK officiel `@anthropic-ai/sdk` (chargé uniquement lors d'un appel IA avec clé), capacités `window.claude` dans la page claude.ai, Vitest.

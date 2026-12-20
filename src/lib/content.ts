@@ -22,7 +22,7 @@ export interface PlanWeek { week: number; phase: number; grammar: string; vocab:
 export interface Phase { id: number; title: string; subtitle: string }
 export interface PlacementQ extends Mcq { id: string; level: string; skill: string }
 export interface TextItem { id: string; phase: number; level: string; title: string; text: string; fr: string; questions: Mcq[] }
-export interface Word { id: string; w: string; pos: string; def: string; ex: string; fr: string }
+export interface Word { id: string; w: string; ipa?: string; pos: string; def: string; ex: string; fr: string }
 export interface VocabBank { id: string; title: string; titleFr: string; icon: string; words: Word[] }
 export interface DailyPrompt { id: string; phase: number; mode: 'write' | 'speak'; prompt: string; fr: string; minWords: number }
 export interface Chart { type: 'bar' | 'line'; unit: string; labels: string[]; series: { name: string; values: number[] }[] }
