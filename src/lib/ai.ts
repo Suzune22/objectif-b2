@@ -4,6 +4,7 @@
  */
 import type Anthropic from '@anthropic-ai/sdk'
 import { inArtifact, capsNow } from './platform'
+import { webNow, serverAi } from './web'
 
 export const AI_MODELS = [
   { id: 'claude-opus-5-5', label: 'Claude Opus 5.5 (meilleure qualité, par défaut)' },
@@ -19,7 +20,11 @@ async function client(apiKey: string): Promise<Anthropic> {
   return new AnthropicSDK({ apiKey, authToken: null, dangerouslyAllowBrowser: true })
 }
 
+/** Sans clé sur l'appareil, le site web passe par le serveur de l'application (clé gardée côté serveur). */
+const useServer = (apiKey: string) => !apiKey && webNow().ai && webNow().valid
+
 async function structured<T>(apiKey: string, model: string, system: string, user: string, schema: Record<string, unknown>): Promise<T> {
+  if (useServer(apiKey)) return serverAi<T>(model, system, user, schema)
   const params = {
     model,
     max_tokens: 8000,
@@ -54,6 +59,14 @@ const SAMPLE_ERRORS: Record<string, string> = {
   upstream_error: 'Erreur temporaire du service. Réessayez dans un instant.',
   cancelled: 'Analyse annulée.',
   unavailable: "L'IA n'est pas disponible ici.",
+  bad_code: "Code d'accès refusé : saisissez-le de nouveau dans Paramètres.",
+  not_configured: "La correction par IA n'est pas encore activée sur le serveur.",
+  server_key: 'La clé API enregistrée sur le serveur est refusée par Anthropic : vérifiez ANTHROPIC_API_KEY dans Vercel.',
+  bad_request: "Requête refusée par l'IA. Réessayez avec un texte plus court.",
+  network: "Impossible de joindre le serveur. Vérifiez la connexion puis réessayez.",
+  offline: "Pas de connexion Internet : la correction par IA reprendra en ligne.",
+  server_error: 'Erreur du serveur. Réessayez dans un instant.',
+  no_server: "Le serveur de l'application est introuvable.",
 }
 
 export function explainError(e: unknown): string {

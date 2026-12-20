@@ -1,5 +1,7 @@
 /**
- * Sauvegarde et synchronisation dans le compte Claude (page publiée sur claude.ai uniquement).
+ * Sauvegarde et synchronisation entre appareils :
+ * - page publiée sur claude.ai : dans le compte Claude ;
+ * - site web (Vercel) : sur le serveur de l'application, avec un code d'accès personnel (voir web.ts).
  *
  * La base locale (IndexedDB) reste la base de travail : l'interface ne change pas.
  * Un instantané de toutes les tables est découpé en documents ≤ 150 Ko et écrit dans
@@ -11,6 +13,7 @@ import { liveQuery } from 'dexie'
 import { db, TABLES } from '../db/db'
 import { getCap, inArtifact, type ClaudeDb } from './platform'
 import { exportData, importData, BACKUP_FORMAT } from './backup'
+import { onWeb, webNow, webStore } from './web'
 
 export interface SyncStatus { state: 'off' | 'connecting' | 'synced' | 'saving' | 'error' | 'unavailable'; at?: number; message?: string }
 interface Meta { updatedAt: number; device: string; counts: Record<string, number>; version: number }
@@ -31,7 +34,7 @@ const local = {
   get(k: string) { try { return localStorage.getItem(k) ?? mem.get(k) ?? null } catch { return mem.get(k) ?? null } },
   set(k: string, v: string) { mem.set(k, v); try { localStorage.setItem(k, v) } catch { /* mémoire seulement */ } },
 }
-const K = { hash: 'b2sync:lastHash', remoteAt: 'b2sync:lastRemoteAt', changedAt: 'b2sync:changedAt', device: 'b2sync:device' }
+const K = { hash: 'b2sync:lastHash', remoteAt: 'b2sync:lastRemoteAt', changedAt: 'b2sync:changedAt', device: 'b2sync:device', profile: 'b2sync:profile' }
 function deviceId() {
   let d = local.get(K.device)
   if (!d) { d = Math.random().toString(36).slice(2, 10); local.set(K.device, d) }
@@ -101,12 +104,16 @@ function explain(e: unknown): string {
   if (code === 'quota_exceeded') return 'Espace de sauvegarde plein : supprimez d’anciens textes dans « Mes textes ».'
   if (code === 'invalid_argument') return 'Un élément est trop volumineux pour être sauvegardé.'
   if (code === 'revoked' || code === 'not_granted') return 'Accès à la sauvegarde retiré pour cette page.'
+  if (code === 'bad_code') return "Code d'accès refusé : saisissez-le de nouveau dans Paramètres."
+  if (code === 'not_configured') return "La synchronisation n'est pas encore activée sur le serveur."
+  if (code === 'offline') return 'Hors connexion : vos progrès seront envoyés au retour du réseau.'
   return 'Sauvegarde momentanément impossible (connexion ?). Nouvel essai à la prochaine modification.'
 }
 
 async function withRetry<T>(fn: () => Promise<T>): Promise<T> {
   try { return await fn() } catch (e) {
-    if ((e as { code?: string })?.code !== 'unavailable') throw e
+    const code = (e as { code?: string })?.code
+    if (code !== 'unavailable' && code !== 'network' && code !== 'server_error') throw e
     await new Promise((r) => setTimeout(r, 500 + Math.random() * 1000))
     return fn()
   }
@@ -165,7 +172,10 @@ async function pull(meta: Meta) {
     const tables = assembleTables(docs, meta.counts ?? {})
     if (!tables) throw { code: 'unavailable' }
     for (const d of docs) if (d.id.startsWith('chunk-')) lastWritten.set(d.id, JSON.stringify(d.data))
+    // La clé API éventuelle reste propre à cet appareil.
+    const key = await db.settings.get('apiKey')
     await importData({ format: BACKUP_FORMAT, version: 1, data: tables }, 'replace')
+    if (key) await db.settings.put(key)
     remoteCounts = meta.counts ?? {}
     const after = await snapshot()
     local.set(K.hash, after.hash)
@@ -202,7 +212,50 @@ async function reconcile(meta: Meta | null) {
   else await pull(meta)
 }
 
+let watching = false
+let stopMeta: (() => void) | undefined
+
+/** Branche la synchronisation sur un stockage et compare avec la version distante. */
+async function connect(target: ClaudeDb, path: string) {
+  stopMeta?.()
+  store = target
+  colPath = path
+  remoteCounts = {}
+  lastWritten.clear()
+  setStatus({ state: 'connecting' })
+  try {
+    const metaSnap = await withRetry(() => store!.doc(`${colPath}/meta`).get())
+    await reconcile(metaSnap.exists ? (metaSnap.data() as unknown as Meta) : null)
+  } catch (e) {
+    setStatus({ state: 'error', message: explain(e) })
+  }
+  if (!watching) {
+    watching = true
+    // Modifications locales → envoi groupé quelques secondes plus tard.
+    let first = true
+    liveQuery(() => Promise.all(TABLES.map((t) => db.table(t).toArray()))).subscribe({
+      next: () => {
+        if (first) { first = false; return }
+        if (pulling || !store) return
+        local.set(K.changedAt, String(Date.now()))
+        schedulePush()
+      },
+    })
+    window.addEventListener('pagehide', () => { if (timer && store) { clearTimeout(timer); push() } })
+    window.addEventListener('online', () => { if (store) syncNow() })
+  }
+  // Modifications faites sur un autre appareil → récupération.
+  const mine = store
+  stopMeta = store.doc(`${colPath}/meta`).onSnapshot((snap) => {
+    if (store !== mine || !snap.exists || pushing || pulling) return
+    const m = snap.data() as unknown as Meta
+    if (m.device === deviceId() || m.updatedAt === Number(local.get(K.remoteAt) || 0)) return
+    reconcile(m)
+  }, () => { /* l'écoute s'arrête ; la synchronisation continue à chaque modification */ })
+}
+
 export async function startCloudSync() {
+  if (onWeb) return startWebSync()
   if (!inArtifact) return
   const [dbCap, user] = await Promise.all([getCap('db'), getCap('user')])
   const uid = user ? await user.id().catch(() => null) : null
@@ -210,32 +263,23 @@ export async function startCloudSync() {
     setStatus({ state: 'unavailable', message: 'Sauvegarde dans le compte indisponible ici : vos progrès restent sur cet appareil. Pensez à exporter.' })
     return
   }
-  store = dbCap
-  colPath = `data/users/${uid}`
-  try {
-    const metaSnap = await withRetry(() => store!.doc(`${colPath}/meta`).get())
-    await reconcile(metaSnap.exists ? (metaSnap.data() as unknown as Meta) : null)
-  } catch (e) {
-    setStatus({ state: 'error', message: explain(e) })
+  await connect(dbCap, `data/users/${uid}`)
+}
+
+/**
+ * Site web : synchronise avec le profil du code d'accès enregistré sur l'appareil.
+ * À rappeler après la saisie d'un nouveau code.
+ */
+export async function startWebSync() {
+  const w = webNow()
+  if (!w.sync || !w.valid || !w.code) { stopMeta?.(); store = null; setStatus({ state: 'off' }); return }
+  // Nouveau profil sur cet appareil : on oublie l'état de synchronisation précédent.
+  const profile = hashString('profile:' + w.code)
+  if (local.get(K.profile) !== profile) {
+    for (const k of [K.hash, K.remoteAt, K.changedAt]) local.set(k, '')
+    local.set(K.profile, profile)
   }
-  // Modifications locales → envoi groupé quelques secondes plus tard.
-  let first = true
-  liveQuery(() => Promise.all(TABLES.map((t) => db.table(t).toArray()))).subscribe({
-    next: () => {
-      if (first) { first = false; return }
-      if (pulling) return
-      local.set(K.changedAt, String(Date.now()))
-      schedulePush()
-    },
-  })
-  // Modifications faites sur un autre appareil → récupération en direct.
-  store.doc(`${colPath}/meta`).onSnapshot((snap) => {
-    if (!snap.exists || pushing || pulling) return
-    const m = snap.data() as unknown as Meta
-    if (m.device === deviceId() || m.updatedAt === Number(local.get(K.remoteAt) || 0)) return
-    reconcile(m)
-  }, () => { /* l'écoute s'arrête ; la synchronisation continue à chaque modification */ })
-  window.addEventListener('pagehide', () => { if (timer) { clearTimeout(timer); push() } })
+  await connect(webStore(), 'p')
 }
 
 /** Bouton « Synchroniser maintenant ». */

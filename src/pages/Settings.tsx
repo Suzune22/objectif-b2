@@ -5,12 +5,23 @@ import { AI_MODELS, testKey, explainError } from '../lib/ai'
 import { englishVoices, onVoicesReady, speak, ttsSupported, sttSupported, canSpeak } from '../lib/speech'
 import { exportData, importData, downloadJson, saveFile } from '../lib/backup'
 import { notificationsSupported, requestPermission, buildIcs, checkReminder } from '../lib/reminders'
-import { useSyncStatus, syncNow } from '../lib/cloud'
+import { useSyncStatus, syncNow, startWebSync } from '../lib/cloud'
+import { useWeb, setAccessCode, forgetAccessCode } from '../lib/web'
+import { SpeechInput } from '../components/SpeechInput'
 import { inArtifact, useCaps } from '../lib/platform'
 import { navigate } from '../lib/router'
 import { toISODate } from '../lib/dates'
 import { db, storageMode } from '../db/db'
 import { PageTitle, ConfirmButton } from '../components/ui'
+
+const WEB_LABEL = {
+  off: '',
+  connecting: '⏳ Connexion au compte en ligne…',
+  synced: '☁️ Progrès synchronisés sur tous vos appareils',
+  saving: '⏳ Synchronisation en cours…',
+  error: '⚠️ Synchronisation en attente',
+  unavailable: '💾 Progrès enregistrés sur cet appareil seulement',
+} as const
 
 const SYNC_LABEL = {
   off: '',
@@ -34,6 +45,11 @@ export default function Settings() {
   const [pending, setPending] = useState<{ name: string; json: unknown } | null>(null)
   const [icsMsg, setIcsMsg] = useState('')
   const file = useRef<HTMLInputElement>(null)
+  const w = useWeb()
+  const [codeDraft, setCodeDraft] = useState('')
+  const [codeMsg, setCodeMsg] = useState('')
+  const [micTest, setMicTest] = useState('')
+  const online = !inArtifact && (w.sync || w.ai)
   useEffect(() => onVoicesReady(() => setVoices(englishVoices())), [])
   if (!s) return null
   const a = adaptation(s.level)
@@ -42,6 +58,50 @@ export default function Settings() {
   return (
     <div className="space-y-4">
       <PageTitle title="Paramètres" />
+
+      {online && (
+        <section className="card space-y-3" id="compte">
+          <h2 className="h2">Mon compte en ligne</h2>
+          {w.valid ? (
+            <>
+              <p className="text-sm font-semibold">✓ Code d'accès enregistré sur cet appareil</p>
+              {w.sync && (
+                <div className="space-y-2 rounded-xl bg-slate-50 p-3 text-sm dark:bg-slate-800">
+                  <p className="font-semibold">{WEB_LABEL[sync.state]}{sync.at && sync.state === 'synced' ? ` · ${new Date(sync.at).toLocaleString('fr-FR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}` : ''}</p>
+                  {sync.message && <p>{sync.message}</p>}
+                  {(sync.state === 'synced' || sync.state === 'error') && <button className="btn-secondary" onClick={() => syncNow()}>🔄 Synchroniser maintenant</button>}
+                </div>
+              )}
+              <p className="muted">Saisissez le même code sur votre téléphone et votre ordinateur : vous y retrouvez la même progression{w.ai ? ', et la correction par IA fonctionne partout' : ''}.</p>
+              <ConfirmButton label="Retirer le code de cet appareil" confirmLabel="Retirer" className="btn-ghost text-red-600"
+                hint="Cet appareil ne sera plus synchronisé. Vos progrès en ligne sont conservés."
+                onConfirm={async () => { forgetAccessCode(); await startWebSync(); setCodeMsg('Code retiré de cet appareil.') }} />
+            </>
+          ) : (
+            <form className="space-y-2" onSubmit={async (e) => {
+              e.preventDefault()
+              if (!codeDraft.trim()) return
+              setCodeMsg('Vérification…')
+              try {
+                await setAccessCode(codeDraft)
+                setCodeDraft('')
+                setCodeMsg('Code accepté ✓')
+                await startWebSync()
+              } catch (err) {
+                const c = (err as { code?: string }).code
+                setCodeMsg(c === 'bad_code' ? 'Code inconnu. Vérifiez les majuscules et les espaces.' : c === 'offline' ? 'Pas de connexion Internet.' : 'Vérification impossible pour le moment. Réessayez.')
+              }
+            }}>
+              <p className="text-sm">Saisissez votre code d'accès personnel, une fois sur chaque appareil : {[w.sync && 'vos progrès sont synchronisés entre le téléphone et l\'ordinateur', w.ai && 'la correction par IA est activée'].filter(Boolean).join(', et ')}.</p>
+              <label className="label" htmlFor="access-code">Code d'accès</label>
+              <input id="access-code" type="password" autoComplete="current-password" className="input" value={codeDraft} onChange={(e) => setCodeDraft(e.target.value)} />
+              <button type="submit" className="btn-primary w-full" disabled={!codeDraft.trim()}>Valider le code</button>
+              {w.sync && <p className="muted">Si votre compte en ligne contient déjà des progrès, ils remplacent ceux de cet appareil. Le premier appareil connecté envoie les siens.</p>}
+            </form>
+          )}
+          {codeMsg && <p className="text-sm" role="status">{codeMsg}</p>}
+        </section>
+      )}
 
       <section className="card space-y-3">
         <h2 className="h2">Affichage</h2>
@@ -105,8 +165,12 @@ export default function Settings() {
         <p className="muted">
           Micro (réponses orales) : {inArtifact
             ? caps.dictation ? '✓ dictée disponible (autorisation demandée au premier usage)' : caps.ready ? '✗ non proposé dans cette vue : ouvrez la page dans Chrome, ou tapez vos réponses' : '…'
-            : sttSupported ? '✓ disponible' : '✗ indisponible : utilisez Chrome sur Android ou ordinateur'}
+            : sttSupported ? '✓ disponible' : '✗ indisponible sur ce navigateur : ouvrez le site dans Chrome (Android, ordinateur) ou Safari (iPhone), pas dans WhatsApp ou Facebook'}
         </p>
+        <details className="text-sm">
+          <summary className="cursor-pointer font-semibold">🎙️ Tester le micro</summary>
+          <div className="mt-2"><SpeechInput value={micTest} onChange={setMicTest} /></div>
+        </details>
       </section>
 
       <section className="card space-y-3">
@@ -119,6 +183,12 @@ export default function Settings() {
           </>
         ) : (
           <>
+            {w.ai && (
+              <p className="text-sm font-semibold">{s.apiKey ? '✓ Votre clé API est utilisée sur cet appareil.' : w.valid ? '✓ Correction par IA activée (fournie par le site, aucune clé à saisir).' : <>Saisissez votre code d'accès dans <button type="button" onClick={() => document.getElementById('compte')?.scrollIntoView({ behavior: 'smooth' })} className="underline">Mon compte en ligne</button> pour activer la correction par IA.</>}</p>
+            )}
+            <details open={!w.ai}>
+            <summary className={w.ai ? 'cursor-pointer text-sm' : 'hidden'}>Utiliser ma propre clé API (facultatif)</summary>
+            <div className="space-y-3 pt-2">
             <p className="text-sm">Avec une clé API Claude, l'application corrige vos écrits (note IELTS estimée, explications en français) et analyse vos réponses d'entretien. Sans clé, tout le reste fonctionne.</p>
             <p className="muted">Créez une clé sur console.anthropic.com (paiement à l'usage). Elle reste sur cet appareil et n'est envoyée qu'à l'API d'Anthropic. Elle n'est pas incluse dans les sauvegardes, sauf si vous le demandez.</p>
             <div>
@@ -135,6 +205,8 @@ export default function Settings() {
             </div>
             {s.apiKey && <button className="btn-ghost text-red-600" onClick={async () => { await setSetting('apiKey', ''); setKeyDraft(null); setKeyMsg('Clé supprimée') }}>Supprimer la clé</button>}
             {keyMsg && <p className="text-sm">{keyMsg}</p>}
+            </div>
+            </details>
           </>
         )}
       </section>
@@ -149,7 +221,7 @@ export default function Settings() {
             {(sync.state === 'synced' || sync.state === 'error') && <button className="btn-secondary" onClick={() => syncNow()}>🔄 Synchroniser maintenant</button>}
           </div>
         ) : (
-          <p className="muted">Vos données restent sur cet appareil{storageMode === 'memory' ? " (et seulement tant que la page est ouverte : ce navigateur bloque l'enregistrement pour ce fichier)" : ''}. Exportez-les régulièrement, par exemple chaque dimanche, et gardez le fichier sur Google Drive ou par e-mail.</p>
+          w.valid && w.sync ? <p className="muted">Vos progrès sont synchronisés en ligne avec votre code d'accès (voir « Mon compte en ligne »). Un export de temps en temps reste une bonne précaution.</p> : <p className="muted">Vos données restent sur cet appareil{storageMode === 'memory' ? " (et seulement tant que la page est ouverte : ce navigateur bloque l'enregistrement pour ce fichier)" : ''}. Exportez-les régulièrement, par exemple chaque dimanche, et gardez le fichier sur Google Drive ou par e-mail.</p>
         )}
         <p className="muted">Le fichier de sauvegarde (.json) permet aussi de passer du fichier HTML à la page en ligne, ou de changer d'appareil.</p>
         {!inArtifact && <label className="flex items-center gap-2 text-sm"><input id="with-key" type="checkbox" checked={withKey} onChange={() => setWithKey(!withKey)} /> Inclure la clé API dans le fichier (déconseillé)</label>}
@@ -192,7 +264,7 @@ export default function Settings() {
           }}
         />
       </section>
-      <p className="muted text-center text-xs">Objectif B2 v2.0 · anglais professionnel des mines, du pétrole et de l'énergie · {inArtifact ? 'page claude.ai' : 'fonctionne hors ligne'}</p>
+      <p className="muted text-center text-xs">Objectif B2 v2.0 · anglais professionnel des mines, du pétrole et de l'énergie · {inArtifact ? 'page claude.ai' : w.valid && w.sync ? 'synchronisé · fonctionne hors ligne' : 'fonctionne hors ligne'}</p>
     </div>
   )
 }

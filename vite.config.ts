@@ -41,6 +41,8 @@ export default defineConfig(({ mode }) => {
         workbox: {
           globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
           maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
+          // Les appels au serveur (synchronisation, IA) ne passent jamais par le cache.
+          navigateFallbackDenylist: [/^\/api\//],
         },
       })]),
     ],

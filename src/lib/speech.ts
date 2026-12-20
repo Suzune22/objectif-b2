@@ -46,6 +46,8 @@ export function speak(text: string, opts: SpeakOptions = {}) {
   }
   if (!ttsSupported) return
   speechSynthesis.cancel()
+  // Chrome Android reste parfois bloqué en pause après une interruption.
+  try { speechSynthesis.resume() } catch { /* sans effet ailleurs */ }
   // Chrome coupe parfois les longs textes : on découpe par phrases.
   const chunks = text.match(/[^.!?]+[.!?]+["')\]]*|[^.!?]+$/g) ?? [text]
   const voices = speechSynthesis.getVoices()
@@ -106,12 +108,23 @@ export function startListening(onText: (finalText: string, interim: string) => v
   rec.onerror = (e) => { if (e.error !== 'no-speech' && e.error !== 'aborted') { stopped = true; onStop(e.error) } }
   // Android arrête la reconnaissance après un silence : on relance tant que l'utilisateur n'a pas cliqué sur Stop.
   rec.onend = () => { if (!stopped) { try { rec.start() } catch { onStop() } } else onStop() }
-  rec.start()
+  try { rec.start() } catch { return null }
   return { stop: () => { stopped = true; rec.stop() } }
 }
 
 // --- Enregistrement audio (pour se réécouter) ---
-export const recorderSupported = typeof window !== 'undefined' && !inArtifact && !!navigator.mediaDevices?.getUserMedia && typeof MediaRecorder !== 'undefined'
+/** Sur téléphone, le micro ne peut pas servir à la fois à l'enregistrement et à la transcription. */
+export const isMobile = typeof navigator !== 'undefined' && /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
+export const recorderSupported = typeof window !== 'undefined' && !inArtifact && !!navigator.mediaDevices?.getUserMedia && typeof MediaRecorder !== 'undefined' && !(isMobile && sttSupported)
+
+const STT_ERRORS: Record<string, string> = {
+  'not-allowed': "Micro refusé : autorisez l'accès au micro pour ce site (icône du cadenas dans la barre d'adresse).",
+  'service-not-allowed': "La reconnaissance vocale est bloquée sur ce navigateur : ouvrez le site dans Chrome ou Safari.",
+  'audio-capture': 'Aucun micro détecté ou micro déjà utilisé par une autre application.',
+  network: 'La reconnaissance vocale a besoin d’Internet : vérifiez la connexion.',
+  'language-not-supported': "L'anglais n'est pas disponible pour la dictée sur cet appareil.",
+}
+export const sttErrorMessage = (code: string) => STT_ERRORS[code] ?? `Reconnaissance interrompue (${code}). Réessayez ou tapez votre réponse.`
 
 export async function startRecording(): Promise<{ stop: () => Promise<string> }> {
   const stream = await navigator.mediaDevices.getUserMedia({ audio: true })

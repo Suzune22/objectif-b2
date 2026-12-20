@@ -115,6 +115,20 @@ L'application utilise des adresses avec `#` (ex. `/#/seance`) : aucune règle de
 
 ---
 
+### Synchronisation entre appareils et correction par IA (site Vercel)
+
+Le site en ligne a un petit serveur (`api/`) qui garde la progression et appelle l'IA. Le code d'accès est saisi **une fois par appareil** (Paramètres → Mon compte en ligne).
+
+À régler une seule fois sur vercel.com, dans le projet :
+
+1. **Stockage** : onglet *Storage* → *Create* → **Upstash for Redis** (offre gratuite) → *Connect* au projet. Les variables `KV_REST_API_URL` et `KV_REST_API_TOKEN` sont ajoutées automatiquement.
+2. **Settings → Environment Variables** :
+   - `ACCESS_CODES` : votre code d'accès personnel (par exemple une phrase de 3 mots). Plusieurs codes séparés par des virgules = plusieurs profils de progression séparés.
+   - `ANTHROPIC_API_KEY` : une clé de l'API Claude (console.anthropic.com, paiement à l'usage), pour la correction par IA.
+3. **Deployments** → ⋯ → **Redeploy** pour que les variables soient prises en compte.
+
+Sans ces réglages, le site fonctionne comme avant : progression sur l'appareil seulement, et IA avec une clé saisie dans les Paramètres.
+
 ## 4. Fonctionnalités
 
 | Module | Contenu |

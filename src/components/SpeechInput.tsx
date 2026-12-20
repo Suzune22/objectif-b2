@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { startListening, sttSupported, recorderSupported, startRecording, type Listener } from '../lib/speech'
+import { startListening, sttSupported, recorderSupported, startRecording, sttErrorMessage, type Listener } from '../lib/speech'
 import { inArtifact, useCaps } from '../lib/platform'
 
 const DICTATION_ERRORS: Record<string, string> = {
@@ -85,8 +85,9 @@ export function SpeechInput({ value, onChange, onDuration }: { value: string; on
     }
     listener.current = startListening(
       (final, inter) => { onChange((base.current + final).trim()); setInterim(inter) },
-      (err) => { if (err) setError(err === 'not-allowed' ? "Micro refusé : autorisez l'accès au micro." : `Reconnaissance interrompue (${err}).`) },
+      (err) => { if (err) { setError(sttErrorMessage(err)); setListening(false); setInterim('') } },
     )
+    if (!listener.current && !recorder.current) { setError("La transcription automatique n'est pas disponible sur ce navigateur : ouvrez le site dans Chrome ou Safari, ou tapez votre réponse."); return }
     setListening(true)
   }
   const stopBrowser = async () => {
@@ -116,7 +117,7 @@ export function SpeechInput({ value, onChange, onDuration }: { value: string; on
         <p className="muted text-xs">
           {inArtifact
             ? caps.ready ? "La dictée n'est pas proposée dans cette vue (application mobile Claude, Safari ou Firefox). Ouvrez la page dans Chrome pour parler, ou tapez votre réponse." : 'Préparation du micro…'
-            : "La transcription automatique n'est pas disponible sur ce navigateur (utilisez Chrome). Tapez votre réponse."}
+            : "La transcription automatique n'est pas disponible sur ce navigateur : ouvrez le site dans Chrome (Android, ordinateur) ou Safari (iPhone), pas dans WhatsApp ou Facebook. Vous pouvez aussi taper votre réponse."}
         </p>
       )}
       {error && <p className="text-sm text-red-600">{error}</p>}

@@ -6,6 +6,7 @@ import App from './App'
 import { initStorage } from './db/db'
 import { initCapabilities, inArtifact } from './lib/platform'
 import { startCloudSync } from './lib/cloud'
+import { initWeb } from './lib/web'
 
 initCapabilities()
 // Service worker seulement pour la version site web (PWA) ; la version HTML n'en a pas besoin.
@@ -17,5 +18,5 @@ initStorage().then(() => {
       <App />
     </StrictMode>,
   )
-  startCloudSync()
+  initWeb().then(startCloudSync)
 })
