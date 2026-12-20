@@ -81,7 +81,8 @@ export function speak(text: string, opts: SpeakOptions = {}) {
   let offset = 0
   chunks.forEach((chunk, i) => {
     const u = new SpeechSynthesisUtterance(chunk.trim())
-    u.lang = voice?.lang ?? opts.lang ?? 'en-GB'
+    // Android donne parfois « en_GB » : sans tiret, Chrome ignore la langue et lit avec la voix française du téléphone.
+    u.lang = (voice?.lang ?? opts.lang ?? 'en-GB').replace('_', '-')
     if (voice) u.voice = voice
     u.rate = opts.rate ?? 0.9
     const base = offset
