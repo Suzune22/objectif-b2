@@ -129,7 +129,6 @@ export default function Settings() {
             {[5, 10, 15, 20, 25, 30, 40].map((n) => <option key={n} value={n}>{n}</option>)}
           </select>
         </div>
-        <label className="flex min-h-10 items-center gap-2"><input id="expose-on" type="checkbox" className="h-5 w-5" checked={s.exposeOn} onChange={() => setSetting('exposeOn', !s.exposeOn)} /> Afficher l’exposé du jour (10 min) dans la séance</label>
       </section>
 
       <section className="card space-y-3">

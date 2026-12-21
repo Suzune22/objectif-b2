@@ -69,6 +69,8 @@ export function speak(text: string, opts: SpeakOptions = {}) {
     return
   }
   if (!ttsSupported) return
+  const id = ++run
+  paused = null
   speechSynthesis.cancel()
   // Chrome Android reste parfois bloqué en pause après une interruption.
   try { speechSynthesis.resume() } catch { /* sans effet ailleurs */ }
@@ -78,22 +80,58 @@ export function speak(text: string, opts: SpeakOptions = {}) {
   const wanted = (opts.lang ?? 'en-GB').slice(0, 2).toLowerCase()
   const voice = all.find((v) => v.voiceURI === opts.voiceURI)
     ?? (wanted === 'en' ? englishVoices()[0] : all.find((v) => vlang(v).startsWith(wanted)))
+  // Phrases lues une par une : chaque nouvelle lecture ou arrêt change `run`, ce qui empêche
+  // la suite de partir (sur Chrome Android, cancel() ne vide pas toujours la file d'attente).
+  const offsets: number[] = []
   let offset = 0
-  chunks.forEach((chunk, i) => {
-    const u = new SpeechSynthesisUtterance(chunk.trim())
+  for (const c of chunks) { offsets.push(offset); offset += c.length }
+  const say = (i: number) => {
+    if (id !== run) return
+    if (i >= chunks.length) { if (id === run) { current = null; opts.onEnd?.() } return }
+    const u = new SpeechSynthesisUtterance(chunks[i].trim())
     // Android donne parfois « en_GB » : sans tiret, Chrome ignore la langue et lit avec la voix française du téléphone.
     u.lang = (voice?.lang ?? opts.lang ?? 'en-GB').replace('_', '-')
     if (voice) u.voice = voice
     u.rate = opts.rate ?? 0.9
-    const base = offset
-    u.onboundary = (e) => opts.onBoundary?.(base + e.charIndex)
-    if (i === chunks.length - 1) u.onend = () => opts.onEnd?.()
-    offset += chunk.length
+    u.onboundary = (e) => { if (id === run) opts.onBoundary?.(offsets[i] + e.charIndex) }
+    let next = false
+    const go = () => { if (next) return; next = true; if (id === run && current) current.index = i + 1; say(i + 1) }
+    u.onend = go
+    u.onerror = go
+    if (current) current.index = i
     speechSynthesis.speak(u)
-  })
+  }
+  current = { id, index: 0, chunks, opts }
+  say(0)
+}
+
+let run = 0
+let current: { id: number; index: number; chunks: string[]; opts: SpeakOptions } | null = null
+let paused: { chunks: string[]; index: number; opts: SpeakOptions } | null = null
+
+/** Met la lecture en pause (reprise à la phrase en cours avec resumeSpeaking). */
+export function pauseSpeaking(): boolean {
+  if (!current) return false
+  paused = { chunks: current.chunks, index: current.index, opts: current.opts }
+  run++
+  current = null
+  if (ttsSupported) speechSynthesis.cancel()
+  return true
+}
+
+/** Reprend une lecture mise en pause, au début de la phrase interrompue. */
+export function resumeSpeaking(): boolean {
+  if (!paused) return false
+  const { chunks, index, opts } = paused
+  paused = null
+  speak(chunks.slice(index).join(' '), opts)
+  return true
 }
 
 export function stopSpeaking() {
+  run++
+  current = null
+  paused = null
   if (ttsSupported) speechSynthesis.cancel()
   capsNow().tts?.stop().catch(() => {})
 }

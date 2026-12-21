@@ -243,6 +243,8 @@ async function connect(target: ClaudeDb, path: string) {
       },
     })
     window.addEventListener('pagehide', () => { if (timer && store) { clearTimeout(timer); push() } })
+    // Sur téléphone, l'appli passe souvent en arrière-plan sans être fermée : on envoie tout de suite.
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && timer && store) { clearTimeout(timer); push() } })
     window.addEventListener('online', () => { if (store) syncNow() })
   }
   // Modifications faites sur un autre appareil → récupération.
@@ -281,6 +283,14 @@ export async function startWebSync() {
     local.set(K.profile, profile)
   }
   await connect(webStore(), 'p')
+}
+
+/** Envoie immédiatement les dernières modifications (fin d'un bloc de la séance…). */
+export async function saveNow() {
+  if (!store) return
+  clearTimeout(timer)
+  local.set(K.changedAt, String(Date.now()))
+  await push()
 }
 
 /** Bouton « Synchroniser maintenant ». */
