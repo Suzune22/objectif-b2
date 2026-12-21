@@ -10,6 +10,7 @@ import { toISODate } from '../lib/dates'
 import { Flashcards } from '../components/Flashcards'
 import { PageTitle, ProgressBar, SpeakButton, Tabs } from '../components/ui'
 import { IpaGuide } from '../components/IpaGuide'
+import { Pron } from '../components/Pron'
 
 export default function Vocabulary() {
   const [tab, setTab] = useState<'review' | 'banks'>('review')
@@ -96,7 +97,7 @@ function BankView({ bank, onBack }: { bank: VocabBank; onBack: () => void }) {
             <div className="flex items-start gap-2">
               <SpeakButton text={w.w} small />
               <div className="min-w-0 flex-1">
-                <p className="font-semibold">{w.w} {w.ipa && <span className="ipa font-normal text-brand-700 dark:text-red-300">{w.ipa}</span>} <span className="chip">{w.pos}</span> {knownSet.has(w.id) && <span className="text-xs text-emerald-600">✓ en révision</span>}</p>
+                <p className="font-semibold">{w.w} <Pron ipa={w.ipa} inline /> <span className="chip">{w.pos}</span> {knownSet.has(w.id) && <span className="text-xs text-emerald-600">✓ en révision</span>}</p>
                 <p className="en text-sm">{w.def}</p>
                 <p className="en text-sm italic text-slate-500 dark:text-slate-400">“{w.ex}”</p>
                 {showFr && <p className="text-sm text-amber-700 dark:text-amber-300">🇫🇷 {w.fr}</p>}

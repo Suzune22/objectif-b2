@@ -3,6 +3,7 @@ import { lookupWord, type Word } from '../lib/content'
 import { addWordToReview } from '../lib/vocab'
 import { toISODate } from '../lib/dates'
 import { SpeakButton } from './ui'
+import { Pron } from './Pron'
 
 /** Texte anglais dont chaque mot peut être touché pour voir sa définition (s'il est dans les banques). */
 export function TappableText({ text }: { text: string }) {
@@ -33,7 +34,7 @@ export function TappableText({ text }: { text: string }) {
           <div className="flex items-start justify-between gap-2">
             <div>
               <p className="text-lg font-bold">{word.w} <span className="chip">{word.pos}</span></p>
-              {word.ipa && <p className="ipa text-brand-700 dark:text-red-300">{word.ipa}</p>}
+              <Pron ipa={word.ipa} />
               <p className="text-sm text-amber-700 dark:text-amber-300">🇫🇷 {word.fr}</p>
             </div>
             <div className="flex gap-1">

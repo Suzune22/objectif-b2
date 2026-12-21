@@ -3,6 +3,7 @@ import { buildQueue, gradeCard, type QueueItem } from '../lib/vocab'
 import { GRADES } from '../lib/srs'
 import { toISODate } from '../lib/dates'
 import { SpeakButton, ProgressBar, useTts } from './ui'
+import { Pron } from './Pron'
 import { speak } from '../lib/speech'
 
 /** Session de cartes mémoire (répétition espacée SM-2). */
@@ -50,7 +51,7 @@ export function Flashcards({ themes, newPerDay, onFinish }: { themes: string[]; 
       <ProgressBar value={i} max={all.length} className="mb-3" />
       <div className="card flex min-h-64 cursor-pointer flex-col items-center justify-center text-center" onClick={flip}>
         <p className="text-2xl font-bold">{w.w}</p>
-        {w.ipa && <p className="ipa text-lg text-brand-700 dark:text-red-300">{w.ipa}</p>}
+        <Pron ipa={w.ipa} size="lg" />
         <p className="muted">{w.pos}</p>
         <div className="mt-2"><SpeakButton text={w.w} small /></div>
         {!flipped ? (
